@@ -681,12 +681,10 @@ request: demographics|Y| Demographic data of an Individual| |
       "documents":[ 
          { 
             "name":"<document name same as present inside id json>",
-            "type":"<document type example - txt, pdf>",
             "value":"<base64 encoded document byte array>"
          },
          { 
             "name":"<document name same as present inside id json>",
-            "type":"<document type example - txt, pdf>",
             "value":"<base64 encoded document byte array>"
          }
       ]
