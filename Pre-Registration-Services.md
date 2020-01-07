@@ -712,6 +712,8 @@ PRG_PAM_CORE_011|encryption failed|encryption of demographic data failed
 PRG_PAM_APP_007|json parsing is failed|demographic json parsing failed
 PRG_PAM_CORE_010|hashing failed|demographic data hashing failed
 PRG_PAM_CORE_012|decryption failes|decryption of demographic data failed
+PRG_PAM_APP_020|Rest call to get prid failed|Service call to get Prid failed
+PRG_PAM_APP_021|Duplicate key for prid|Failure of unique key constrains
 KER-IOV-005|Missing input parameter - identity/fullName|If fullName attribute is not found in the identity request
 KER-IOV-005|Missing input parameter - identity/dateOfBirth&#124;identity/age|If dateOfBirth attribute is not found in the identity request
 KER-IOV-005|Missing input parameter - identity/gender|If gender attribute is not found in the identity request
@@ -1618,7 +1620,6 @@ preRegistrationId |Yes|pre-registration id of the application|29605371807216
 Error Code | Error Message | Error Description
 -----|----------|-------------
 PRG_PAM_APP_003|delete operation is not allowed|Deletion of Preregistration fails if its status is neither pending appointment nor booked
-PRG_PAM_APP_014|Document service rest call failed|When rest call to document service fails
 PRG_PAM_DOC_016|failed to delete the booking|If Booking data is failed to delete
 PRG_PAM_APP_004|failed to delete the pre-registration data|If Preregistration data is failed to delete
 PRG_PAM_APP_017|Requested preregistration id does not belong to the user|when the user tries to access another user's demographic data
@@ -1741,7 +1742,6 @@ PRG_PAM_CORE_011|encryption failed|encryption of document data failed
 PRG_PAM_DOC_015|Json exception|document request json parsing failed
 PRG_PAM_CORE_010|hashing failed|document data hashing failed
 PRG_PAM_DOC_010|Document virus scan failed|virus scan of uploaded document is failed
-PRG_PAM_DOC_020|Demographic record failed to fetch|when rest call to demographic service fails
 PRG_PAM_APP_005|No data found for the requested pre-registration id|invalid preregistration id or data is not found for that preregistration id
 PRG_PAM_DOC_012|Document table not accessible|access to document table fails
 PRG_PAM_DOC_009|Document upload failed|if the document & document details are failed to store
@@ -2366,8 +2366,6 @@ Requires Authentication | Yes
 Error Code | Error Message | Error Description
 -----|----------|-------------
 PRG_BOOK_RCI_015|No available slots found for specified registration center| If no slots are available in the specified registration center
-PRG_BOOK_RCI_011|Demographic service call failed|when rest call to demographic service is failed to update the status of the preregistration
-PRG_BOOK_RCI_012|Demographic service call failed|when rest call to demographic service is failed to retrieve the demographic data
 PRG_BOOK_RCI_016|Availablity table not accessible|access to availability table fails
 PRG_BOOK_RCI_034|Json processing exception| Json parse exception while sending notification
 PRG_BOOK_RCI_033|Notification service call failed| Notification service call fail
@@ -2480,8 +2478,6 @@ PRG_BOOK_RCI_003|User has not selected time slot|If from time slot or to time sl
 PRG_BOOK_RCI_005|Booking table not found|access to appointment table fails
 PRG_BOOK_RCI_007|Registration center id not entered|If registration center id is empty
 PRG_BOOK_RCI_008|Booking date time not selected|If appointment date is empty
-PRG_BOOK_RCI_011|Demographic service call failed|when rest call to demographic service is failed to update the status of the preregistration
-PRG_BOOK_RCI_012|Demographic service call failed|when rest call to demographic service is failed to retrieve the demographic data
 PRG_BOOK_RCI_013|Booking data not found|while rebooking, when the preregistration status is booked but appointment data not found in the database
 PRG_BOOK_RCI_015|No available slots found for specified registration center| If no slots are available in the specified registration center
 PRG_BOOK_RCI_016|Availablity table not accessible|access to availability table fails
@@ -2611,11 +2607,9 @@ PRG_CORE_REQ_013|Request date should be current date|If request date is not curr
 PRG_BOOK_RCI_007|Registration center id not entered|If registration center id is empty
 PRG_BOOK_RCI_008|Booking date time not selected|If appointment date is empty
 PRG_BOOK_RCI_002|Availability not found for the selected time|When availability not found for the requested registration center id or appointment date or time slot
-PRG_BOOK_RCI_012|Demographic service call failed|when rest call to demographic service is failed to retrieve the demographic data
 PRG_BOOK_RCI_016|Availability table not accessible|access to availability table fails
 PRG_BOOK_RCI_005|Booking table not found|access to appointment table fails
 PRG_BOOK_RCI_024|Availability update failed|when appointment availability is failed to update
-PRG_BOOK_RCI_011|Demographic service call failed|when rest call to demographic service is failed to update the status of the preregistration
 PRG_BOOK_RCI_013|Booking data not found|while rebooking, when the preregistration status is booked but appointment data not found in the database
 PRG_BOOK_RCI_026|Booking status cannot be altered|when we tend to modify the appointment details after the configured time span for rebook
 PRG_BOOK_RCI_028|Failed to delete the pre registration record|while rebooking, failed to delete old appointment details
@@ -2675,7 +2669,6 @@ PRG_BOOK_RCI_013|Booking data not found|if appointment is not booked against the
 PRG_BOOK_RCI_016|Availability table not accessible|access to availability table fails
 PRG_BOOK_RCI_005|Booking table not found|access to appointment table fails
 PRG_BOOK_RCI_024|Availability update failed|when appointment availability is failed to update
-PRG_BOOK_RCI_011|Demographic service call failed|when rest call to demographic service fails
 PRG_BOOK_RCI_026|Booking status cannot be altered|when we tend to cancel the appointment details after the configured time span for cancel
 PRG_BOOK_RCI_018|Appointment cannot be canceled|If status is other than booked
 PRG_PAM_APP_005 |No data found for the requested pre-registration id | If no demographic data found for the requested preregistration id or if the preregistration id is invalid(non-empty)
@@ -2737,7 +2730,6 @@ preRegistrationId |Yes|Id of the application|37802950913289
 Error Code | Error Message | Error Description
 -----|----------|-------------
 PRG_BOOK_RCI_013|Booking data not found|if appointment is not booked against the requested preregistration id
-PRG_BOOK_RCI_011|Demographic service call failed|when rest call to demographic service fails
 PRG_PAM_APP_017|Requested preregistration id does not belong to the user|when the user tries to access another user's demographic data
 
 ### GET /appointment/availability/{registrationCenterId}
