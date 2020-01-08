@@ -155,7 +155,7 @@ XXX-XXX-002 | Invalid VID | No active VID found
 
 
 ## POST /resident/v1/rid/check-status
-This service will respond with service request (UIN Generation/Updataion,Reprint etc) status and notification will be sent to phone/email.
+This service will respond with service request (UIN Generation/Updation,Reprint etc) status and notification will be sent to phone/email.
 
 #### Resource URL
 <div>https://mosip.io/resident/v1/rid/check-status</div>
@@ -681,12 +681,10 @@ request: demographics|Y| Demographic data of an Individual| |
       "documents":[ 
          { 
             "name":"<document name same as present inside id json>",
-            "type":"<document type example - txt, pdf>",
             "value":"<base64 encoded document byte array>"
          },
          { 
             "name":"<document name same as present inside id json>",
-            "type":"<document type example - txt, pdf>",
             "value":"<base64 encoded document byte array>"
          }
       ]
