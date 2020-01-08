@@ -1,10 +1,10 @@
 ## Latest Release
-- Version: 1.0.2 (Stable)
+- Version: 1.0.5 (Stable)
 - Name:  Real Biometrics
-- Date:  20-Dec-2019
-- [Release Notes](Release-Notes---1.0.2)
+- Date:  08-Jan-2020
+- [Release Notes](Release-Notes---1.0.5)
 - [Source code](https://github.com/mosip/mosip-platform)
-- [Documentation](Release-Notes---1.0.2#documentation-)
+- [Documentation](Release-Notes---1.0.5#documentation-)
 
 
 ## Older Releases

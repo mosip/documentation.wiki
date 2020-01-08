@@ -125,3 +125,6 @@ When the feature or issue is completed, the contributor have to raise a pull req
 
 #### Reviewer reviews the code
  - Finally the pull request is reviewed by the reviewer and the code is merged to MOSIP. Reviewers please refer, [Pull Request test](pull-request-test.md)
+ 
+### 8. Squash and merge
+Once the reviewer is OK with the code, the feature is "Squash and merged" to the master branch. 
