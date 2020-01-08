@@ -123,13 +123,14 @@ These administrative activities are:
 
 Resident Services module will provide a host of services for a user which he/she can utilize after generation of his/her UIN. The list of services a user can avail are outlined below:
 
-1. Download e-UIN.
-2. Retrieve lost UIN.
-3. Initiate UIN Update.
-4. Request re-print UIN.
-5. Track status of UIN update.
-6. View history of Authentication Requests.
-7. Lock or Unlock UIN/VID for each ‘Auth’ type(s).
+1. Download e-UIN
+2. Retrieve lost UIN
+3. Initiate UIN Update
+4. Request re-print UIN
+5. Update UIN details
+6. Track status of UIN update
+7. View history of Authentication Requests
+8. Lock or Unlock UIN/VID for each ‘Auth’ type(s)
 
 Additionally a user can also track status of his/her UIN generation after registration. 
 These services include:
