@@ -61,7 +61,7 @@ The [code](https://github.com/mosip/mosip-platform/releases/tag/1.0.0) and [auto
 |Title	|Description|
 |------|------|
 |Modules Tested|<li> Pre-registration (UI & Server) <li> Registration Client (UI & APIs) <li> Kernel (APIs) <li> Registration Processor (Server) <li> ID Authentication (APIs) <li> ID Repo (APIs) <li> Administration (UI & APIs)|
-| Version Tag Tested|	1.0.0|
+| Version Tag Tested|	1.0.5|
 |Test Methodology| <li>  Manual <li>  Test Automation|
 |Types of testing|<li>	 Smoke <li> Functional <li>  Integration <li> 	Regression|
 |Testing Levels|![Image](_images/test_rig_automation/image1.jpg) |
