@@ -641,11 +641,16 @@ Upon receiving a request to geotag a registration machine, the system performs t
 [**Link to design**](/mosip/mosip-platform/blob/master/design/registration/registration-device-integration.md)
 
 ## 6. Language Support [**[↑]**](#table-of-contents)
-The Registration Client supports two languages, a primary language in which all pages of the application are rendered, and demographic details of an individual are also rendered in secondary language for convenience of the registration officer. The default primary and secondary languages are driven by an admin (configurable) and can be setup by the admin as required. Transliteration from the primary to secondary language is supported for registration officer entered text fields.
+The Registration Client supports two languages, a primary language in which all pages of the application are rendered, and demographic details of an individual are also rendered in secondary language for convenience of the registration officer. The default primary and secondary languages are driven by an admin configuration and can be setup by the admin as required. Transliteration from the primary to secondary language is supported for registration officer entered text fields.
 
-Note: If Primary language is marked as English/any value and Secondary language is left NULL by the admin or vice-versa, the Secondary language will be defaulted to English or vice-versa. This might result in  a scenario of both being in the same language, by design.
-
-Similarly, if both languages - Primary and Secondary are marked as Null by the admin, then both will be automatically defaulted to  English, by design.
+_Language Configuration_:
+In the below listed scenarios, system will render an error message on the Login page and inhibit Registration, and hence, the language configurations should be appropriately setup by the administrator.
+- If Primary Language is set to a specific value and Secondary Language is marked as Null/not set by Admin, or
+- If Secondary Language is set to a specific value and Primary Language is marked as Null/not set by Admin, or
+- If both Primary and Secondary Language is marked as Null/not set by Admin
+(EG: Primary set to English and Secondary not set or vice-versa),  
+then system will render the stated Error Message: “The system has encountered a technical error. Administrator to setup the necessary language configuration(s).” The error message will not have an option to exit, hence not allow the user to proceed further. On page refresh, the system will render the error message again and hence, inhibit registrations. Therefore, it is important for the administrator to setup the configurations appropriately.
+In case configurations are setup correctly, but post Login, if a sync is initiated through the option in the homepage, and then if it is identified that either Primary/Secondary language/both are not defined, then the system will render the same error message on the homepage and not allow the user to proceed further.
 
 ### 6.1 Translation [**[↑]**](#table-of-contents)
 
