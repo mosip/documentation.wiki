@@ -103,7 +103,7 @@ _Language Configuration_:
 - If Secondary Language is set to a specific value and Primary Language is marked as Null/not set by Admin, or
 - If both Primary and Secondary Language is marked as Null/not set by Admin
 (EG: Primary set to English and Secondary not set or vice-versa),  
-then system will render the stated Error Message: “The system has encountered a technical error. Administrator to setup the necessary language configuration(s).” The error message will not have an option to exit, hence not allow the user to proceed further. On page refresh, the system will render the error message again and hence, inhibit pre-registrations. Therefore, it is important for the administrator to setup the configurations appropriately.
+then system will render the stated Error Message: “The system has encountered a technical error. Administrator to setup the necessary language configuration(s).” The error message will not have an option to exit, hence not allow the user to proceed further. On page refresh, the system will render the error message again and hence, inhibit pre-registrations. 
 
 2. Considering a scenario, wherein if Primary language and Secondary language is configured to be the same, EG: English
 then:
@@ -111,6 +111,8 @@ then:
 - Values entered on the left side (Primary Language) will not be transliterated but auto-copied on the right side
 - Values on the right side will remain un-editable
 - As part of the packet, system will send/store data in one language only, if language code is identified to be the same – EG: ENG (English)
+
+Therefore, it is important for the administrator to setup the configurations appropriately.
 
 [**Link to design**](/mosip/mosip-platform/blob/master/design/pre-registration/pre-registration-transliteration-service.md)
 
