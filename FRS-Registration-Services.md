@@ -414,6 +414,8 @@ For details on the specifications of the API and validation, refer [**here**](/m
 When the registration officer opts to start a new registration or UIN update. The system determines the time of the most recent export or upload (automatic uploads and manual uploads) of registration packets.
 If the duration since the last export or upload is not more than the configured limit, then system displays the demographic details page or UIN update page. If the configured limit is exceeded, then system displays an error message.
 
+_Note_: Once all the required demographic and biometric data is captured, the registration packet is created as per the defined specifications. For New Registration, UIN Update or Lost UIN packet, the Registration Client Version Number will also be sent as part of the packet metadata information (As part of the Optional parameter)
+
 [**Link to design**](/mosip/mosip-platform/blob/master/design/registration/registration-New.md)
 
 ### 4.2 UIN Update [**[↑]**](#table-of-contents)
