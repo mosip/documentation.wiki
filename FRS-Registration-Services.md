@@ -72,6 +72,7 @@ MOSIP supports single factor and multi factor login including iris, fingerprint,
 
 System allows registration officer to provide their username, iris, fingerprint, face photo to login. The system validates the registration officer’s provided details and logs in the registration officer on successful validation.
 
+_Note_: While a User attempts to login to Registration Client, the system will match the Username and compare it with the locally stored usernames using a case-insensitive logic
 
 #### B. Temporarily lock the registration officer account after five unsuccessful login attempts.
 1. The MOSIP system temporarily locks the registration officer’s account in case he/she provides an invalid password for five times continuously to login.
