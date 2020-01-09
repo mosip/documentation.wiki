@@ -97,12 +97,20 @@ Once the Demographic Details are filled and the Documents are uploaded, if the I
 The Individual can select their language of preference, which is referred as Primary (from a list of 2 languages as set by Admin) from the Login screen, the other language from the list is considered as secondary. The Individual can then provide data in the preferred language (primary) as selected. The data in the right side of the Demographic page will be Transliterated to secondary language. The labels in the right hand side will be translated to the Secondary language. The Individual can verify the transliterated data and edit if required. The data will subsequently be stored in the database along with the respective language codes.
 
 _Language Configuration_: 
-In the below listed scenarios, system will render an error message on the Login page and inhibit Pre-registration, and hence, the language configurations should be appropriately setup by the administrator.
+
+1. In the below listed scenarios, system will render an error message on the Login page and inhibit Pre-registration, and hence, the language configurations should be appropriately setup by the administrator.
 - If Primary Language is set to a specific value and Secondary Language is marked as Null/not set by Admin, or
 - If Secondary Language is set to a specific value and Primary Language is marked as Null/not set by Admin, or
 - If both Primary and Secondary Language is marked as Null/not set by Admin
 (EG: Primary set to English and Secondary not set or vice-versa),  
 then system will render the stated Error Message: “The system has encountered a technical error. Administrator to setup the necessary language configuration(s).” The error message will not have an option to exit, hence not allow the user to proceed further. On page refresh, the system will render the error message again and hence, inhibit pre-registrations. Therefore, it is important for the administrator to setup the configurations appropriately.
+
+2. Considering a scenario, wherein if Primary language and Secondary language is configured to be the same, EG: English
+then:
+- The system will render the demographic page (with both left and right side for Primary and Secondary lnaguage) in the same language
+- Values entered on the left side (Primary Language) will not be transliterated but auto-copied on the right side
+- Values on the right side will remain un-editable
+- As part of the packet, system will send/store data in one language only, if language code is identified to be the same – EG: ENG (English)
 
 [**Link to design**](/mosip/mosip-platform/blob/master/design/pre-registration/pre-registration-transliteration-service.md)
 
