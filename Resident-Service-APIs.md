@@ -1066,14 +1066,14 @@ request: otp| Y | OTP | |
   "individualId": "9830872690593682",
   "individualIdType": "UIN",
   "otp": "123456",
-  "authType": ["bio-FMR"]
+  "authType": ["bio-FIR"]
   }
 }
 ```
 
 #### Responses:
 ##### Success Response:
-###### Status Code : 200 (OK)   
+###### Status Code : 200 (OK) 
 
 ```JSON
 {
