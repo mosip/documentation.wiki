@@ -967,7 +967,7 @@ request: otp| Y | OTP | |
   "individualId": "9830872690593682",
   "individualIdType": "UIN",
   "otp": "123456",
-  "authType": ["bio-FMR","bio-FID"]
+  "authType": ["bio-FMR","bio-FACE"]
   }
 }
 ```
