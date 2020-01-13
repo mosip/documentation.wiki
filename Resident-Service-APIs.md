@@ -268,6 +268,7 @@ request: otp| Y | OTP | |
   "transactionID": "dabed834-974f-11e9-bc42-526af7764f64",
   "individualId": "9830872690593682",
   "individualIdType": "VID",
+  "cardType": "MASKED_UIN",
   "otp": "123456"
   }
 }
@@ -355,6 +356,7 @@ request: otp| Y | OTP | |
   "transactionID": "dabed834-974f-11e9-bc42-526af7764f64",
   "individualId": "9830872690593682",
   "individualIdType": "VID",
+  "cardType": "MASKED_UIN",
   "otp": "123456"
   }
 }
