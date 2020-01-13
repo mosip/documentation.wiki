@@ -255,7 +255,7 @@ requestTime| Y |Time when Request was captured| | 2018-12-09T06:39:04.683Z
 request: transactionID| Y | Transaction ID of request | | dabed834-974f-11e9-bc42-526af7764f64
 request: individualId| Y | VID | | 9830872690593682
 request: individualIdType| Y | Allowed Type of Individual ID - VID, UIN | VID
-request: cardType| Y | Allowed Type of cardType - MASKED_UIN, UIN | UIN 
+request: cardType| Y | Allowed Type of cardType - MASKED_UIN, UIN |  
 request: otp| Y | OTP | | 
 
 
@@ -344,7 +344,7 @@ requestTime| Y |Time when Request was captured| | 2018-12-09T06:39:04.683Z
 request: transactionID| Y | Transaction ID of request | | dabed834-974f-11e9-bc42-526af7764f64
 request: individualId| Y | VID | | 9830872690593682
 request: individualIdType| Y | Allowed Type of Individual ID - VID, UIN | VID
-request: cardType| Y | Allowed Type of cardType - MASKED_UIN, UIN | UIN 
+request: cardType| Y | Allowed Type of cardType - MASKED_UIN, UIN | 
 request: otp| Y | OTP | | 
 
 
