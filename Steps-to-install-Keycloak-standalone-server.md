@@ -177,6 +177,21 @@ Here we will give the keystore we created to keycloak
 </ssl>
 ```
 
+**Add KEYCLOAK ADMIN USER**
+
+From keycloak bin directory run 
+
+```
+./add-user-keycloak.sh -u {{username}} -p {{password}}
+```
+
+
+**KEYCLOAK SERVER START**
+
+```
+ systemctl start keycloak
+```
+
 **Configure Keycloak**
 
  1. Create a new Realm.(Eg Mosip)   
@@ -230,11 +245,5 @@ email : user-attribute-ldap-mapper
                      INDIVIDUAL
 Auth => AUTH
  ```
-
-**KEYCLOAK SERVER START**
-
-```
- systemctl start keycloak
-```
  
  
