@@ -204,7 +204,7 @@ For this Example we will be configuring LDAP as user federation
  1. Go to User Federation.
  2. Create a new User Federation for LDAP.
  3. Make Edit Mode Writable.
- 4. Configure field based on your LDAP
+ 4. Configure field based on your LDAP(There are many vendors for ldap you can connect to any ldap vendor based on configurations)
  5. Go to Mappers and Create mappers for each field you want keycloak to take from LDAP
  ```
  isActive : user-attribute-ldap-mapper
