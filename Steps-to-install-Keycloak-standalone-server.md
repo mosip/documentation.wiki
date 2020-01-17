@@ -117,7 +117,7 @@ openssl pkcs12 -export -inkey{{private key pem path}} -in {{certificate pem path
 ```
 <datasource  jndi-name="java:jboss/datasources/KeycloakDS"  pool-name="KeycloakDS"  enabled="true"  use-java-context="true">
 <connection-url>jdbc:postgresql://<Host>:<Port>/{{database_name}}</connection-url>
-<driver>{{}drivername}</driver>
+<driver>{{drivername}}</driver>
 <pool>
 <max-pool-size>pool size</max-pool-size>
 </pool>
