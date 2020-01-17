@@ -195,7 +195,7 @@ From keycloak bin directory run
 **Configure Keycloak**
 
  1. Create a new Realm.(Eg Mosip)   
- 2.  Create clients for every module.(IDA,Pre-Registration,Registration-processor,Registration-Client,Auth,Resident,Mosip-Client)
+ 2.  Create clients for every module.(ida,pre-registration,registration-processor,registration-client,auth,resident,mosip-client)
  3. Enable Service Account for every Client. These clients will be used by all modules to get secret.
  
  **Configure User Federation**
