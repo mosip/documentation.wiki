@@ -196,7 +196,7 @@ From keycloak bin directory run
 
  1. Create a new Realm.(Eg Mosip)   
  2.  Create clients for every module.(ida,pre-registration,registration-processor,registration-client,auth,resident,mosip-client)
- 3. Enable Service Account for every Client. These clients will be used by all modules to get secret.
+ 3. Enable Authorization and Service Account for every Client and provide valid redirect uri. These clients will be used by all modules to get secret.
  
  **Configure User Federation**
 For this Example we will be configuring LDAP as user federation
