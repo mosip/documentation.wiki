@@ -716,9 +716,9 @@ IDR-IDS-007|Failed to retrieve data from kernel Masterdata|Error while retrievin
 ## VID Services (Private)
 These services can be used to perform various operations on VID like generate or re-generate VID, update VID status, etc.
 * [POST /idrepository/v1/vid](#post-idrepositoryv1vid)
-* [GET /idrepository/v1/vid/{VID}](#get-idrepositoryv1vidvid)
-* [PATCH /idrepository/v1/vid/{VID}](#patch-idrepositoryv1vidvid)
-* [POST /idrepository/v1/vid/{VID}/regenerate](#post-idrepositoryv1vidvidregenerate)
+* [GET /idrepository/v1/vid/{vid}](#get-idrepositoryv1vidvid)
+* [PATCH /idrepository/v1/vid/{vid}](#patch-idrepositoryv1vidvid)
+* [POST /idrepository/v1/vid/{vid}/regenerate](#post-idrepositoryv1vidvidregenerate)
 * [PATCH /idrepository/v2/vid/deactivate](#patch-idrepositoryv2viddeactivate)
 * [PATCH /idrepository/v2/vid/reactivate](#patch-idrepositoryv2vidreactivate)
 
@@ -798,11 +798,11 @@ IDR-IDC-011|Authorization Failed|Input role is not authorized to access the serv
  
 
 
-### GET /idrepository/v1/vid/{VID}        
+### GET /idrepository/v1/vid/{vid}        
 This service will retrieve associated decrypted UIN for a given VID, once VID is successfully validated.
 
 #### Resource URL
-<div>https://mosip.io/idrepository/v1/vid/{VID}</div>
+<div>https://mosip.io/idrepository/v1/vid/{vid}</div>
 
 #### Resource details
 Resource Details | Description
@@ -844,11 +844,11 @@ IDR-IDC-011|Authorization Failed|Input role is not authorized to access the serv
 
 
 
-### PATCH /idrepository/v1/vid/{VID}   
+### PATCH /idrepository/v1/vid/{vid}   
 This service will update status associated with a given VID, if the current status of VID is 'ACTIVE'.
 
 #### Resource URL
-<div>https://mosip.io/idrepository/v1/vid/{VID}</div>
+<div>https://mosip.io/idrepository/v1/vid/{vid}</div>
 
 #### Resource details
 Resource Details | Description
@@ -918,11 +918,11 @@ IDR-IDC-011|Authorization Failed|Input role is not authorized to access the serv
 
 
 
-### POST /idrepository/v1/vid/{VID}/regenerate   
+### POST /idrepository/v1/vid/{vid}/regenerate   
 This service will re-generate VID for a given VID, only if the current status of VID is 'ACTIVE', 'USED', or 'EXPIRED'.
 
 #### Resource URL
-<div>https://mosip.io/idrepository/v1/vid/{VID}/regenerate</div>
+<div>https://mosip.io/idrepository/v1/vid/{vid}/regenerate</div>
 
 #### Resource details
 Resource Details | Description
