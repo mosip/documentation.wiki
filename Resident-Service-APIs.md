@@ -673,7 +673,7 @@ request: demographics|Y| Demographic data of an Individual| |
 #### Request Body
 ```JSON
 { 
-   "id":"mosip.resident.uin",
+   "id":"mosip.resident.updateuin",
    "version":"v1",
    "requestTime":"2018-12-09T06:39:04.683Z",
    "request":{ 
@@ -702,7 +702,7 @@ request: demographics|Y| Demographic data of an Individual| |
 
 ```JSON
 {
-  "id": "mosip.resident.uin",
+  "id": "mosip.resident.updateuin",
   "version": "v1",
   "responseTime": "2018-12-09T06:39:04.683Z",
   "response": {
