@@ -14,7 +14,7 @@ The key requirements-
 
 **Steps**
 
-**Disable Authentication And Authorization: **
+**Disable Authentication And Authorization:**
 
 - Clone the commons repository
 - In kernel-auth-adapter
