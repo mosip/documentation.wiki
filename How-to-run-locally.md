@@ -2,47 +2,88 @@
 
 **Background**
 
-- Running the services locally to add or modify the features.
+This document is intended for the Open source developers. Before the contribution, the contributor might like to run the service locally. On a high level following technologies are there in MOSIP, please click on the items to refer to the knowledge base of the corresponding technologies you work. 1. Springboot 2. Vert.x 3. Angular 4. JavaFX
 
-The target users are-
+### 1. Springboot:
 
-- Open Source Developers
+In order to run any springboot services, you need the following items,
+a. Auth server
 
-The key requirements-
+b. Config server
 
-- Anyone should be able to run the code in their local.
+c. Database things necessary for the current service
 
-**Steps**
+d. Master data is optional. But, having this will help you to have the feel that you are working on some real data.
+Let's go through each one of the item and see how to make them up and running before you start your service. Each item have to be run in the sequential order.
 
-**Disable Authentication And Authorization:**
+#### a. Auth server
 
-- Clone the commons repository
-- In kernel-auth-adapter
+Every service is protected. You must pass the Auth token in the request to access the service. But, to run locally, you can disable this for the ease of development.
+
+**Steps to disable the authentication and authorization**
+
+Step i: Clone the commons repository
+
+Step ii: In kernel-auth-adapter,
+
+```
 - io.mosip.kernel.auth.adapter.config.SecurityConfig
   set to @EnableGlobalMethodSecurity(prePostEnabled = false)
 - io.mosip.kernel.auth.adapter.filter.AuthFilter
-  change method defination as below :
+  change method definition as below :
   private String[] allowedEndPoints() {
-  return new String[] {"\*\*"};
+	return new String[] {"**"};
   }
-- Do clean install of kernel-auth-adapter (mvn clean install)
+```
 
-**Running the Config Server locally**
+Step iii: Do clean install of kernel-auth-adapter
 
-- Clone the mosip-config-mt.
-- Update the urls in application-{spring.profiles.active}.properties to make sure it is hitting the locally running services.
-- Navigate to the path :
-  {localPath}/commons/kernel/kernel-config-server/target/
-- To run the jar use below command
-  java -jar -Dspring.profiles.active=native -Dspring.cloud.config.server.native.search-locations={mosip-config-mt}/config -Dspring.cloud.config.server.accept-empty=true -Dspring.cloud.config.server.git.force-pull=false -Dspring.cloud.config.server.git.cloneOnStart=false -Dspring.cloud.config.server.git.refreshRate=0 {jarName}
-- To verify the config-server, hit the below url from browser
-  http://localhost:51000/config/*/{spring.profiles.active}/{spring.cloud.config.label}/{spring.cloud.config.name}-{spring.profiles.active}.properties
+```
+mvn clean install
+```
 
-  All the values will be present in their respective bootstrap.properties
+#### b. Config server
 
-**Mandatory Services**
+All the configuration values are retrieved from the config server. Start the local config server through the following steps,
 
-- Audit service is part of all the modules, it needs to be run first before running any other services.
+**Steps to start your local config server**
+
+Step i: Clone the mosip-config-mt
+
+Step ii: Update the urls in application-{spring.profiles.active}.properties to make sure it is hitting the locally running services.
+
+Step iii: Download the latest kernel config server jar file. For example,
+https://repo.maven.apache.org/maven2/io/mosip/kernel/kernel-config-server/1.0.5/kernel-config-server-1.0.5.jar file to your local directory
+
+Step iv: Run the jar use below command,
+
+```
+  java -jar -Dspring.profiles.active=native -Dspring.cloud.config.server.native.search-locations=file:{mosip-config-mt}/config -Dspring.cloud.config.server.accept-empty=true -Dspring.cloud.config.server.git.force-pull=false -Dspring.cloud.config.server.git.cloneOnStart=false -Dspring.cloud.config.server.git.refreshRate=0 {jarName}
+```
+
+For example,
+
+```
+  java -jar -Dspring.profiles.active=native -Dspring.cloud.config.server.native.search-locations=file:D:\MOSIP\mosip-config-mt\config -Dspring.cloud.config.server.accept-empty=true -Dspring.cloud.config.server.git.force-pull=false -Dspring.cloud.config.server.git.cloneOnStart=false -Dspring.cloud.config.server.git.refreshRate=0 kernel-config-server-1.0.6-SNAPSHOT.jar
+```
+
+Step v: To verify the config-server, hit the below url from browser
+
+```
+http://localhost:51000/config/*/{spring.profiles.active}/{spring.cloud.config.label}/{spring.cloud.config.name}-{spring.profiles.active}.properties
+```
+
+For example,
+
+```
+http://localhost:51000/config/*/dev/master/kernel-dev.properties
+```
+
+NOTE: All the values will be present in their respective bootstrap.properties
+
+**Database Services**
+
+- Database service such as Audit service is part of all the modules, which needs to be run first as it will have all the audit entries corresponding to the operation performed.
 - To run the Audit service
 
   - Change the following properties in bootstrap.properties in kernel-auditmanager-service
@@ -54,12 +95,9 @@ The key requirements-
     audit_database_password={password}
     mosip.kernel.masterdata.audit-url=http://localhost:8081/v1/auditmanager/audits
 
-  - To enable H2 console and for custom Console URL, do following changes in 
-    - Add the following properties in respective bootstrap.properties
-      - spring.h2.console.enabled=true
-      - spring.h2.console.path=/admin/h2-console/
-    - Add following code in package io.mosip.kernel.auth.adapter.config.SecurityConfig in the method configure(HttpSecurity http) 
-       http.headers().frameOptions().disable();
-    - URL - http://localhost:{server.port}/{spring.h2.console.path}
+  - To enable H2 console and for custom Console URL, add following properties in respective bootstrap.properties
+    spring.h2.console.enabled=true
+    spring.h2.console.path=/admin/h2-console/
+  - URL - http://localhost:{server.port}/{spring.h2.console.path}
 
   All the values will be present in their respective bootstrap.properties
