@@ -54,9 +54,10 @@ The key requirements-
     audit_database_password={password}
     mosip.kernel.masterdata.audit-url=http://localhost:8081/v1/auditmanager/audits
 
-  - To enable H2 console and for custom Console URL, add following properties in respective bootstrap.properties
-    - spring.h2.console.enabled=true
-    - spring.h2.console.path=/admin/h2-console/
+  - To enable H2 console and for custom Console URL, do following changes in 
+    - Add the following properties in respective bootstrap.properties
+      - spring.h2.console.enabled=true
+      - spring.h2.console.path=/admin/h2-console/
     - Add following code in package io.mosip.kernel.auth.adapter.config.SecurityConfig in the method configure(HttpSecurity http) 
        http.headers().frameOptions().disable();
     - URL - http://localhost:{server.port}/{spring.h2.console.path}
