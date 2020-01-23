@@ -87,17 +87,30 @@ NOTE: All the values will be present in their respective bootstrap.properties
 - To run the Audit service
 
   - Change the following properties in bootstrap.properties in kernel-auditmanager-service
-    - spring.cloud.config.uri=http://localhost:51000/config
-    - spring.profiles.active={profile}
+
+    spring.cloud.config.uri=http://localhost:51000/config
+
+    spring.profiles.active={profile}
+
   - Change the following properties in application-{profile}.properties in
+
     audit_database_url=jdbc:h2:mem:mosip_audit (in case of H2 database)
+
     audit_database_username={username}
+
     audit_database_password={password}
+
     mosip.kernel.masterdata.audit-url=http://localhost:8081/v1/auditmanager/audits
 
   - To enable H2 console and for custom Console URL, add following properties in respective bootstrap.properties
+
     spring.h2.console.enabled=true
+
     spring.h2.console.path=/admin/h2-console/
-  - URL - http://localhost:{server.port}/{spring.h2.console.path}
+
+    URL - http://localhost:{server.port}/{spring.h2.console.path}
+```
+For example - http://localhost:8081/admin/h2-console/
+```
 
   All the values will be present in their respective bootstrap.properties
