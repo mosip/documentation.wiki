@@ -1,19 +1,27 @@
 # Approach to Run The Services Locally
 
-**Background**
+### Background
 
-This document is intended for the Open source developers. Before the contribution, the contributor might like to run the service locally. On a high level following technologies are there in MOSIP, please click on the items to refer to the knowledge base of the corresponding technologies you work. 1. Springboot 2. Vert.x 3. Angular 4. JavaFX
+This document is intended for the Open source developers. Before the contribution, the contributor might like to run the service locally. On a high level following technologies are there in MOSIP, please click on the items to refer to the knowledge base of the corresponding technologies you work. 
+
+1. Springboot 
+2. Vert.x 
+3. Angular 
+4. JavaFX
 
 ### 1. Springboot:
 
 In order to run any springboot services, you need the following items,
-a. Auth server
 
-b. Config server
+&nbsp;&nbsp;_a. Auth server_
 
-c. Database things necessary for the current service
+&nbsp;&nbsp;_b. Config server_
 
-d. Master data is optional. But, having this will help you to have the feel that you are working on some real data.
+&nbsp;&nbsp;_c. Database things necessary for the current service_
+
+&nbsp;&nbsp;_d. Master data is optional. But, having this will help you to have the feel that you are working on some real data._
+
+
 Let's go through each one of the item and see how to make them up and running before you start your service. Each item have to be run in the sequential order.
 
 #### a. Auth server
