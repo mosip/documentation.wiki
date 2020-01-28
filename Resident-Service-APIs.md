@@ -184,7 +184,6 @@ request: individualIdType| Y | Allowed Type of Individual ID - RID | RID
   "version": "v1",
   "requestTime": "2018-12-09T06:39:04.683Z",
   "request": {
-  "transactionID": "dabed834-974f-11e9-bc42-526af7764f64",
   "individualId": "9830872690593682",
   "individualIdType": "RID"
   }
