@@ -1,8 +1,8 @@
-# Approach to Run The Services Locally
+# Approach to Run The components Locally
 
 ### Background
 
-This document is intended for the Open source developers. Before the contribution, the contributor might like to run the service locally. On a high level following technologies are there in MOSIP, please click on the items to refer to the knowledge base of the corresponding technologies you work. 
+This document is intended for the Open source developers. Before the contribution, the contributor might like to run the components locally. On a high level following technologies are there in MOSIP, please click on the items to refer to the knowledge base of the corresponding technologies you work. 
 
 1. Springboot 
 2. Vert.x 
@@ -17,9 +17,11 @@ In order to run any springboot services, you need the following items,
 
 &nbsp;&nbsp;_b. Config server_
 
-&nbsp;&nbsp;_c. Database things necessary for the current service_
+&nbsp;&nbsp;_c. Audit Services_
 
-&nbsp;&nbsp;_d. Master data is optional. But, having this will help you to have the feel that you are working on some real data._
+&nbsp;&nbsp;_d. Database things necessary for the current service_
+
+&nbsp;&nbsp;_e. Optional master data_
 
 
 Let's go through each one of the item and see how to make them up and running before you start your service. Each item have to be run in the sequential order.
@@ -28,26 +30,17 @@ Let's go through each one of the item and see how to make them up and running be
 
 Every service is protected. You must pass the Auth token in the request to access the service. But, to run locally, you can disable this for the ease of development.
 
-**Steps to disable the authentication and authorization**
+**Steps to disable the authorization**
 
-Step i: Clone the commons repository
-
-Step ii: In kernel-auth-adapter,
+Step i: Start your service with the following run time parameters,
 
 ```
-- io.mosip.kernel.auth.adapter.config.SecurityConfig
-  set to @EnableGlobalMethodSecurity(prePostEnabled = false)
-- io.mosip.kernel.auth.adapter.filter.AuthFilter
-  change method definition as below :
-  private String[] allowedEndPoints() {
-	return new String[] {"**"};
-  }
+java –jar {jar Name} -Dspring.profiles.active=local -Dspring.autoconfigure.exclude[0]=org.springframework.boot.autoconfigure.security.servlet.SecurityAutoConfiguration
 ```
 
-Step iii: Do clean install of kernel-auth-adapter
-
+For example, 
 ```
-mvn clean install
+java –jar kernel-applicanttype-service -Dspring.profiles.active=local -Dspring.autoconfigure.exclude[0]=org.springframework.boot.autoconfigure.security.servlet.SecurityAutoConfiguration
 ```
 
 #### b. Config server
@@ -56,23 +49,31 @@ All the configuration values are retrieved from the config server. Start the loc
 
 **Steps to start your local config server**
 
-Step i: Clone the mosip-config-mt
+Step i: Clone the mosip-config-mt to your local machine. For example, clone to "D:\MOSIP\" folder. 
 
 Step ii: Update the urls in application-{spring.profiles.active}.properties to make sure it is hitting the locally running services.
 
-Step iii: Download the latest kernel config server jar file. For example,
-https://repo.maven.apache.org/maven2/io/mosip/kernel/kernel-config-server/1.0.5/kernel-config-server-1.0.5.jar file to your local directory
-
-Step iv: Run the jar use below command,
+Step iii: Download the kernel config server jar file to your local directory. 
 
 ```
-  java -jar -Dspring.profiles.active=native -Dspring.cloud.config.server.native.search-locations=file:{mosip-config-mt}/config -Dspring.cloud.config.server.accept-empty=true -Dspring.cloud.config.server.git.force-pull=false -Dspring.cloud.config.server.git.cloneOnStart=false -Dspring.cloud.config.server.git.refreshRate=0 {jarName}
+https://repo.maven.apache.org/maven2/io/mosip/kernel/kernel-config-server/{version}/kernel-config-server-{version}.jar
+```
+
+For example,
+```
+https://repo.maven.apache.org/maven2/io/mosip/kernel/kernel-config-server/1.0.5/kernel-config-server-1.0.5.jar
+```
+
+Step iv: Run the jar use below command. {mosip-config-mt_folder_path} is the path of your cloned mosip-config-mt repository as in the 'Step i'
+
+```
+  java -jar -Dspring.profiles.active=native -Dspring.cloud.config.server.native.search-locations=file:{mosip-config-mt_folder_path}/config -Dspring.cloud.config.server.accept-empty=true -Dspring.cloud.config.server.git.force-pull=false -Dspring.cloud.config.server.git.cloneOnStart=false -Dspring.cloud.config.server.git.refreshRate=0 {jarName}
 ```
 
 For example,
 
 ```
-  java -jar -Dspring.profiles.active=native -Dspring.cloud.config.server.native.search-locations=file:D:\MOSIP\mosip-config-mt\config -Dspring.cloud.config.server.accept-empty=true -Dspring.cloud.config.server.git.force-pull=false -Dspring.cloud.config.server.git.cloneOnStart=false -Dspring.cloud.config.server.git.refreshRate=0 kernel-config-server-1.0.6-SNAPSHOT.jar
+  java -jar -Dspring.profiles.active=native -Dspring.cloud.config.server.native.search-locations=file:D:\MOSIP\mosip-config-mt\config -Dspring.cloud.config.server.accept-empty=true -Dspring.cloud.config.server.git.force-pull=false -Dspring.cloud.config.server.git.cloneOnStart=false -Dspring.cloud.config.server.git.refreshRate=0 kernel-config-server-1.0.6.jar
 ```
 
 Step v: To verify the config-server, hit the below url from browser
@@ -84,23 +85,29 @@ http://localhost:51000/config/*/{spring.profiles.active}/{spring.cloud.config.la
 For example,
 
 ```
-http://localhost:51000/config/*/dev/master/kernel-dev.properties
+http://localhost:51000/config/*/local/master/kernel-local.properties
 ```
 
-NOTE: All the values will be present in their respective bootstrap.properties
+NOTE: 
+i. The global properties are present in "application-{profile}.properties". For example, "application-local.properties".
+ii. The properties for the module will be present in their respective "bootstrap.properties". If you are working on Kernel module, you can find the properties in "kernel-{profile}.properties". For example, "kernel-local.properties".
 
-**Database Services**
+#### c. Audit Services
 
-- Database service such as Audit service is part of all the modules, which needs to be run first as it will have all the audit entries corresponding to the operation performed.
-- To run the Audit service
+Most of the components uses Audit services. If the audit service is not running, the Springboot component will fail. So, it is a must for a Springboot service contributor to run the Audit service, before he start his service. 
 
-  - Change the following properties in bootstrap.properties in kernel-auditmanager-service
+Pre-requisties:
+a. Config server should be up and running, as mentioned in the previous 'b. Config server' section. 
+
+**Steps to start Audit manager in your local machine**
+  
+Step i: Change the following properties in bootstrap.properties in kernel-auditmanager-service
 
     spring.cloud.config.uri=http://localhost:51000/config
 
     spring.profiles.active={profile}
 
-  - Change the following properties in application-{profile}.properties in
+Step ii: Change the following properties in application-{profile}.properties in
 
     audit_database_url=jdbc:h2:mem:mosip_audit (in case of H2 database)
 
@@ -110,15 +117,70 @@ NOTE: All the values will be present in their respective bootstrap.properties
 
     mosip.kernel.masterdata.audit-url=http://localhost:8081/v1/auditmanager/audits
 
-  - To enable H2 console and for custom Console URL, add following properties in respective bootstrap.properties
+Step iii: Use the H2DB for Audit datbaase. To enable H2 console and for custom Console URL, add following properties in  bootstrap.properties
 
     spring.h2.console.enabled=true
 
     spring.h2.console.path=/admin/h2-console/
 
-    URL - http://localhost:{server.port}/{spring.h2.console.path}
+Step iv: Optionally, if you want to open the H2DB console, open the following URL, 
+
 ```
-For example - http://localhost:8081/admin/h2-console/
+http://localhost:{server.port}/{spring.h2.console.path}
 ```
 
-  All the values will be present in their respective bootstrap.properties
+For example, 
+```
+http://localhost:8081/admin/h2-console/
+```
+
+#### d. Database things necessary for the current service
+Almost all the services need some persistence to save the data. Since the developer should not be bothered with the setting up of a RDBMS, in-built H2DB is used. When the contributor starts working on any Springboot module, he shall configure the below properties, 
+
+Pre-requisties:
+a. Config server should be up and running, as mentioned in the previous 'b. Config server' section. 
+
+**Steps to start the service with in-built H2DB**
+  
+Step i: Change the following properties in bootstrap.properties in kernel-auditmanager-service
+
+    spring.cloud.config.uri=http://localhost:51000/config
+
+    spring.profiles.active={profile}
+
+Step ii: Change the following properties in application-{profile}.properties in
+
+    {module_name}_database_url=jdbc:h2:mem:mosip_{module_name} (in case of H2 database)
+
+    {module_name}_database_username={username}
+
+    {module_name}_database_password={password}
+
+Step iii: Use the H2DB for Audit datbaase. To enable H2 console and for custom Console URL, add following properties in  bootstrap.properties
+
+    spring.h2.console.enabled=true
+
+    spring.h2.console.path=/admin/h2-console/
+
+Step iv: Optionally, if you want to open the H2DB console, open the following URL, 
+
+```
+http://localhost:{server.port}/{spring.h2.console.path}
+```
+
+For example, 
+```
+http://localhost:8081/admin/h2-console/
+```
+
+NOTE: If you are running multiple service, make sure that your H2DB port numbers doesn't collide.
+
+#### e. Optional master data
+Master data is optional. But, having this will help you to have the feel that you are working on some real data.
+
+Pre-requisties:
+a. Config server should be up and running, as mentioned in the previous 'b. Config server' section. 
+
+**Steps to start the master data service with in-built H2DB**
+
+&lt;TODO&gt;
