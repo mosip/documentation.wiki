@@ -81,7 +81,7 @@ In both the cases, the individual’s information is securely packaged and sent 
 A country decides the channel and data attributes that can be updated for the individual. In the current implementation, 
 
 1. An individual can update his/her demographic and biometric information when he/she visits the registration center.
-1. An individual can update his/her deomgraphic information when he/she uses the resident portal.
+1. An individual can update his/her demographic information when he/she uses the resident portal.
 
 
 [**Link to design**](/mosip/mosip-platform/blob/master/design/registration-processor/Approach_for_update_packet.md)
