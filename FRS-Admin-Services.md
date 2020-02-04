@@ -2,10 +2,10 @@
 
   * [1. Master Data Management](#1-master-data-management-) 
     * [1.1 Location Hierarchy - Create/Read/Update/Delete](#11-location-hierarchy---createreadupdatedelete-) _(ADM_FR_1.1)_
-    * [1.2 List of Holidays - Create/Read/Update/Delete (WIP)](#12-list-of-holidays---createreadupdatedelete-) _(ADM_FR_1.2)_
+    * [1.2 List of Holidays - Create/Read/Update](#12-list-of-holidays---createreadupdatedelete-) _(ADM_FR_1.2)_
     * [1.3 Biometric Authentication Type - Create/Read (WIP)](#13-biometric-authentication-type---createread-) _(ADM_FR_1.3)_
     * [1.4 Biometric Attribute Type - Create/Read (WIP)](#14-biometric-attribute-type---createread-) _(ADM_FR_1.4)_
-    * [1.5 Gender - Create/Read/Update/Delete (WIP)](#15-gender---createreadupdatedelete-) _(ADM_FR_1.5)_
+    * [1.5 Gender - Create/Read/Update](#15-gender---createreadupdatedelete-) _(ADM_FR_1.5)_
     * [1.6 Document Category - Create/Read/Update/Delete (WIP)](#16-document-category---createreadupdatedelete-) _(ADM_FR_1.6)_
     * [1.7 Document Type - Create/Update/Delete](#17-document-type---createupdatedelete-) _(ADM_FR_1.7)_
     * [1.8 Applicant Type - Document Category - Document Type Mapping - Read (WIP)](#18-applicant-type---document-category---document-type-mapping---read-) _(ADM_FR_1.8)_
@@ -311,42 +311,43 @@ On receiving a request to fetch the List of Biometric Attributes with input para
 ### 1.5 Gender - Create/Read/Update/Delete [**[↑]**](#table-of-contents)
 #### A. Create Gender Types in Master Database
 
-On receiving a request to add a Gender Type with the input parameters (code, name, lang_code and is_active), the system stores the Gender Type in the Database as per the below steps:
-1. Validates if all required input parameters have been received as listed below for each specific request
-   * code - character (16) - Mandatory
-   * name - character (64) - Mandatory
-   * lang_code - character (3) - Mandatory
-   * is_active - boolean - Mandatory
-2. Responds with the Gender Type Code and Language Code for the Gender Type created successfully
-1. The component restricts the bulk creation of Master Data
-1. Responds to the source with the appropriate message
-1. In case of Exceptions, system will trigger error messages as received from the Database.
+1. This API should only be accessible to Global Admin
+2. The API should accept only the below parameters
+   * name - Character - 64 - Mandatory
+   * lang_code - Character - 3 - Mandatory
+   * is_active - boolean (true/false) - Mandatory
+3. All the mandatory input parameter(s) should be present in the reqeust. If not, throw an appropriate error message
+4. The API should validate the data type and length for each attribute as mentioned above.
+5. In case of any failed validation, API should respond with appropriate error message. Refer messages section
+6. API should perfrom below multi-language validations on the Gender Type data recieved
+7. If, the data is recieved in secondary language and the data for primary language is not present in the database, the API should not allow creation of the Gender Type and throw an error message. Refer messages section
+8. If in the request, all the mandatory data is received in primary langauge but not in the secondary langauge, API should store the data but mark the Gender Type as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
+9. If all the above validations are successfull, the API should store the data the the database
+Gender Type Code should be generated at the back-end for any Gender Type added using a UUID generator
+10. API should store cr_by as the Username of the user who is accessing this API
+11. API should store cr_dtimes as the date-time at which the user is creating the Gender Type
+12. API should only allow creation of one record at a time and should restrict bulk creation
+13. API should audit the relevant data when the API is called successfully or when an error is encountered
  
-#### B. Update and Delete a Gender Type in Gender Type Master Database
-
-#### (i) Update
+#### B. Update a Gender Type in Gender Type Master Database
 
 On receiving a request to update a Gender Type with the input parameters (code, name, lang_code and is_active), the system updates the Gender Type in the Gender Type Database for the code received as per the below steps:
-1. Validates if all required input parameters have been received as listed below for each specific request
-   * code - character (16) - Mandatory
-   * name - character (64) - Mandatory
-   * lang_code - character (3) - Mandatory
-   * is_active - boolean - Mandatory
-2. For the code received in the request, replaces all the data received in the request against the data existing in the Gender Type database against the same code.
-1. Deleted record are not be updated
-1. Responds with data not found error if deleted record is received in the request
-1. Responds with the Gender Type Code and Language Code for the Gender Type updated successfully
-1. In case of Exceptions, system triggers relevant error messages.
-#### (ii) Delete
-
-On receiving a request to delete a Gender Type with the input parameters (code),  the system updates the is_deleted flag to true in the Gender Type Database against the code received as per the below steps:
-1. Validates if all required input parameters have been received as listed below for each specific request
-   * code - int - Mandatory
-2. Delete all records for the code received
-1. Deleted record are not be deleted again
-1. Responds with data not found error if deleted record is received in the request
-1. Responds with the Gender Type Code for the Gender Type deleted successfully
-1. In case of Exceptions, system triggers relevant error messages. 
+1. This API should only be accessible to Global Admin
+2. The API should accept only the below parameters
+   * code - Character - 36 - Mandatory
+   * name - Character - 64 - Mandatory
+   * lang_code - Character - 3 - Mandatory
+   * is_active - boolean (true/false) - Mandatory
+3. All the mandatory input parameter(s) should be present in the reqeust. If not, throw an appropriate error message
+4. The API should validate the data type and length for each attribute as mentioned above.
+5. In case of any failed validation, API should respond with appropriate error message. Refer messages section
+6. If all the above validations are successfull, the API should update the data in the database agianst the code received
+7. API should perfrom below multi-language validations on the Gender Type data recieved
+8. If in the database, all the mandatory data is present in primary langauge but not in the secondary langauge, API should update the data but mark the Gender Type as Inactive (is_acitve = false) regardless of what is received in the request for 9. is_active flag
+10. API should store upd_by as the Username of the user who is accessing this API
+11. API should store upd_dtimes as the date-time at which the user is modiying the Gender Type details
+12. API should only allow creation of one record at a time and should restrict bulk creation
+13. API should audit the relevant data when the API is called successfully or when an error is encountered
 
 #### C. Check the existence of a Gender in Master Database
 
