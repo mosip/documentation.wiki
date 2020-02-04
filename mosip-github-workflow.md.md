@@ -2,31 +2,34 @@
 
  a. Choose any of the following respositories for which you wish to contribute, 
 
-	https://github.com/mosip/mosip-platform
+	https://github.com/mosip/commons
 
-	https://github.com/mosip/mosip-ref-impl
+	https://github.com/mosip/pre-registration
+
+	https://github.com/mosip/id-authentication
+
+	https://github.com/mosip/admin-services
 
 	https://github.com/mosip/mosip-functional-tests
 
-	https://github.com/mosip/mosip-docs
-
+	https://github.com/mosip/documentation
 
  b. From the github website in the browser, click the Fork button on the right top of the page, to fork MOSIP repository
 
 ### 2. Clone the fork to local machine
  - Go to github website in browser and switch to forked repository. Click the button "Clone or download" from the top right area. Copy the clone URL. 
- - Create your directory and clone the repository for which you wish to contribute. For example, if you wish to contribute to "mosip-platform", execute the following command. 
+ - Create your directory and clone the repository for which you wish to contribute. For example, if you wish to contribute to "https://github.com/mosip/commons" repository, execute the following command. 
 
 ```sh
-git clone https://github.com/kumarps/mosip-platform.git
-cd mosip-platform
-git remote add upstream https://github.com/mosip/mosip-platform.git
+git clone https://github.com/mosip/commons.git
+cd commons
+git remote add upstream https://github.com/mosip/commons.git
 ```
 NOTE: 
  - You are cloning the forked repository in the above step. 
  - You are adding the upstream of the main git repository. 
 
-Go inside the newly created cloned folder and execute the 
+Go inside the newly created cloned folder and execute the following, 
 
 #### Never push to upstream master
  - IMPORTANT: Make sure that you never push to upstream master
@@ -58,10 +61,10 @@ b. Create your own feature branch, in case, if you want to add a feature.
 git checkout -b feature/${JIRA_ID}
 ```
 
-c. Create your own issue branch, in case, if you want are working in a issue fix. 
+c. Create your own issue branch, in case, if you want are working in a bug fix. 
 
 ```sh
-git checkout -b issue/${JIRA_ID}
+git checkout -b bug/${JIRA_ID}
 ```
 
 ### 4. Keeping your branch synced
@@ -119,7 +122,7 @@ When the feature or issue is completed, the contributor have to raise a pull req
 
 #### Get your code reviewed
  - Following are the steps to raise a pull request, 
-	1. Visit your fork in the URL, `https://github.com/${user}/${repo-name}`. For example, `https://github.com/kumarps/mosip-platform`
+	1. Visit your fork in the URL, `https://github.com/${user}/${repo-name}`. For example, `https://github.com/kumarps/commons`
 	2. Switch to your branch
 	2. Click the `Pull Request` button.
 
