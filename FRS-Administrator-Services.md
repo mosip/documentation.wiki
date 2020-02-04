@@ -127,7 +127,7 @@ The Admin can filter the list of Registration Centers based on following paramet
 
 Besides the list view, an administrator can also view the detail of a Registration Center by clinking on a Center Name in the List view. This Detail view shows all the details of a Registration Center in all the country configured languages.
 
-The Registration Center List View Screen is built using a templatized approach. Please refer [Section 6.2](#62-view-master-data-for-each-table) below for more details.
+The Registration Center List View Screen is built using a templatized approach. Please refer [Section 6.2](#62-view-master-data-for-each-table-) below for more details.
 
 #### 5.1.2 Create Center [**[↑]**](#table-of-contents)
 An Admin can create a Center by providing necessary mandatory details. A Center needs to be created in both configured Primary and Secondary language. Although the Portal will allow creation of a Center in only primary language but will not allow activation of that Center until data for that Center is not updated for all the languages.
@@ -174,7 +174,7 @@ The Admin can filter the list of Registration Centers based on following paramet
 
 Besides the list view, an Administrator can also view the detail of a Machine by clinking on a Machine Name in the List view. This Detail view shows all the details of a Machine in all the country configured languages.
 
-The Machine List View Screen is built using a templatized approach. Please refer [Section 6.2](#62-view-master-data-for-each-table) below for more details.
+The Machine List View Screen is built using a templatized approach. Please refer [Section 6.2](#62-view-master-data-for-each-table-) below for more details.
 
 #### 5.2.2 Create Machine [**[↑]**](#table-of-contents)
 An Admin can create a Machine by providing necessary mandatory details. A Machine needs to be created in both configured Primary and Secondary language. Although the Portal will allow creation of the Machine in only primary language but will not allow activation of that Machine until data for that Machine is not updated for all the languages. 
@@ -227,7 +227,7 @@ The Admin can filter the list of Registration Centers based on following paramet
 
 Besides the list view, an Administrator can also view the detail of a Device by clinking on a Device Name in the List view. This Detail view shows all the details of a Device in all the country configured languages.
 
-The Device List View Screen is built using a templatized approach. Please refer [Section 6.2](#62-view-master-data-for-each-table) below for more details.
+The Device List View Screen is built using a templatized approach. Please refer [Section 6.2](#62-view-master-data-for-each-table-) below for more details.
 
 #### 5.3.2 Create Device [**[↑]**](#table-of-contents)
 An Admin can create a Device by providing necessary mandatory details. A Device needs to be created in both configured Primary and Secondary languages. Although the Portal will allow creation of the Device in only primary language but will not allow activation of that Device until data for that Device is not updated for all the languages. 
@@ -312,7 +312,7 @@ API Link: Please refer to API Spec for Registration Center [Search API](/mosip/m
 Document types is the list of Documents a country will configure for the users to give during registrations. 
 
 #### A. View Document Types [**[↑]**](#table-of-contents)
-The Global Admin can view list of all the available Document Types on the Admin UI portal. The portal shows both activated or deactivated Document Types. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table). The Admin can filter the list of Document Types based on Document Name(Search box) and Status (Drop-down).
+The Global Admin can view list of all the available Document Types on the Admin UI portal. The portal shows both activated or deactivated Document Types. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table-). The Admin can filter the list of Document Types based on Document Name(Search box) and Status (Drop-down).
 
 #### B. Create/Update Document Types [**[↑]**](#table-of-contents)
 Using the portal, the Global Admin can create the document type providing the Document name and description if applicable.  
@@ -332,7 +332,7 @@ For more details on the API used, please refer to [**section**](/mosip/mosip-doc
 #### 6.3.2 Manage Document Categories (View, Create, Update) [**[↑]**](#table-of-contents)
 #### A. View Document Categories [**[↑]**](#table-of-contents)
 
-The Global Admin can view list of all the available Document Categories as created by the Country in Masterdata. The portal shows both activated or deactivated Document Categories. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table). The Admin can filter the list of Document Categories based on Status (Drop-down).
+The Global Admin can view list of all the available Document Categories as created by the Country in Masterdata. The portal shows both activated or deactivated Document Categories. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table-). The Admin can filter the list of Document Categories based on Status (Drop-down).
 
 #### B. Create/Update Document Categories [**[↑]**](#table-of-contents)
 
@@ -359,7 +359,7 @@ For more details on the API used, please refer to [**section**](/mosip/mosip-doc
 
 #### 6.3.4 Manage Location Data (View, Create, Update, Activate, Deactivate) [**[↑]**](#table-of-contents)
 #### A. View Location Data [**[↑]**](#table-of-contents)
-The Global Admin can view list of all the Locations created by the country on the Admin UI portal. This list of locations defined shows up on the Pre-Registration and Registration UI while typing the address. The portal shows both activated or deactivated Locations Types. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table). The Admin can filter the list of Locations based on Status (Drop-down) and each Location level (Search Box).
+The Global Admin can view list of all the Locations created by the country on the Admin UI portal. This list of locations defined shows up on the Pre-Registration and Registration UI while typing the address. The portal shows both activated or deactivated Locations Types. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table-). The Admin can filter the list of Locations based on Status (Drop-down) and each Location level (Search Box).
 
 #### B. Create/Update Location Data [**[↑]**](#table-of-contents)
 Using the portal, Global Admin can create/update the location data by providing location name and the parent hierarchy of that location. A location needs 
@@ -380,7 +380,7 @@ For more details on the API used, please refer to [**section**](/mosip/mosip-doc
 #### 6.3.5 Manage Blacklisted Words (View, Create, Update, Activate, Deactivate) [**[↑]**](#table-of-contents)
 
 #### A. View Blacklisted Words [**[↑]**](#table-of-contents)
-The Global Admin can view list of all the available Blacklisted words on the Admin UI portal. The portal shows both activated or deactivated Blacklisted words. Blacklisted words in the only Masterdata which is language independent and will show the data in all the languages unlike the rest of the Masterdata tables which will show data only in primary language. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table). The Admin can filter the list of Blacklisted Words based on Status (Drop-down), Word (Search Box) and Language (Drop-Down).
+The Global Admin can view list of all the available Blacklisted words on the Admin UI portal. The portal shows both activated or deactivated Blacklisted words. Blacklisted words in the only Masterdata which is language independent and will show the data in all the languages unlike the rest of the Masterdata tables which will show data only in primary language. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table-). The Admin can filter the list of Blacklisted Words based on Status (Drop-down), Word (Search Box) and Language (Drop-Down).
 
 #### B. Create/Update Blacklisted Word [**[↑]**](#table-of-contents)
 
@@ -402,7 +402,7 @@ For more details on the API used, please refer to [**section**](/mosip/mosip-doc
 #### A. View Registration Center Types [**[↑]**](#table-of-contents)
 
 Registration Center Type indicates the type of Centers a country can have. Some examples can be Regular, Mobile, temporary etc. The Global Admin can view list of all the available Registration Center Types on the Admin UI portal. A Registration Center while creation, can be assigned to a Center Type as defined by the country.
-The portal shows both activated or deactivated Center Types. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table). The Admin can filter the list of Center Types based on Status (Drop-down).
+The portal shows both activated or deactivated Center Types. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table-). The Admin can filter the list of Center Types based on Status (Drop-down).
 
 #### B. Create/Update Registration Center Types [**[↑]**](#table-of-contents)
 
@@ -417,7 +417,7 @@ For more details on the API used, please refer to [**section**](/mosip/mosip-doc
 #### 6.3.7 Manage Machine Types (View, Create, Update) [**[↑]**](#table-of-contents)
 #### A. View Machine Types [**[↑]**](#table-of-contents)
 Machine Type indicates the type of Machines a country uses to take registrations. The Global Admin can view list of all the Machine Types on the Admin UI portal. A Machine while creation, can be assigned to a Machine Types as defined by the country.
-The portal shows both activated or deactivated Machine Types. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table).
+The portal shows both activated or deactivated Machine Types. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table-).
 
 #### B. Create/Update Machine Types [**[↑]**](#table-of-contents)
 
@@ -434,7 +434,7 @@ For more details on the API used, please refer to [**section**](/mosip/mosip-doc
 #### A. View Machine Specifications [**[↑]**](#table-of-contents)
 
 Machine specification indicates the Brand, Make and Model of a Machine a country uses to take registrations. The Global Admin can view list of all the Machine Specifications on the Admin UI portal. A Machine while creation, can be assigned to a Machine Specification as required by the country.
-The portal shows both activated or deactivated Machine Specification. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table). The Admin can filter the list of Machine Specifications based on Status (Drop-down), Name (Search Box), Brand (Search Box), Model (Search Box), and Machine type (Search Box).
+The portal shows both activated or deactivated Machine Specification. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table-). The Admin can filter the list of Machine Specifications based on Status (Drop-down), Name (Search Box), Brand (Search Box), Model (Search Box), and Machine type (Search Box).
 
 #### B. Create/Update Machine Specifications [**[↑]**](#table-of-contents)
 
@@ -451,7 +451,7 @@ For more details on the API used, please refer to [**section**](/mosip/mosip-doc
 #### A. View Device Types [**[↑]**](#table-of-contents)
 
 Device Type indicates the type of Devices a country uses to take registrations. This device types includes Fingerprint scanner, Iris Scanner, Web camera, Document scanner etc. The Global Admin can view list of all the Device Types on the Admin UI portal. A Device while creation, can be assigned to a Device Types as defined by the country.
-The portal shows both activated or deactivated Device Types. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table). The Admin can filter the list of Device types based on Status (Drop-down) and  Name (Search Box).
+The portal shows both activated or deactivated Device Types. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table-). The Admin can filter the list of Device types based on Status (Drop-down) and  Name (Search Box).
 
 #### B. Create/Update Device Types [**[↑]**](#table-of-contents)
 
@@ -468,7 +468,7 @@ For more details on the API used, please refer to [**section**](/mosip/mosip-doc
 #### A. View Device Specifications [**[↑]**](#table-of-contents)
 
 Device specification indicates the Brand, Make and Model of a Device a country uses to take registrations. The Global Admin can view list of all the Device Specifications on the Admin UI portal. A Device while creation, can be assigned to a Device Specification as required by the country.
-The portal shows both activated or deactivated Device Specification. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table). The Admin can filter the list of Device Specifications based on Status (Drop-down), Name (Search Box) and Device type (Search Box).
+The portal shows both activated or deactivated Device Specification. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table-). The Admin can filter the list of Device Specifications based on Status (Drop-down), Name (Search Box) and Device type (Search Box).
 
 #### B. Create/Update Device Specifications [**[↑]**](#table-of-contents)
 
@@ -485,7 +485,7 @@ For more details on the API used, please refer to [**section**](/mosip/mosip-doc
 #### A. View Individual Types [**[↑]**](#table-of-contents)
 
 Individual Type indicates the category in which a country might want to categorize residents in. Foreigner, Non-Foreigner, Immigrant are some examples of Individual Types. These can be defined by the country in Masterdata are required by them. The Global Admin can view list of all the defined Individual Types on the Admin UI portal.
-The portal shows both activated or deactivated Individual Types. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table).
+The portal shows both activated or deactivated Individual Types. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table-).
 
 #### B. Create/Update Individual Types [**[↑]**](#table-of-contents)
 
@@ -502,7 +502,7 @@ For more details on the API used, please refer to [**section**](/mosip/mosip-doc
 #### A. View List of Holidays [**[↑]**](#table-of-contents)
 
 List of Holiday defines all the public holiday a applicable for a country. These holidays are on of the criteria for Pre-Registration to generate appointments. The holidays only define the public holidays and not the week-end days for the country. The Global Admin can view list of all the defined Holidays on the Admin UI portal.
-The portal shows both activated or deactivated Holidays. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table). The Admin can filter the list of Holidays based on Status (Drop-down), Date Range (Search Box) and Name (Search Box).
+The portal shows both activated or deactivated Holidays. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table-). The Admin can filter the list of Holidays based on Status (Drop-down), Date Range (Search Box) and Name (Search Box).
 
 #### B. Create/Update Holidays [**[↑]**](#table-of-contents)
 
@@ -519,7 +519,7 @@ For more details on the API used, please refer to [**section**](/mosip/mosip-doc
 #### A. View List of Templates [**[↑]**](#table-of-contents)
 
 List of Templates contains all the notification templates used by MOSIP to send notifications to the Users or Residents. This notification includes OTP notification, Acknowledgment Notifications etc. Even acknowledgement shown on the Pre-Registration UI is defined in the template Masterdata. Each template in the Masterdata has a description defined for it which indicates as to where the template is being used in MOSIP. The Global Admin can view list of all the defined Holidays on the Admin UI portal.
-The portal shows both Activated or Deactivated Templates. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table). The Admin can filter the list of Templates based on Status (Drop-down), Name (Search Box), Module Name (Drop-down) and Module ID (Drop-down).
+The portal shows both Activated or Deactivated Templates. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table-). The Admin can filter the list of Templates based on Status (Drop-down), Name (Search Box), Module Name (Drop-down) and Module ID (Drop-down).
 
 #### B. Create/Update Templates [**[↑]**](#table-of-contents)
 
@@ -536,7 +536,7 @@ For more details on the API used, please refer to [**section**](/mosip/mosip-doc
 #### A. View Titles [**[↑]**](#table-of-contents)
 
 List of Titles contains all the salutations defined by a country in all the country defined languages. The Global Admin can view list of all the defined Holidays on the Admin UI portal.
-The portal shows both Activated or Deactivated Titles. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table). The Admin can filter the list of Titles based on Status (Drop-down).
+The portal shows both Activated or Deactivated Titles. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table-). The Admin can filter the list of Titles based on Status (Drop-down).
 
 #### B. Create/Update a Title [**[↑]**](#table-of-contents)
 
@@ -553,7 +553,7 @@ For more details on the API used, please refer to [**section**](/mosip/mosip-doc
 #### A. View Gender Types [**[↑]**](#table-of-contents)
 
 List of Gender Types contains all the Gender types defined by a country. The Global Admin can view list of all the defined Genders on the Admin UI portal.
-The portal shows both Activated or Deactivated Gender types. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table). 
+The portal shows both Activated or Deactivated Gender types. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table-). 
 
 #### B. Create/Update Gender Types [**[↑]**](#table-of-contents)
 
