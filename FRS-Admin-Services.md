@@ -719,8 +719,8 @@ On receiving a request to update a Title with the input parameters (code, name, 
 4. The API should validate the data type and length for each attribute as mentioned above.
 5. In case of any failed validation, API should respond with appropriate error message. Refer messages section
 6. If all the above validations are successfull, the API should update the data in the database agianst the code received
-API should perfrom below multi-language validations on the Title data recieved
-7. If in the database, all the mandatory data is present in primary langauge but not in the secondary langauge, API should update the data but mark the Title as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
+7. API should perfrom below multi-language validations on the Title data recieved
+8. If in the database, all the mandatory data is present in primary langauge but not in the secondary langauge, API should update the data but mark the Title as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
 9. API should store upd_by as the Username of the user who is accessing this API
 10. API should store upd_dtimes as the date-time at which the user is modiying the Title details
 11. API should only allow creation of one record at a time and should restrict bulk creation
@@ -810,27 +810,38 @@ parameters (code, descr, lang_code and is_active), the system stores the Templat
 4. In case of Exceptions, system triggers relevant error messages as listed below.
 
 
-### 1.14 List of Templates - Create/Read/Update/Delete [**[↑]**](#table-of-contents)
+### 1.14 List of Templates - Create/Read/Update [**[↑]**](#table-of-contents)
 
 #### A. Create Template in the Master Database
 
 On receiving a request to add a Template with the input parameters (id, name, descr, file_format_code, model, file_txt, module_id, module_name, template_typ_code, lang_code and is_active), the system stores the Template in the Database and performs the following steps:
 
-1. Validates if all required input parameters have been received as listed below for each specific request
-   * id- character (36) - Mandatory
-   * name - character (128) - Mandatory
-   * descr - character (256) - Optional
-   * file_format_code - character (36) – Mandatory (refers to a Template File Format stored in Template File Format Masterdata)
-   * model - character (128) - Optional
-   * file_txt - character (4086) - Optional
-   * module_id - character (36) - Optional
-   * module_name - character (128) - Optional
-   * template_typ_code - character (36) – Mandatory (refers to a Template Type stored in Template Type Masterdata)
-   * lang_code - character (3) - Mandatory
-   * is_active - boolean - Mandatory
-2. Responds with the Template Id and Language Code for the Template created successfully
-1. The component restricts the bulk creation of Master Data
-1. In case of Exceptions, system triggers relevant error messages. 
+1. This API should only be accessible to Global Admin
+2. The API should accept only the below parameters
+   * name - Character - 128 - Mandatory
+   * descr - Character - 256 - Optional
+   * file_format_code - 36 - Mandatory
+   * model - Character - 128 - Optional
+   * file_txt - Character - 4086 - Mandatory
+   * module_id - Character - 36 - Mandatory
+   * module_name - Character - 128 - Mandatory
+   * template_typ_code - Character - 36 - Mandatory
+   * lang_code - Character - 3 - Mandatory
+   * is_active - boolean (true/false) - Mandatory
+3. All the mandatory input parameter(s) should be present in the reqeust. If not, throw an appropriate error message
+4. The API should validate the data type and length for each attribute as mentioned above.
+5. In case of any failed validation, API should respond with appropriate error message.
+6. ‘file_format_code’ received should be from list of ‘codes’ from 'template_file_format’ masterdata table
+   * If not, the API should throw an error.
+7. ‘template_typ_code' received should be from list of ‘codes’ from 'template_type’ masterdata table
+   * If not, the API should throw an error.
+8. If all the above validations are successfull, the API should update the data in the database agianst the id received
+9. API should perfrom below multi-language validations on the Template data recieved
+10. If in the database, all the mandatory data is present in primary langauge but not in the secondary langauge, API should update the data but mark the Template as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
+11. API should store upd_by as the Username of the user who is accessing this API
+12. API should store upd_dtimes as the date-time at which the user is modiying the Template details
+13. API should only allow creation of one record at a time and should restrict bulk creation
+14. API should audit the relevant data when the API is called successfully or when an error is encountered
 
 #### B. Fetch Template based on a Template Type and a Language Code
 
@@ -849,41 +860,37 @@ Refer below for the process:
    * IsActive
 5. In case of Exceptions, system triggers relevant error messages
 
-#### C. Update and Delete a Template in Template Master Database
-
-#### (i) Update
+#### C. Update a Template in Template Master Database
 
 On receiving a request to update a Template with the input parameters (id, name, descr, file_format_code, model, file_txt, module_id, module_name, template_typ_code, lang_code and is_active), the system updates the Template in the Template Database for the id received and performs the following steps:
 
-1. Validates if all required input parameters have been received as listed below for each specific request
-   * id - character (36) - Mandatory
-   * name - character (128) - Mandatory
-   * descr - character (256) - Optional
-   * file_format_code - character (36) - Mandatory
-   * model - character (128) - Optional
-   * file_txt - character (4086) - Optional
-   * module_id - character (36) - Optional
-   * module_name - character (128) - Optional
-   * template_typ_code - character (36) - Mandatory
-   * lang_code - character (3) - Mandatory
-   * is_active - boolean - Mandatory
-2. For the id received in the request, replaces all the data received in the request against the data existing in the Template database against the same id
-1. Deleted record are not updated
-1. Responds with data not found error (Refer Acceptance criteria) if deleted record is received in the request
-1. Responds with the Template Id and Language Code for the Template updated successfully
-1. In case of Exceptions, system triggers relevant error messages.
-
-#### (ii) Delete
-
-On receiving a request to delete a Template with the input parameters (id), the system Updates the is_deleted flag to true in the Template Database against the id received and performs the following steps:
-
-1. Validates if all required input parameters have been received as listed below for each specific request
-   * id- character (36) - Mandatory
-2. Delete all records for the code received
-1. Deleted record should be not deleted again
-1. Responds with data not found error if deleted record is received in the request
-1. Responds with the Template Id for the Template deleted successfully
-1. In case of Exceptions, system triggers relevant error messages
+1. This API should only be accessible to Global Admin
+2. The API should accept only the below parameters
+   * id - Character - 36 - Mandatory
+   * name - Character - 128 - Mandatory
+   * descr - Character - 256 - Optional
+   * file_format_code - 36 - Mandatory
+   * model - Character - 128 - Optional
+   * file_txt - Character - 4086 - Mandatory
+   * module_id - Character - 36 - Mandatory
+   * module_name - Character - 128 - Mandatory
+   * template_typ_code - Character - 36 - Mandatory
+   * lang_code - Character - 3 - Mandatory
+   * is_active - boolean (true/false) - Mandatory
+3. All the mandatory input parameter(s) should be present in the reqeust. If not, throw an appropriate error message
+4. The API should validate the data type and length for each attribute as mentioned above.
+5. In case of any failed validation, API should respond with appropriate error message. Refer messages section
+6. ‘file_format_code’ received should be from list of ‘codes’ from 'template_file_format’ masterdata table
+   * If not, the API should throw an error.
+7. ‘template_typ_code' received should be from list of ‘codes’ from 'template_type’ masterdata table
+   * If not, the API should throw an error.
+8. If all the above validations are successfull, the API should update the data in the database agianst the id received
+9. API should perfrom below multi-language validations on the Template data recieved
+10. If in the database, all the mandatory data is present in primary langauge but not in the secondary langauge, API should update the data but mark the Template as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
+11. API should store upd_by as the Username of the user who is accessing this API
+12. API should store upd_dtimes as the date-time at which the user is modiying the Template  details
+13. API should only allow creation of one record at a time and should restrict bulk creation
+14. API should audit the relevant data when the API is called successfully or when an error is encountered
 
 ### 1.15 List of Blacklisted Words - Create/Read/Update/Delete [**[↑]**](#table-of-contents)
 
