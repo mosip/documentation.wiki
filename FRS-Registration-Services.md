@@ -33,7 +33,7 @@
     * [7.2.1 Export Packets to External Device](#721-export-packets-to-external-device-) _(REG_FR_7.2.1)_
     * [7.2.2 Upload Packets from External Device to Server - To be Developed](#722-upload-packets-from-external-device-to-server-) _(REG_FR_7.2.2)_
 - [8. Analytics and Audit Logs](#8-analytics-and-audit-logs-) _(REG_FR_8)_
-- [9. Data Security](#9-data-security-)
+- [9. Data Security](#9-data-security-) _(REG_FR_9)_
 - [10. Installation and Software Version Upgrade](#10-software-version-upgrade-) _(REG_FR_10)_
 - [11. Clean up](#11-clean-up-)
   * [11.1 Data retention policies](#111-data-retention-policies-) _(REG_FR_11.1)_
