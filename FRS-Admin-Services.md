@@ -14,7 +14,7 @@
     * [1.11 List of Titles - Create/Read/Update](#111-list-of-titles---createreadupdate-) _(ADM_FR_1.11)_
     * [1.12 Template File Format - Create/Update/Delete (WIP)](#112-template-file-format---createupdatedelete-) _(ADM_FR_1.12)_
     * [1.13 List of Template Types - Create (WIP)](#113-list-of-template-types---create-) _(ADM_FR_1.13)_
-    * [1.14 List of Templates - Create/Read/Update/Delete](#114-list-of-templates---createreadupdatedelete-) _(ADM_FR_1.14)_
+    * [1.14 List of Templates - Create/Read/Update](#114-list-of-templates---createreadupdatedelete-) _(ADM_FR_1.14)_
     * [1.15 List of Blacklisted Words - Create/Read/Update/Delete](#115-list-of-blacklisted-words---createreadupdatedelete-) _(ADM_FR_1.15)_
     * [1.16 List of Reason Categories - Create (WIP)](#116-list-of-reason-categories---create-) _(ADM_FR_1.16)_
     * [1.17 List of Applications - Create/Read (WIP)](#117-list-of-applications---createread-) _(ADM_FR_1.17)_
