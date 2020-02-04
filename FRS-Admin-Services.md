@@ -24,15 +24,15 @@
     * [1.21 Working and Non-Working Days](#121-working-and-non-working-days-) _(ADM_FR_1.21)_
     * [1.22 Exceptional Holidays for a Center](#122-exceptional-holidays-for-a-center-) _(ADM_FR_1.22)_
   * [2. Registration Management](#2-registration-management-) 
-    * [2.1 Registration Center Type - Create/Update/Decommission (WIP)](#21-registration-center-type---createreadupdatedecommission-) _(ADM_FR_2.1)_
+    * [2.1 Registration Center Type - Create/Update (WIP)](#21-registration-center-type---createreadupdate-) _(ADM_FR_2.1)_
     * [2.2 Registration Center - Create/Read/Update/Delete](#22-registration-center---createreadupdatedecommission-) _(ADM_FR_2.2)_
-    * [2.3 List of Machine Types - Create (WIP)](#23-list-of-machine-types---create-) _(ADM_FR_2.3)_
-    * [2.4 List of Machine Specifications - Create/Update/Delete (WIP)](#24-list-of-machine-specifications---createupdatedelete-) _(ADM_FR_2.4)_
+    * [2.3 List of Machine Types - Create/Update (WIP)](#23-list-of-machine-types---createupdate-) _(ADM_FR_2.3)_
+    * [2.4 List of Machine Specifications - Create/Update(WIP)](#24-list-of-machine-specifications---createupdate-) _(ADM_FR_2.4)_
     * [2.5 List of Machines - Create/Read/Update/Decommission](#25-list-of-machines---createreadupdatedecommission-) _(ADM_FR_2.5)_
     * [2.6 Mappings of Registration Center, Machine and User Mappings - Create/Read/Delete (WIP)](#26-mappings-of-registration-center-machine-and-user-mappings---createreaddelete-) _(ADM_FR_2.6)_
     * [2.7 List of Devices - Create/Read/Update/Decommission](#27-list-of-devices---createreadupdatedecommission-) _(ADM_FR_2.7)_
-    * [2.8 List of Device Specifications - Create/Read/Update/Delete (WIP)](#28-list-of-device-specifications---createreadupdatedelete-) _(ADM_FR_2.8)_
-    * [2.9 List of Device Types - Create (WIP)](#29-list-of-device-types---create-) _(ADM_FR_2.9)_
+    * [2.8 List of Device Specifications - Create/Read/Update (WIP)](#28-list-of-device-specifications---createreadupdate-) _(ADM_FR_2.8)_
+    * [2.9 List of Device Types - Create/Update (WIP)](#29-list-of-device-types---createupdate-) _(ADM_FR_2.9)_
     * [2.10 Mappings of Registration Center and Machine - Create/Delete](#210-mappings-of-registration-center-and-machine---mapunmap-) _(ADM_FR_2.10)_
     * [2.11 Mappings of Registration Center and Device - Create/Read/Delete](#211-mappings-of-registration-center-and-device---mapunmapread-) _(ADM_FR_2.11)_
     * [2.12 Mappings of Registration Center, Machine and Device - Create/Delete (WIP)](#212-mappings-of-registration-center-machine-and-device---createdelete-) _(ADM_FR_2.12)_
@@ -1169,7 +1169,7 @@ Refer below for the process:
 3.  API should throw relevant error messages in any error scenarios
 
 ## 2. Registration Management
-### 2.1 Registration Center Type - Create/Update/Delete [**[↑]**](#table-of-contents)
+### 2.1 Registration Center Type - Create/Update [**[↑]**](#table-of-contents)
 
 #### A. Create Registration Center Type in Master Database
 
@@ -1177,53 +1177,46 @@ On receiving a request to add Registration Center Type with the input parameters
 
 Refer below for the process:
 
-1. Validates if all required input parameters have been received as listed below for each specific request
-   * code - character (36) - Mandatory
-   * name - character (64) - Mandatory
-   * descr - character (128) - Optional
-   * lang_code - character (3) - Mandatory
-   * is_active - boolean - Mandatory
-2. Validates if the response contains the following attributes for a Registration Center Type added
-   * Code
-   * Language Code
-3. Responds with the Registration Center Type code and Language Code for the Registration Center Type successfully created
-1. In case of Exceptions, system triggers relevant error messages. 
-
+1. This API should only be accessible to Global Admin
+2. The API should accept only the below parameters
+   * name - Character - 64 - Mandatory
+   * lang_code - Character - 3 - Mandatory
+   * is_active - boolean (true/false) - Mandatory
+3. All the mandatory input parameter(s) should be present in the reqeust. If not, throw an appropriate error message
+4. The API should validate the data type and length for each attribute as mentioned above.
+5. In case of any failed validation, API should respond with appropriate error message. Refer messages section
+6. API should perfrom below multi-language validations on the Gender Type data recieved
+7. If, the data is recieved in secondary language and the data for primary language is not present in the database, the 8. API should not allow creation of the Gender Type and throw an error message.
+8. If in the request, all the mandatory data is received in primary langauge but not in the secondary langauge, API should store the data but mark the Gender Type as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
+9. If all the above validations are successfull, the API should store the data the the database
+10. Gender Type Code should be generated at the back-end for any Gender Type added using a UUID generator
+11. API should store cr_by as the Username of the user who is accessing this API
+12. API should store cr_dtimes as the date-time at which the user is creating the Gender Type
+13. API should only allow creation of one record at a time and should restrict bulk creation
+14. API should audit the relevant data when the API is called successfully or when an error is encountered
 	
-#### B. Update and Delete a Registration Center Type in the Registration Center Type Master Database
-
-#### (i) Update
+#### B. Update a Registration Center Type in the Registration Center Type Master Database
 
 On receiving a request to update a Registration Center Type with the input parameters (code, name, descr, lang_code and is_active), the system Updates the Registration Center Type Details in the Registration Center Type Database for the Code received
 
 Refer below for the process:
 
-1. Validates if all required input parameters have been received as listed below for each specific request
-1. code - character (36) - Mandatory
-   * name - character (64) - Mandatory
-   * descr - character (128) - Optional
-   * lang_code - character (3) - Mandatory
-   * is_active - boolean - Mandatory
-2. For the Code received in the request, replaces all the data received in the request against the data existing in the Registration Center Type database against the same code.
-1. Deleted record are not updated
-1. Responds with data not found error if deleted record is received in the request
-1. Responds with the Registration Center Type code and Language Code for the Registration Center Type successfully updated
-1. In case of Exceptions, system triggers relevant error messages
-
-#### (ii) Delete
-
-On receiving a request to delete a Registration Center Type with the input parameters (code), the system updates the is_deleted flag to true in the Registration Center Type Database against the code received
-
-Refer below for the process:
-
-1. Validates if all required input parameters have been received as listed below for each specific request
-   * code - character (36) - Mandatory
-2. Delete all records for the code received
-1. Deleted record are deleted again
-1. Responds with data not found error if deleted record is received in the request
-1. Responds with dependency found error if a record to be deleted is used as foreign key in the dependent table
-1. Responds with the Registration Center Type code for the Registration Center Type successfully deleted
-1. In case of Exceptions, system triggers relevant error messages. 
+1. This API should only be accessible to Global Admin
+2. The API should accept only the below parameters
+   * code - Character - 36 - Mandatory
+   * name - Character - 64 - Mandatory
+   * lang_code - Character - 3 - Mandatory
+   * is_active - boolean (true/false) - Mandatory
+3. All the mandatory input parameter(s) should be present in the reqeust. If not, throw an appropriate error message
+4. The API should validate the data type and length for each attribute as mentioned above.
+5. In case of any failed validation, API should respond with appropriate error message. Refer messages section
+6. If all the above validations are successfull, the API should update the data in the database agianst the code received
+7. API should perfrom below multi-language validations on the Gender Type data recieved
+8. If in the database, all the mandatory data is present in primary langauge but not in the secondary langauge, API should update the data but mark the Gender Type as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
+9. API should store upd_by as the Username of the user who is accessing this API
+10. API should store upd_dtimes as the date-time at which the user is modiying the Gender Type details
+11. API should only allow creation of one record at a time and should restrict bulk creation
+12. API should audit the relevant data when the API is called successfully or when an error is encountered
 
 ### 2.2 Registration Center - Create/Read/Update/Decommission [**[↑]**](#table-of-contents)
 
@@ -1507,93 +1500,114 @@ Refer below for the process:
 6. In case of Exceptions, system triggers relevant error messages
 
 
-### 2.3 List of Machine Types - Create [**[↑]**](#table-of-contents)
+### 2.3 List of Machine Types - Create/Update [**[↑]**](#table-of-contents)
 
-Upon receiving a request to add Machine Type (e.g., Dongle) with the input parameters (code, name, descr, lang_code and is_active), the system stores the Machine Type in the Database
+#### A. Creation of a Machine Type
+
+Upon receiving a request to add Machine Type (e.g., Dongle/Desktop) with the input parameters (code, name, descr, lang_code and is_active), the system stores the Machine Type in the Database
 
 Refer below for the process:
-1. Validates if all required input parameters have been received as listed below for each specific request
-   * code - character (36) - Mandatory
-   * name - character (64) - Mandatory
-   * descr - character (128) - Optional
-   * lang_code - character (3) - Mandatory
-   * is_active - boolean - Mandatory
-2. Responds with the Machine Type Code and Language Code for the Machine Type created successfully
 
-3. This feature also restricts the bulk creation of Master Database
+1. This API should only be accessible to Global Admin
+2. The API should accept only the below parameters
+   * name - Character - 64 - Mandatory
+   * descr - Character - 128 - Optional
+   * lang_code - Character - 3 - Mandatory
+   * is_active - boolean (true/false) - Mandatory
+3. All the mandatory input parameter(s) should be present in the reqeust. If not, throw an appropriate error message
+4. The API should validate the data type and length for each attribute as mentioned above.
+5. In case of any failed validation, API should respond with appropriate error message. Refer messages section
+6. API should perfrom below multi-language validations on the Machine Type data recieved
+7. If, the data is recieved in secondary language and the data for primary language is not present in the database, the API should not allow creation of the Machine Type and throw an error message. Refer messages section
+8. If in the request, all the mandatory data is received in primary langauge but not in the secondary langauge, API should store the data but mark the Machine Type as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
+9. If all the above validations are successfull, the API should store the data the the database
+10. Machine Type Code should be generated at the back-end for any Machine Type added using a UUID generator
+11. API should store cr_by as the Username of the user who is accessing this API
+12. API should store cr_dtimes as the date-time at which the user is creating the Machine Type
+13. API should only allow creation of one record at a time and should restrict bulk creation
+14. API should audit the relevant data when the API is called successfully or when an error is encountered 
 
-4. Responds to the source with the appropriate message
+#### B. Update of a Machine Type
 
-5. In case of Exceptions, system triggers error messages as received from the Database.
+1. This API should only be accessible to Global Admin
+2. The API should accept only the below parameters
+   * code - Character - 36 - Mandatory
+   * name - Character - 64 - Mandatory
+   * descr - Character - 128 - Optional
+   * lang_code - Character - 3 - Mandatory
+   * is_active - boolean (true/false) - Mandatory
+3. All the mandatory input parameter(s) should be present in the reqeust. If not, throw an appropriate error message
+4. The API should validate the data type and length for each attribute as mentioned above.
+5. In case of any failed validation, API should respond with appropriate error message. Refer messages section
+6. If all the above validations are successfull, the API should update the data in the database agianst the code received
+7. API should perfrom below multi-language validations on the Machine Type data recieved
+8. If in the database, all the mandatory data is present in primary langauge but not in the secondary langauge, API should update the data but mark the Machine Type as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
+9. API should store upd_by as the Username of the user who is accessing this API
+10. API should store upd_dtimes as the date-time at which the user is modiying the Machine Type details
+11. API should only allow creation of one record at a time and should restrict bulk creation
+12. API should audit the relevant data when the API is called successfully or when an error is encountered
 
-### 2.4 List of Machine Specifications - Create/Update/Delete [**[↑]**](#table-of-contents)
+### 2.4 List of Machine Specifications - Create/Update [**[↑]**](#table-of-contents)
 
 
 #### A. Create Machine Specifications in the Master Database
 
-
-On receiving a request to add Machine Specifications with the input parameters (name, brand, model, mtyp_code, min_driver_ver, descr, lang_code and is_active), the system stores the Machine Specifications in the Database 
+On receiving a request to add Machine Specifications with the input parameters (name, brand, model, mtyp_code, min_driver_ver, descr, lang_code and is_active) the system stores the Machine Specifications in the Database 
 
 Refer below for the process:
 
-1. While creating machine specification in Database the system validates if all required input parameters have been received as listed below for each specific request
-   * Id - character (36) - Mandatory
-   * name - character (64)- Mandatory
-   * brand - character (32)- Mandatory
-   * model - character (16)- Mandatory
-   * mtyp_code - character (36)- Mandatory
-   * min_driver_ver - character (16)- Mandatory
-   * descr - character (256)- Optional
-   * lang_code - character (3)- Mandatory
-   * is_active - boolean - Mandatory
-2. Responds with the Machine Specification ID and Language Code for the Machine Specification created successfully
-1. The component restricts the bulk creation of Master Data
-1. In case of Exceptions, system triggers error messages as received from the Database
+1. This API should only be accessible to Global Admin
+2. The API should accept only the below parameters
+   * name - Character - 64 - Mandatory
+   * brand - Character - 32 - Mandatory
+   * model - Character - 16 - Mandatory
+   * mtyp_code - Character - 36 - Mandatory
+   * min_driver_version - Character - 16 - Mandatory
+   * descr - Character - 256 - Optional
+   * lang_code - Character - 3 - Mandatory
+   * is_active - boolean (true/false) - Mandatory
+3. All the mandatory input parameter(s) should be present in the reqeust. If not, throw an appropriate error message
+4. The API should validate the data type and length for each attribute as mentioned above.
+5. In case of any failed validation, API should respond with appropriate error message. Refer messages section
+6. mtyp_code received should be from list of ‘codes’ from machine_type masterdata table
+   * If not, the API should throw an error. Refer messages section
+7. API should perfrom below multi-language validations on the Machine Specification data recieved
+8. If, the data is recieved in secondary language and the data for primary language is not present in the database, the API should not allow creation of the Machine Specification and throw an error message. Refer messages section
+9. If in the request, all the mandatory data is received in primary langauge but not in the secondary langauge, API should store the data but mark the Machine Specification as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
+10. If all the above validations are successfull, the API should store the data the the database
+11. Machine Specification Id should be generated at the back-end for any Machine Specification added using a UUID generator
+12. API should store cr_by as the Username of the user who is accessing this API
+13. API should store cr_dtimes as the date-time at which the user is creating the Machine Specification
+14. API should only allow creation of one record at a time and should restrict bulk creation
+15. API should audit the relevant data when the API is called successfully or when an error is encountered
 
-#### B. Update and Delete a Machine Specification in the Machine Specification Master Database
-
-#### (i) Update
-
+#### B. Update a Machine Specification in the Machine Specification Master Database
 
 On receiving a request to update a Machine Specification with the input parameters (id, name, brand, model, mtyp_code, min_driver_ver, descr, lang_code and is_active), the system updates the Machine Specification Details in the Machine Specification Database for the id received
 
-
-While updating the Machine Specification the system validates the following
-
-
-1. Validates if all required input parameters have been received as listed below for each specific request
-   * id - character (36) - Mandatory
-   * name - character (64)- Mandatory
-   * brand - character (32)- Mandatory
-   * model - character (16)- Mandatory
-   * mtyp_code - character (36)- Mandatory
-   * min_driver_ver - character (16)- Mandatory
-   * descr - character (256)- Optional
-   * lang_code - character (3)- Mandatory
-   * is_active - boolean - Mandatory
-2. For the id received in the request, replaces all the data received in the request against the data existing in the Machine Specification database against the same id.
-1. Deleted record are not updated
-1. Responds with data not found error, if deleted record is received in the request
-1. Responds with the Machine Specification ID and Language Code for the Machine Specification updated successfully
-1. In case of Exceptions, system triggers relevant error messages. 
-
-#### (ii) Delete
-
-
-On receiving a request to delete a Machine Specification with the input parameters (id), the system Updates the is_deleted flag to true in the Machine Specification Database against the id received
-
-Refer below for the process:
-
-
-1. While deleting the machine specifications the system validates if all required input parameters have been received as listed below for each specific request
-   * id - character (36) - Mandatory
-2. Delete all records for the id received
-1. Deleted record are not deleted again
-1. Responds with data not found error if deleted record is received in the request
-1. Responds with dependency found error if a record to be deleted is used as foreign key in the dependent table
-1. Responds with the Machine Specification ID for the Machine Specification deleted successfully
-1. In case of Exceptions, system triggers relevant error messages
-
+1. This API should only be accessible to Global Admin
+2. The API should accept only the below parameters
+   * id - Character - 36 - Mandatory
+   * name - Character - 64 - Mandatory
+   * brand - Character - 32 - Mandatory
+   * model - Character - 16 - Mandatory
+   * mtyp_code - Character - 36 - Mandatory
+   * min_driver_version - Character - 16 - Mandatory
+   * descr - Character - 256 - Optional
+   * lang_code - Character - 3 - Mandatory
+   * is_active - boolean (true/false) - Mandatory
+3. All the mandatory input parameter(s) should be present in the reqeust. If not, throw an appropriate error message
+4. The API should validate the data type and length for each attribute as mentioned above.
+5. In case of any failed validation, API should respond with appropriate error message. Refer messages section
+   * mtyp_code received should be from list of ‘codes’ from machine_type masterdata table
+6. If not, the API should throw an error.
+7. If all the above validations are successfull, the API should update the data in the database agianst the id received
+8. API should perfrom below multi-language validations on the Machine Specification data recieved
+9. If in the database, all the mandatory data is present in primary langauge but not in the secondary langauge, API should update the data but mark the Machine Specification as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
+10. API should store upd_by as the Username of the user who is accessing this API
+11. API should store upd_dtimes as the date-time at which the user is modiying the Machine Specification details
+12. API should only allow creation of one record at a time and should restrict bulk creation
+13. API should audit the relevant data when the API is called successfully or when an error is encountered
 
 ### 2.5 List of Machines - Create/Read/Update/Decommission [**[↑]**](#table-of-contents)
 
@@ -1910,32 +1924,38 @@ Refer below for the process:
    * IsActive - Mandatory
 4. In case of Exceptions, system triggers relevant error messages. 
 
-
-	
-
-### 2.8 List of Device Specifications - Create/Read/Update/Delete [**[↑]**](#table-of-contents)
+### 2.8 List of Device Specifications - Create/Read/Update [**[↑]**](#table-of-contents)
 
 #### A. Create Device Specifications in Master Database
-
 
 On receiving request to add Device Specifications with the input parameters (name, brand, model, dtype_code, min_driver_ver, descr, lang_code and is_active), the system Stores the Device Specifications in the Database
 
 Refer below for the process:
 
-
-1. While storing the device specifications the system Validates if all required input parameters have been received as listed below for each specific request
-   * name - character (64) - Mandatory
-   * brand - character (32) - Mandatory
-   * model - character (16) - Mandatory
-   * dtyp_code - character (36) - Mandatory
-   * min_driver_ver - character (16) - Mandatory
-   * descr - character (256) - Mandatory
-   * lang_code - character (3) - Mandatory
-   * is_active - boolean - Mandatory
-2. Validates if the response contains the following attributes for a Device Specification added
-   * Device Specification ID
-3. Responds with the Device Specification ID and Language Code for the Device Specification created successfully
-1. In case of Exceptions, system triggers relevant error messages. 
+1. This API should only be accessible to Global Admin
+2. The API should accept only the below parameters
+   * name - Character - 64 - Mandatory
+   * brand - Character - 32 - Mandatory
+   * model - Character - 16 - Mandatory
+   * dtyp_code - Character - 36 - Mandatory
+   * min_driver_version - Character - 16 - Mandatory
+   * descr - Character - 256 - Optional
+   * lang_code - Character - 3 - Mandatory
+   * is_active - boolean (true/false) - Mandatory
+3. All the mandatory input parameter(s) should be present in the reqeust. If not, throw an appropriate error message
+4. The API should validate the data type and length for each attribute as mentioned above.
+5. In case of any failed validation, API should respond with appropriate error message. Refer messages section
+6. dtyp_code received should be from list of ‘codes’ from device_type masterdata table
+   * If not, the API should throw an error. Refer messages section
+7. API should perfrom below multi-language validations on the Device Specification data recieved
+8. If, the data is recieved in secondary language and the data for primary language is not present in the database, the API should not allow creation of the Device Specification and throw an error message. Refer messages section
+9. If in the request, all the mandatory data is received in primary langauge but not in the secondary langauge, API should store the data but mark the Device Specification as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
+10. If all the above validations are successfull, the API should store the data the the database
+11. Device Specification Id should be generated at the back-end for any Device Specification added using a UUID generator
+12. API should store cr_by as the Username of the user who is accessing this API
+13. API should store cr_dtimes as the date-time at which the user is creating the Device Specification
+14. API should only allow creation of one record at a time and should restrict bulk creation
+15. API should audit the relevant data when the API is called successfully or when an error is encountered
 
 #### B. Fetch List of Device Specifications based on a Language Code
 
@@ -1969,66 +1989,79 @@ While fetching the List of Device Specifications against the Language Code and/o
    * IsActive
 7. In case of Exceptions, system triggers relevant error messages
 
-
-#### C. Update and Delete a Device Specification in the Device Specification Master Database
-
-#### (i) Update
+#### C. Update a Device Specification in the Device Specification Master Database
 
 On receiving a request to update a Device Specification with the input parameters (id, name, brand, model, dtype_code, min_driver_ver, descr, lang_code and is_active) the system updates the Device Specification Details in the Device Specification Database for the id received
 
+1. This API should only be accessible to Global Admin
+2. The API should accept only the below parameters
+   * id - Character - 36 - Mandatory
+   * name - Character - 64 - Mandatory
+   * brand - Character - 32 - Mandatory
+   * model - Character - 16 - Mandatory
+   * dtyp_code - Character - 36 - Mandatory
+   * min_driver_version - Character - 16 - Mandatory
+   * descr - Character - 256 - Optional
+   * lang_code - Character - 3 - Mandatory
+   * is_active - boolean (true/false) - Mandatory
+3. All the mandatory input parameter(s) should be present in the reqeust. If not, throw an appropriate error message
+4. The API should validate the data type and length for each attribute as mentioned above.
+5. In case of any failed validation, API should respond with appropriate error message. Refer messages section
+   * dtyp_code received should be from list of ‘codes’ from device_type masterdata table
+6. If not, the API should throw an error.
+7. If all the above validations are successfull, the API should update the data in the database agianst the id received
+8. API should perfrom below multi-language validations on the Device Specification data recieved
+9. If in the database, all the mandatory data is present in primary langauge but not in the secondary langauge, API should update the data but mark the Device Specification as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
+10. API should store upd_by as the Username of the user who is accessing this API
+11. API should store upd_dtimes as the date-time at which the user is modiying the Device Specification details
+12. API should only allow creation of one record at a time and should restrict bulk creation
+13. API should audit the relevant data when the API is called successfully or when an error is encountered
 
-While updating the device specifications the system performs the following steps
-1. Validates if all required input parameters have been received as listed below for each specific request
-   * id - character (36) - Mandatory
-   * name - character (64) - Mandatory
-   * brand - character (64) - Mandatory
-   * model - character (16) - Mandatory
-   * dtyp_code - character (36) - Mandatory
-   * min_driver_ver - character (16) - Mandatory
-   * descr - character (256) - Mandatory
-   * lang_code - character (3) - Mandatory
-   * is_active - boolean - Mandatory
-2. For the id received in the request, replaces all the data received in the request against the data existing in the Device Specification database against the same id
-1. Deleted record are not updated
-1. Responds with data not found error if deleted record is received in the request
-1. Responds with the Device Specification ID and Language Code for the Device Specification updated successfully
-1. In case of Exceptions, system triggers relevant error messages. 
-
-#### (ii) Delete
-
-
-On receiving a request to delete a Device Specification with the input parameters (id) the system updates the is_deleted flag to true in the Device Specification Database against the id received
-
-While deleting the device specifications the system performs the following steps
-1. Validates if all required input parameters have been received as listed below for each specific request
-   * id - character (36) - Mandatory
-2. Delete all records for the id received
-1. Deleted record are not deleted again
-1. Responds with data not found error if deleted record is received in the request
-1. Responds with dependency found error if a record to be deleted is used as foreign key in the dependent table
-1. Responds with the Device Specification ID for the Device Specification deleted successfully
-1. In case of Exceptions, system triggers relevant error messages. 
-
-### 2.9 List of Device Types - Create [**[↑]**](#table-of-contents)
+### 2.9 List of Device Types - Create/Update [**[↑]**](#table-of-contents)
 #### A. Create Device Type in Master Database
-
 
 Upon receiving a request to add Device Type with the input parameters (code, name, descr, lang_code and is_active), the system Stores the Device Type in the Database
 
 Refer below for the process:
 
+1. This API should only be accessible to Global Admin
+2. The API should accept only the below parameters
+   * name - Character - 64 - Mandatory
+   * descr - Character - 128 - Optional
+   * lang_code - Character - 3 - Mandatory
+   * is_active - boolean (true/false) - Mandatory
+3. All the mandatory input parameter(s) should be present in the reqeust. If not, throw an appropriate error message
+4. The API should validate the data type and length for each attribute as mentioned above.
+5. In case of any failed validation, API should respond with appropriate error message. Refer messages section
+6. API should perfrom below multi-language validations on the Device Type data recieved
+7. If, the data is recieved in secondary language and the data for primary language is not present in the database, the API should not allow creation of the Device Type and throw an error message. Refer messages section
+8. If in the request, all the mandatory data is received in primary langauge but not in the secondary langauge, API should store the data but mark the Device Type as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
+9. If all the above validations are successfull, the API should store the data the the database
+10. Device Type Code should be generated at the back-end for any Device Type added using a UUID generator
+11. API should store cr_by as the Username of the user who is accessing this API
+12. API should store cr_dtimes as the date-time at which the user is creating the Device Type
+13. API should only allow creation of one record at a time and should restrict bulk creation
+14. API should audit the relevant data when the API is called successfully or when an error is encountered 
 
-1. While creating device type the system validates if all required input parameters have been received as listed below for each specific request
-   * code - character (36) - Mandatory
-   * name - character (64) - Mandatory
-   * descr - character (128) - Optional
-   * lang_code - character (3) - Mandatory
-   * is_active - boolean - Mandatory
-2. Validates if the response contains the following attributes for a Device Type added
-   * Code
-   * Language Code
-3. Responds with the Device Type Code and Language Code for the Device Type created successfully
-1. In case of Exceptions, system triggers relevant error messages
+#### B. Update Device Type in Master Database
+
+1. This API should only be accessible to Global Admin
+2. The API should accept only the below parameters
+   * code - Character - 36 - Mandatory
+   * name - Character - 64 - Mandatory
+   * descr - Character - 128 - Optional
+   * lang_code - Character - 3 - Mandatory
+   * is_active - boolean (true/false) - Mandatory
+3. All the mandatory input parameter(s) should be present in the reqeust. If not, throw an appropriate error message
+4. The API should validate the data type and length for each attribute as mentioned above.
+5. In case of any failed validation, API should respond with appropriate error message. Refer messages section
+6. If all the above validations are successfull, the API should update the data in the database agianst the code received
+7. API should perfrom below multi-language validations on the Device Type data recieved
+8. If in the database, all the mandatory data is present in primary langauge but not in the secondary langauge, API should update the data but mark the Device Type as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
+9. API should store upd_by as the Username of the user who is accessing this API
+10. API should store upd_dtimes as the date-time at which the user is modiying the Device Type details
+11. API should only allow creation of one record at a time and should restrict bulk creation
+12. API should audit the relevant data when the API is called successfully or when an error is encountered
 
 ### 2.10 Mappings of Registration Center and Machine - Map/Unmap [**[↑]**](#table-of-contents)
 #### A. Create a mapping record of Machine and Center in Machine-Center Mapping Master Database
