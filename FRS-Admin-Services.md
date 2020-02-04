@@ -11,7 +11,7 @@
     * [1.8 Applicant Type - Document Category - Document Type Mapping - Read (WIP)](#18-applicant-type---document-category---document-type-mapping---read-) _(ADM_FR_1.8)_
     * [1.9 List of Rejection Reasons - Create/Read (WIP)](#19-list-of-rejection-reasons---createread-) _(ADM_FR_1.9)_
     * [1.10 List of Languages - Create/Read/Update/Delete (WIP)](#110-list-of-languages---createreadupdatedelete-) _(ADM_FR_1.10)_
-    * [1.11 List of Titles - Create/Read/Update](#111-list-of-titles---createreadupdatedelete-) _(ADM_FR_1.11)_
+    * [1.11 List of Titles - Create/Read/Update](#111-list-of-titles---createreadupdate-) _(ADM_FR_1.11)_
     * [1.12 Template File Format - Create/Update/Delete (WIP)](#112-template-file-format---createupdatedelete-) _(ADM_FR_1.12)_
     * [1.13 List of Template Types - Create (WIP)](#113-list-of-template-types---create-) _(ADM_FR_1.13)_
     * [1.14 List of Templates - Create/Read/Update/Delete](#114-list-of-templates---createreadupdatedelete-) _(ADM_FR_1.14)_
