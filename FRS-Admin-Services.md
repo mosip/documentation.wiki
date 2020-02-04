@@ -1,8 +1,8 @@
 ## Table Of Contents
 
   * [1. Master Data Management](#1-master-data-management-) 
-    * [1.1 Location Hierarchy - Create/Read/Update/Delete](#11-location-hierarchy---createreadupdate-) _(ADM_FR_1.1)_
-    * [1.2 List of Holidays - Create/Read/Update](#12-list-of-holidays---createreadupdatedelete-) _(ADM_FR_1.2)_
+    * [1.1 Location Hierarchy - Create/Read/Update/Delete](#11-location-hierarchy---createreadupdatedelete-) _(ADM_FR_1.1)_
+    * [1.2 List of Holidays - Create/Read/Update](#12-list-of-holidays---createreadupdate-) _(ADM_FR_1.2)_
     * [1.3 Biometric Authentication Type - Create/Read (WIP)](#13-biometric-authentication-type---createread-) _(ADM_FR_1.3)_
     * [1.4 Biometric Attribute Type - Create/Read (WIP)](#14-biometric-attribute-type---createread-) _(ADM_FR_1.4)_
     * [1.5 Gender - Create/Read/Update](#15-gender---createreadupdate-) _(ADM_FR_1.5)_
