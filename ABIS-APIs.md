@@ -49,7 +49,7 @@ All the below operations send biometric data in CBEFF format. (Please refer to t
 	"id" : "mosip.abis.insert",
 	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
 	"timestamp" : "1539777717",
-	"returnValue" : "1"
+	"returnValue" : 1
 }
 
 //Failure response
@@ -57,9 +57,8 @@ All the below operations send biometric data in CBEFF format. (Please refer to t
 	"id" : "mosip.abis.insert",
 	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
 	"timestamp" : "1539777717",
-	"returnValue" : "2",
-	"errorCode" : "1"
-	"failureReason" : ""
+	"returnValue" : 2,
+	"failureReason" : 7
 }
 ```
 ### Behavior of Insert
@@ -101,7 +100,7 @@ All the below operations send biometric data in CBEFF format. (Please refer to t
 	"id" : "mosip.abis.identify",
 	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
 	"timestamp" : "1539777717",
-	"returnValue" : "1",
+	"returnValue" : 1,
 	"candidateList" : {
 	 "count" : "",
 	 "candidates" : [
@@ -149,9 +148,8 @@ All the below operations send biometric data in CBEFF format. (Please refer to t
 	"id" : "mosip.id.identify",
 	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
 	"timestamp" : "1539777717",
-	"returnValue" : "2",
-	"errorCode" : "7"
-	"failureReason" : ""
+	"returnValue" : 2,
+	"failureReason" : 7
 }
 ```
 
@@ -185,7 +183,7 @@ All the below operations send biometric data in CBEFF format. (Please refer to t
 	"id" : "mosip.abis.delete",
 	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
 	"timestamp" : "1539777717",
-	"returnValue" : ""
+	"returnValue" : 1
 }
 
 //Failure response
@@ -193,9 +191,8 @@ All the below operations send biometric data in CBEFF format. (Please refer to t
 	"id" : "mosip.abis.delete",
 	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
 	"timestamp" : "1539777717",
-	"returnValue" : "",
-	"errorCode" : "1"
-	"failureReason" : ""
+	"returnValue" : 2,
+	"failureReason" : 1
 }
 ```
 
@@ -218,8 +215,7 @@ All the below operations send biometric data in CBEFF format. (Please refer to t
 	"id" : "mosip.abis.ping",
 	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
 	"timestamp" : "1539777717",
-	"returnValue" : "",
-	"failureReason" : ""
+	"returnValue" : 1
 }
 ```
 
@@ -242,8 +238,7 @@ A PING request should respond with a response on the liveness of the ABIS system
 	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
 	"timestamp" : "1539777717",
 	"jobscount" : "",
-	"returnValue" : "",
-	"failureReason" : ""	
+	"returnValue" : 1
 }
 ```
 
@@ -266,8 +261,7 @@ A PING request should respond with a response on the liveness of the ABIS system
 	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
 	"timestamp" : "1539777717",
 	"count" : "",
-	"returnValue" : "",
-	"failureReason" : ""	
+	"returnValue" : 1
 }
 ```
 ### Behavior of Reference Count
