@@ -14,8 +14,8 @@
     * [5.1 MISP License Authentication](#51-misp-license-authentication-) _(IDA_FR_5.1)_
     * [5.2 Partner Policy Authentication](#52-partner-policy-authentication-) _(IDA_FR_5.2)_
 - [6. Lock/Unlock Authentication Types](#6-lockunlock-authentication-types-)
-    * [6.1 Lock Authentication Types](#61-lock-authentication-types)
-    * [6.2 Unlock Authentication Types](#62-unlock-authentication-types)
+    * [6.1 Lock Authentication Types](#61-lock-authentication-types) _(IDA_FR_7.1)_
+    * [6.2 Unlock Authentication Types](#62-unlock-authentication-types) _(IDA_FR_7.2)_
 - [7. Authentication Device Support](#7-authentication-device-support)
   * [7.1 Registered Devices and Open Devices](#71-registered-devices-and-open-devices-) _(IDA_FR_6.1)_
 - [List of Configurable Parameters and Processes](#list-of-configurable-parameters-and-processes-)
