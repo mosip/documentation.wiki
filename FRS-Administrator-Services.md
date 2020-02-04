@@ -43,20 +43,20 @@
   * [6.2 View Master data for each table](#62-view-master-data-for-each-table-) _(ASR_FR_6.2)_
   * [6.3 Manage Master Data](#63-manage-master-data-) _(ASR_FR_6.3)_
     * [6.3.1 Manage Document Type (View, Create, Update, Activate,Deactivate)](#631-manage-document-type-view-create-update-activate-deactivate-) _(ASR_FR_6.4)_
-    * [6.3.2 Manage Document Categories (View)](#632-manage-document-categories-view-) _(ASR_FR_6.5)_
+    * [6.3.2 Manage Document Categories (View)](#632-manage-document-categories-view-create-update-) _(ASR_FR_6.5)_
     * [6.3.3 Manage Document Type to Document Category Mapping (Map, Unmap, View)](#633-manage-document-type-to-document-category-mapping-map-unmap-view-) _(ASR_FR_6.6)_ 
     * [6.3.4 Manage Location Data (View, Create, Update, Activate,Deactivate)](#634-manage-location-data-view-create-update-activate-deactivate-) _(ASR_FR_6.7)_
     * [6.3.5 Manage Blacklisted Words (View, Create, Update, Activate,Deactivate)](#635-manage-blacklisted-words-view-create-update-activate-deactivate-) _(ASR_FR_6.8)_
-     * [6.3.6 Manage Registration Center Types (View)](#636-manage-registration-center-types-view-) _(ASR_FR_6.9)_ 
-     * [6.3.7 Manage Machine Types (View)](#637-manage-machine-types-view-) _(ASR_FR_6.10)_ 
-     * [6.3.8 Manage Machine Specifications (View)](#638-manage-machine-specifications-view-) _(ASR_FR_6.11)_ 
-     * [6.3.9 Manage Device Types (View)](#639-manage-device-types-view-) _(ASR_FR_6.12)_ 
-     * [6.3.10 Manage Device Specifications (View)](#6310-manage-device-specifications-view-) _(ASR_FR_6.13)_ 
-     * [6.3.11 Manage Individual Types (View)](#6311-manage-individual-types-view-) _(ASR_FR_6.14)_ 
-     * [6.3.12 Manage List of Holidays (View)](#6312-manage-list-of-holidays-view-) _(ASR_FR_6.15)_ 
-     * [6.3.13 Manage List of Templates (View)](#6313-manage-list-of-templates-view-) _(ASR_FR_6.16)_ 
-     * [6.3.14 Manage List of Titles (View)](#6314-manage-list-of-titles-view-) _(ASR_FR_6.17)_ 
-     * [6.3.15 Manage Gender Types (View)](#6315-manage-gender-types-view-) _(ASR_FR_6.18)_ 
+     * [6.3.6 Manage Registration Center Types (View)](#636-manage-registration-center-types-view-create-update-) _(ASR_FR_6.9)_ 
+     * [6.3.7 Manage Machine Types (View)](#637-manage-machine-types-view-create-update-) _(ASR_FR_6.10)_ 
+     * [6.3.8 Manage Machine Specifications (View)](#638-manage-machine-specifications-view-create-update-) _(ASR_FR_6.11)_ 
+     * [6.3.9 Manage Device Types (View)](#639-manage-device-types-view-create-update-) _(ASR_FR_6.12)_ 
+     * [6.3.10 Manage Device Specifications (View)](#6310-manage-device-specifications-view-create-update-) _(ASR_FR_6.13)_ 
+     * [6.3.11 Manage Individual Types (View)](#6311-manage-individual-types-view-create-update-) _(ASR_FR_6.14)_ 
+     * [6.3.12 Manage List of Holidays (View)](#6312-manage-list-of-holidays-view-create-update-) _(ASR_FR_6.15)_ 
+     * [6.3.13 Manage List of Templates (View)](#6313-manage-list-of-templates-view-create-update-) _(ASR_FR_6.16)_ 
+     * [6.3.14 Manage List of Titles (View)](#6314-manage-list-of-titles-view-create-update-) _(ASR_FR_6.17)_ 
+     * [6.3.15 Manage Gender Types (View)](#6315-manage-gender-types-view-create-update-) _(ASR_FR_6.18)_ 
 - [7. Approval Process](#7-approval-process-wip-) _(ASR_FR_7)_
   * [7.1 Approval for Resource Creation](#71-approval-for-resource-creation)
     * [7.1.1 Approval of Center](#711-approval-of-center) _(ASR_FR_7.1)_
@@ -316,7 +316,7 @@ The Global Admin can view list of all the available Document Types on the Admin 
 
 #### B. Create/Update Document Types [**[↑]**](#table-of-contents)
 Using the portal, the Global Admin can create the document type providing the Document name and description if applicable.  
-A Document type needs to be created in both configured Primary and Secondary language. Although the Portal will allow creation of a Document type in only primary language but will not allow activation of that Document type until data for that Center is not updated for all the languages. A deactivated document type will not show up on the Pre-Registration/Registration Client UI.
+A Document type needs to be created in both configured Primary and Secondary language. Although the Portal will allow creation of a Document type in only primary language but will not allow activation of that Document type until data for that Type is not updated for all the languages. A deactivated document type will not show up on the Pre-Registration/Registration Client UI.
 While entering the data, the text fields (e.g., Document Type Name) needs to be manually input in all the languages. After successful creation, a Document type code will be generated.
 
 Admin Portal also allows modification of any detail of a Document type. The modification includes either adding the details in another language that were missed during creation of the Document type or changing the details of a Document Type itself including name, description etc.
@@ -329,8 +329,20 @@ The portal allows Zonal Admin to activate or deactivate a document type. Deactiv
 
 For more details on the API used, please refer to [**section**](/mosip/mosip-docs/wiki/FRS-Admin-Services#table-of-contents)
 
-#### 6.3.2 Manage Document Categories (View) [**[↑]**](#table-of-contents)
+#### 6.3.2 Manage Document Categories (View, Create, Update) [**[↑]**](#table-of-contents)
+#### A. View Document Categories [**[↑]**](#table-of-contents)
+
 The Global Admin can view list of all the available Document Categories as created by the Country in Masterdata. The portal shows both activated or deactivated Document Categories. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table). The Admin can filter the list of Document Categories based on Status (Drop-down).
+
+#### B. Create/Update Document Categories [**[↑]**](#table-of-contents)
+
+Using the portal, the Global Admin can create the document category providing the Document Category name and description if applicable.  
+A Document category needs to be created in both configured Primary and Secondary language. Although the Portal will allow creation of a Document category in only primary language but will not allow activation of that Document category until data for that Cateagory is not updated for all the languages. A deactivated document category will not show up on the Pre-Registration/Registration Client UI.
+While entering the data, the text fields (e.g., Document category Name) needs to be manually input in all the languages. After successful creation, a Document category code will be generated.
+
+Admin Portal also allows modification of any detail of a Document category . The modification includes either adding the details in another language that were missed during creation of the Document category or changing the details of a Document category itself including name, description etc.
+
+For more details on the API used, please refer to [**section**](/mosip/mosip-docs/wiki/FRS-Admin-Services#table-of-contents)
 
 #### 6.3.3 Manage Document Type to Document Category Mapping (Map, Unmap, View) [**[↑]**](#table-of-contents)
 
@@ -385,45 +397,173 @@ The portal allows activation or deactivation of a Blacklisted Word. Deactivation
 
 For more details on the API used, please refer to [**section**](/mosip/mosip-docs/wiki/FRS-Admin-Services#table-of-contents)
 
-#### 6.3.6 Manage Registration Center Types (View) [**[↑]**](#table-of-contents)
+#### 6.3.6 Manage Registration Center Types (View, Create, Update) [**[↑]**](#table-of-contents)
+
+#### A. View Registration Center Types [**[↑]**](#table-of-contents)
+
 Registration Center Type indicates the type of Centers a country can have. Some examples can be Regular, Mobile, temporary etc. The Global Admin can view list of all the available Registration Center Types on the Admin UI portal. A Registration Center while creation, can be assigned to a Center Type as defined by the country.
 The portal shows both activated or deactivated Center Types. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table). The Admin can filter the list of Center Types based on Status (Drop-down).
 
-#### 6.3.7 Manage Machine Types (View) [**[↑]**](#table-of-contents)
+#### B. Create/Update Registration Center Types [**[↑]**](#table-of-contents)
+
+Using the portal, the Global Admin can create the Registration Center Type providing the Registration Center Type name and description if applicable.  
+A Registration Center Type needs to be created in both configured Primary and Secondary language. Although the Portal will allow creation of a Registration Center Type in only primary language but will not allow activation of that Registration Center Type until data for that Type is not updated for all the languages.
+While entering the data, the text fields (e.g., Registration Center Type Name) needs to be manually input in all the languages. After successful creation, a Registration Center Type code will be generated.
+
+Admin Portal also allows modification of any detail of a Registration Center Type. The modification includes either adding the details in another language that were missed during creation of the Registration Center Type or changing the details of a Registration Center Type itself including name, description etc.
+
+For more details on the API used, please refer to [**section**](/mosip/mosip-docs/wiki/FRS-Admin-Services#table-of-contents)
+
+#### 6.3.7 Manage Machine Types (View, Create, Update) [**[↑]**](#table-of-contents)
+#### A. View Machine Types [**[↑]**](#table-of-contents)
 Machine Type indicates the type of Machines a country uses to take registrations. The Global Admin can view list of all the Machine Types on the Admin UI portal. A Machine while creation, can be assigned to a Machine Types as defined by the country.
 The portal shows both activated or deactivated Machine Types. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table).
 
-#### 6.3.8 Manage Machine Specifications (View) [**[↑]**](#table-of-contents)
+#### B. Create/Update Machine Types [**[↑]**](#table-of-contents)
+
+Using the portal, the Global Admin can create a Machine type providing the Machine type name and description if applicable.  
+A Machine type needs to be created in both configured Primary and Secondary language. Although the Portal will allow creation of a Machine type in only primary language but will not allow activation of that Machine type until data for that Type is not updated for all the languages.
+While entering the data, the text fields (e.g., Machine type Name) needs to be manually input in all the languages. After successful creation, a Machine type code will be generated.
+
+Admin Portal also allows modification of any detail of a Machine Type. The modification includes either adding the details in another language that were missed during creation of the Machine Type or changing the details of a Machine Type itself including name, description etc.
+
+For more details on the API used, please refer to [**section**](/mosip/mosip-docs/wiki/FRS-Admin-Services#table-of-contents)
+
+#### 6.3.8 Manage Machine Specifications (View, Create, Update) [**[↑]**](#table-of-contents)
+
+#### A. View Machine Specifications [**[↑]**](#table-of-contents)
+
 Machine specification indicates the Brand, Make and Model of a Machine a country uses to take registrations. The Global Admin can view list of all the Machine Specifications on the Admin UI portal. A Machine while creation, can be assigned to a Machine Specification as required by the country.
 The portal shows both activated or deactivated Machine Specification. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table). The Admin can filter the list of Machine Specifications based on Status (Drop-down), Name (Search Box), Brand (Search Box), Model (Search Box), and Machine type (Search Box).
 
-#### 6.3.9 Manage Device Types (View) [**[↑]**](#table-of-contents)
+#### B. Create/Update Machine Specifications [**[↑]**](#table-of-contents)
+
+Using the portal, the Global Admin can create the Machine Specification providing the Machine Specification name, brand, make and model.  
+A Machine Specification needs to be created in both configured Primary and Secondary language. Although the Portal will allow creation of a Machine Specification in only primary language but will not allow activation of that Machine Specification until data for that Specification is not updated for all the languages.
+While entering the data, the text fields (e.g., Machine Specification Name) needs to be manually input in all the languages. After successful creation, a Machine Specification ID will be generated.
+
+Admin Portal also allows modification of any detail of a Machine Specification. The modification includes either adding the details in another language that were missed during creation of the Machine Specification or changing the details of a Machine Specification itself including name, brand etc.
+
+For more details on the API used, please refer to [**section**](/mosip/mosip-docs/wiki/FRS-Admin-Services#table-of-contents)
+
+#### 6.3.9 Manage Device Types (View, Create, Update) [**[↑]**](#table-of-contents)
+
+#### A. View Device Types [**[↑]**](#table-of-contents)
+
 Device Type indicates the type of Devices a country uses to take registrations. This device types includes Fingerprint scanner, Iris Scanner, Web camera, Document scanner etc. The Global Admin can view list of all the Device Types on the Admin UI portal. A Device while creation, can be assigned to a Device Types as defined by the country.
 The portal shows both activated or deactivated Device Types. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table). The Admin can filter the list of Device types based on Status (Drop-down) and  Name (Search Box).
 
-#### 6.3.10 Manage Device Specifications (View) [**[↑]**](#table-of-contents)
+#### B. Create/Update Device Types [**[↑]**](#table-of-contents)
+
+Using the portal, the Global Admin can create a Device type providing the Device type name and description if applicable.  
+A Device type needs to be created in both configured Primary and Secondary language. Although the Portal will allow creation of a Device type in only primary language but will not allow activation of that Device type until data for that Type is not updated for all the languages.
+While entering the data, the text fields (e.g., Device type Name) needs to be manually input in all the languages. After successful creation, a Device type code will be generated.
+
+Admin Portal also allows modification of any detail of a Device Type. The modification includes either adding the details in another language that were missed during creation of the Device Type or changing the details of a Device Type itself including name, description etc.
+
+For more details on the API used, please refer to [**section**](/mosip/mosip-docs/wiki/FRS-Admin-Services#table-of-contents)
+
+#### 6.3.10 Manage Device Specifications (View, Create, Update) [**[↑]**](#table-of-contents)
+
+#### A. View Device Specifications [**[↑]**](#table-of-contents)
+
 Device specification indicates the Brand, Make and Model of a Device a country uses to take registrations. The Global Admin can view list of all the Device Specifications on the Admin UI portal. A Device while creation, can be assigned to a Device Specification as required by the country.
 The portal shows both activated or deactivated Device Specification. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table). The Admin can filter the list of Device Specifications based on Status (Drop-down), Name (Search Box) and Device type (Search Box).
 
-#### 6.3.11 Manage Individual Types (View) [**[↑]**](#table-of-contents)
+#### B. Create/Update Device Specifications [**[↑]**](#table-of-contents)
+
+Using the portal, the Global Admin can create the Device Specification providing the Device Specification name, brand, make and model.  
+A Device Specification needs to be created in both configured Primary and Secondary language. Although the Portal will allow creation of a Device Specification in only primary language but will not allow activation of that Device Specification until data for that Specification is not updated for all the languages.
+While entering the data, the text fields (e.g., Device Specification Name) needs to be manually input in all the languages. After successful creation, a Device Specification ID will be generated.
+
+Admin Portal also allows modification of any detail of a Device Specification. The modification includes either adding the details in another language that were missed during creation of the Device Specification or changing the details of a Device Specification itself including name, brand etc.
+
+For more details on the API used, please refer to [**section**](/mosip/mosip-docs/wiki/FRS-Admin-Services#table-of-contents)
+
+#### 6.3.11 Manage Individual Types (View, Create, Update) [**[↑]**](#table-of-contents)
+
+#### A. View Individual Types [**[↑]**](#table-of-contents)
+
 Individual Type indicates the category in which a country might want to categorize residents in. Foreigner, Non-Foreigner, Immigrant are some examples of Individual Types. These can be defined by the country in Masterdata are required by them. The Global Admin can view list of all the defined Individual Types on the Admin UI portal.
 The portal shows both activated or deactivated Individual Types. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table).
 
-#### 6.3.12 Manage List of Holidays (View) [**[↑]**](#table-of-contents)
+#### B. Create/Update Individual Types [**[↑]**](#table-of-contents)
+
+Using the portal, the Global Admin can create the Individual Type providing the Individual Type name and description if applicable.  
+A Individual Type needs to be created in both configured Primary and Secondary language. Although the Portal will allow creation of a Individual Type in only primary language but will not allow activation of that Individual Type until data for that Type is not updated for all the languages. A deactivated Individual Type will not show up on the Pre-Registration/Registration Client UI.
+While entering the data, the text fields (e.g., Individual Type Name) needs to be manually input in all the languages. After successful creation, a Individual Type code will be generated.
+
+Admin Portal also allows modification of any detail of a Document category . The modification includes either adding the details in another language that were missed during creation of the Document category or changing the details of a Document category itself including name, description etc.
+
+For more details on the API used, please refer to [**section**](/mosip/mosip-docs/wiki/FRS-Admin-Services#table-of-contents)
+
+#### 6.3.12 Manage List of Holidays (View, Create, Update) [**[↑]**](#table-of-contents)
+
+#### A. View List of Holidays [**[↑]**](#table-of-contents)
+
 List of Holiday defines all the public holiday a applicable for a country. These holidays are on of the criteria for Pre-Registration to generate appointments. The holidays only define the public holidays and not the week-end days for the country. The Global Admin can view list of all the defined Holidays on the Admin UI portal.
 The portal shows both activated or deactivated Holidays. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table). The Admin can filter the list of Holidays based on Status (Drop-down), Date Range (Search Box) and Name (Search Box).
 
-#### 6.3.13 Manage List of Templates (View) [**[↑]**](#table-of-contents)
+#### B. Create/Update Holidays [**[↑]**](#table-of-contents)
+
+Using the portal, the Global Admin can create a Holiday providing the Document Category name, date, location, and description if applicable.  
+A Holiday  needs to be created in both configured Primary and Secondary language. Although the Portal will allow creation of a Holiday  in only primary language but will not allow activation of that Holiday  until data for that Holiday is not updated for all the languages. A deactivated Holiday will not be considered for appointment generation in Pre-Registration
+While entering the data, the text fields (e.g., Holiday Name) needs to be manually input in all the languages. After successful creation, a Holiday ID will be generated.
+
+Admin Portal also allows modification of any detail of a Holiday. The modification includes either adding the details in another language that were missed during creation of the Holiday or changing the details of a Holiday itself including name, description etc.
+
+For more details on the API used, please refer to [**section**](/mosip/mosip-docs/wiki/FRS-Admin-Services#table-of-contents)
+
+#### 6.3.13 Manage List of Templates (View, Create, Update) [**[↑]**](#table-of-contents)
+
+#### A. View List of Templates [**[↑]**](#table-of-contents)
+
 List of Templates contains all the notification templates used by MOSIP to send notifications to the Users or Residents. This notification includes OTP notification, Acknowledgment Notifications etc. Even acknowledgement shown on the Pre-Registration UI is defined in the template Masterdata. Each template in the Masterdata has a description defined for it which indicates as to where the template is being used in MOSIP. The Global Admin can view list of all the defined Holidays on the Admin UI portal.
 The portal shows both Activated or Deactivated Templates. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table). The Admin can filter the list of Templates based on Status (Drop-down), Name (Search Box), Module Name (Drop-down) and Module ID (Drop-down).
 
-#### 6.3.14 Manage List of Titles (View) [**[↑]**](#table-of-contents)
+#### B. Create/Update Templates [**[↑]**](#table-of-contents)
+
+Using the portal, the Global Admin can create a Template providing the Template name, Template Text, Template type and description if applicable.  
+A Template  needs to be created in both configured Primary and Secondary language. Although the Portal will allow creation of a Template  in only primary language but will not allow activation of that Template until data for that Template is not updated for all the languages. A deactivated Template will not be used thorughout MOSIP.
+While entering the data, the text fields (e.g., Template Name) needs to be manually input in all the languages. After successful creation, a Template ID will be generated.
+
+Admin Portal also allows modification of any detail of a Template. The modification includes either adding the details in another language that were missed during creation of the Template  or changing the details of a Template itself including name, description etc.
+
+For more details on the API used, please refer to [**section**](/mosip/mosip-docs/wiki/FRS-Admin-Services#table-of-contents)
+
+#### 6.3.14 Manage List of Titles (View, Create, Update) [**[↑]**](#table-of-contents)
+
+#### A. View Titles [**[↑]**](#table-of-contents)
+
 List of Titles contains all the salutations defined by a country in all the country defined languages. The Global Admin can view list of all the defined Holidays on the Admin UI portal.
 The portal shows both Activated or Deactivated Titles. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table). The Admin can filter the list of Titles based on Status (Drop-down).
 
-#### 6.3.15 Manage Gender Types (View) [**[↑]**](#table-of-contents)
+#### B. Create/Update a Title [**[↑]**](#table-of-contents)
+
+Using the portal, the Global Admin can create the Title providing the Title name and description if applicable.  
+A Title needs to be created in both configured Primary and Secondary language. Although the Portal will allow creation of a Title in only primary language but will not allow activation of that Title until data for that Title is not updated for all the languages.
+While entering the data, the text fields (e.g., Title Name) needs to be manually input in all the languages. After successful creation, a Title code will be generated.
+
+Admin Portal also allows modification of any detail of a Title . The modification includes either adding the details in another language that were missed during creation of the Title or changing the details of a Title itself including name, description etc.
+
+For more details on the API used, please refer to [**section**](/mosip/mosip-docs/wiki/FRS-Admin-Services#table-of-contents)
+
+#### 6.3.15 Manage Gender Types (View, Create, Update) [**[↑]**](#table-of-contents)
+
+#### A. View Gender Types [**[↑]**](#table-of-contents)
+
 List of Gender Types contains all the Gender types defined by a country. The Global Admin can view list of all the defined Genders on the Admin UI portal.
 The portal shows both Activated or Deactivated Gender types. The list view screen follows the templatized approach as described in [Section 6.2](#62-view-master-data-for-each-table). 
+
+#### B. Create/Update Gender Types [**[↑]**](#table-of-contents)
+
+Using the portal, the Global Admin can create a Gender Type providing the Gender Type nameand description if applicable.  
+A Gender Type needs to be created in both configured Primary and Secondary language. Although the Portal will allow creation of a Gender Type in only primary language but will not allow activation of that Gender Type until data for that Gender Type is not updated for all the languages. A deactivated Gender Type will not show up on the Pre-Registration/Registration Client UI.
+While entering the data, the text fields (e.g., Gender Type Name) needs to be manually input in all the languages. After successful creation, a Gender Type code will be generated.
+
+Admin Portal also allows modification of any detail of a Gender Type. The modification includes either adding the details in another language that were missed during creation of the Gender Type or changing the details of a Gender Type itself including name, description etc.
+
+For more details on the API used, please refer to [**section**](/mosip/mosip-docs/wiki/FRS-Admin-Services#table-of-contents)
 
 ## 7. Approval Process (WIP) [**[↑]**](#table-of-contents)
 ### 7.1 Approval for Resource Creation
