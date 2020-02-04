@@ -11,7 +11,7 @@
     * [1.8 Applicant Type - Document Category - Document Type Mapping - Read (WIP)](#18-applicant-type---document-category---document-type-mapping---read-) _(ADM_FR_1.8)_
     * [1.9 List of Rejection Reasons - Create/Read (WIP)](#19-list-of-rejection-reasons---createread-) _(ADM_FR_1.9)_
     * [1.10 List of Languages - Create/Read/Update/Delete (WIP)](#110-list-of-languages---createreadupdatedelete-) _(ADM_FR_1.10)_
-    * [1.11 List of Titles - Create/Read/Update/Delete (WIP)](#111-list-of-titles---createreadupdatedelete-) _(ADM_FR_1.11)_
+    * [1.11 List of Titles - Create/Read/Update](#111-list-of-titles---createreadupdatedelete-) _(ADM_FR_1.11)_
     * [1.12 Template File Format - Create/Update/Delete (WIP)](#112-template-file-format---createupdatedelete-) _(ADM_FR_1.12)_
     * [1.13 List of Template Types - Create (WIP)](#113-list-of-template-types---create-) _(ADM_FR_1.13)_
     * [1.14 List of Templates - Create/Read/Update/Delete](#114-list-of-templates---createreadupdatedelete-) _(ADM_FR_1.14)_
@@ -201,14 +201,14 @@ Upon receiving a request to add Holiday Data with the input parameters (location
 4. The API should validate the data type and length for each attribute as mentioned above.
 5. In case of any failed validation, API should respond with appropriate error message.
 6. ‘location_code' received should be from list of ‘codes’ from 'location’ masterdata table
-7. If not, the API should throw an error.
-8. If all the above validations are successfull, the API should update the data in the database agianst the id received
-9. API should perfrom below multi-language validations on the Holiday data recieved
-10. If in the database, all the mandatory data is present in primary langauge but not in the secondary langauge, API should update the data but mark the Holiday as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
-11. API should store upd_by as the Username of the user who is accessing this API
-12. API should store upd_dtimes as the date-time at which the user is modiying the Holiday details
-13. API should only allow creation of one record at a time and should restrict bulk creation
-14. API should audit the relevant data when the API is called successfully or when an error is encountered
+   * If not, the API should throw an error.
+7. If all the above validations are successfull, the API should update the data in the database agianst the id received
+8. API should perfrom below multi-language validations on the Holiday data recieved
+9. If in the database, all the mandatory data is present in primary langauge but not in the secondary langauge, API should update the data but mark the Holiday as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
+10. API should store upd_by as the Username of the user who is accessing this API
+11. API should store upd_dtimes as the date-time at which the user is modiying the Holiday details
+12. API should only allow creation of one record at a time and should restrict bulk creation
+13. API should audit the relevant data when the API is called successfully or when an error is encountered
 
 #### B. Update Holiday data in Master Database
 
@@ -224,15 +224,15 @@ Upon receiving a request to add Holiday Data with the input parameters (location
 3. All the mandatory input parameter(s) should be present in the reqeust. If not, throw an appropriate error message
 4. The API should validate the data type and length for each attribute as mentioned above.
 5. In case of any failed validation, API should respond with appropriate error message.
-6. 'location_code' received should be from list of ‘codes’ from 'location' masterdata table
-7. If not, the API should throw an error.
-8. If all the above validations are successfull, the API should update the data in the database agianst the id received
-9. API should perfrom below multi-language validations on the Template data recieved
-10. If in the database, all the mandatory data is present in primary langauge but not in the secondary langauge, API should update the data but mark the Template as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
-11. API should store upd_by as the Username of the user who is accessing this API
-12. API should store upd_dtimes as the date-time at which the user is modiying the Template  details
-13. API should only allow creation of one record at a time and should restrict bulk creation
-14. API should audit the relevant data when the API is called successfully or when an error is encountered
+   * 'location_code' received should be from list of ‘codes’ from 'location' masterdata table
+6. If not, the API should throw an error.
+7. If all the above validations are successfull, the API should update the data in the database agianst the id received
+8. API should perfrom below multi-language validations on the Template data recieved
+9. If in the database, all the mandatory data is present in primary langauge but not in the secondary langauge, API should update the data but mark the Template as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
+10. API should store upd_by as the Username of the user who is accessing this API
+11. API should store upd_dtimes as the date-time at which the user is modiying the Template  details
+12. API should only allow creation of one record at a time and should restrict bulk creation
+13. API should audit the relevant data when the API is called successfully or when an error is encountered
 
 #### c. Fetch List of Holidays based on a Registration Center ID, a Year and a Language Code
 
@@ -343,11 +343,11 @@ On receiving a request to update a Gender Type with the input parameters (code, 
 5. In case of any failed validation, API should respond with appropriate error message. Refer messages section
 6. If all the above validations are successfull, the API should update the data in the database agianst the code received
 7. API should perfrom below multi-language validations on the Gender Type data recieved
-8. If in the database, all the mandatory data is present in primary langauge but not in the secondary langauge, API should update the data but mark the Gender Type as Inactive (is_acitve = false) regardless of what is received in the request for 9. is_active flag
-10. API should store upd_by as the Username of the user who is accessing this API
-11. API should store upd_dtimes as the date-time at which the user is modiying the Gender Type details
-12. API should only allow creation of one record at a time and should restrict bulk creation
-13. API should audit the relevant data when the API is called successfully or when an error is encountered
+8. If in the database, all the mandatory data is present in primary langauge but not in the secondary langauge, API should update the data but mark the Gender Type as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
+9. API should store upd_by as the Username of the user who is accessing this API
+10. API should store upd_dtimes as the date-time at which the user is modiying the Gender Type details
+11. API should only allow creation of one record at a time and should restrict bulk creation
+12. API should audit the relevant data when the API is called successfully or when an error is encountered
 
 #### C. Check the existence of a Gender in Master Database
 
@@ -376,6 +376,7 @@ On receiving a request to fetch the List of Gender Types with the input paramete
 #### A. Create Document Category in Master Database
 
 On receiving a request to add Document Category with the input parameters (code, name, descr, lang_code and is_active), the system stores the Document Category in the Database as per the below listed steps:
+
 1. This API should only be accessible to Global Admin
 2. The API should accept only the below parameters
    * name - Character - 64 - Mandatory
@@ -392,14 +393,15 @@ API should not allow creation of the Document Category and throw an error messag
 9. If all the above validations are successfull, the API should store the data the the database
 10. Document Category Code should be generated at the back-end for any Document Category added using a UUID generator
 11. API should store cr_by as the Username of the user who is accessing this API
-API should store cr_dtimes as the date-time at which the user is creating the Document Category 
-12. API should only allow creation of one record at a time and should restrict bulk creation
-13. API should audit the relevant data when the API is called successfully or when an error is encountered
+12. API should store cr_dtimes as the date-time at which the user is creating the Document Category 
+13. API should only allow creation of one record at a time and should restrict bulk creation
+14. API should audit the relevant data when the API is called successfully or when an error is encountered
 
 #### B. Update a Document Category in the Document Category Master Database
 
 On receiving a request to update a Document Category with the input parameters (code, name, descr, lang_code and is_active), the system update the Document Category in the Document Category Database for the Code received as per the below listed steps:
-1.The API should only be accessible to Global Admin
+
+1. The API should only be accessible to Global Admin
 2. The API should accept only the below parameters
    * code - Character - 36 - Mandatory
    * name - Character - 64 - Mandatory
@@ -677,52 +679,52 @@ The system performs the following steps:
 1. Responds with the Language Code for the language successfully deleted
 1. In case of Exceptions, system triggers relevant error messages. 
 
-### 1.11 List of Titles - Create/Read/Update/Delete [**[↑]**](#table-of-contents)
+### 1.11 List of Titles - Create/Read/Update [**[↑]**](#table-of-contents)
 
 #### A.	Create a Title in Master Database
 
 On receiving a request to add a Title (e.g., MR., Mrs.) with the input parameters (code, name, descr, lang_code and is_active), the system stores the Title in the Database and performs the following steps:
 
-1. Validates if all required input parameters have been received as listed below for each specific request
-   * code - character (16) - Mandatory
-   * name - character (64) - Mandatory
-   * descr - character (128) - Optional
-   * lang_code - character (3) - Mandatory
-   * is_active - boolean - Mandatory
-2. Responds with the Title Code and Language Code for the Title created successfully
-1. In case of Exceptions, system triggers error messages as received from the Database. 
+1. The API should only be accessible to Global Admin
+2. The API should accept only the below parameters
+   * name - Character - 64 - Mandatory
+   * descr - Character - 128 - Optional
+   * lang_code - Character - 3 - Mandatory
+   * is_active - boolean (true/false) - Mandatory
+3. All the mandatory input parameter(s) should be present in the reqeust. If not, throw an appropriate error message
+4. The API should validate the data type and length for each attribute as mentioned above.
+5. In case of any failed validation, API should respond with appropriate error message. Refer messages section
+6. API should perfrom below multi-language validations on the Title data recieved
+7. If, the data is recieved in secondary language and the data for primary language is not present in the database, the API should not allow creation of the Title and throw an error message. Refer messages section
+8. If in the request, all the mandatory data is received in primary langauge but not in the secondary langauge, API should store the data but mark the Title as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
+9. If all the above validations are successfull, the API should store the data the the database
+10. Title Code should be generated at the back-end for any Title added using a UUID generator
+11. API should store cr_by as the Username of the user who is accessing this API
+12. API should store cr_dtimes as the date-time at which the user is creating the Title
+13. API should only allow creation of one record at a time and should restrict bulk creation
+14. API should audit the relevant data when the API is called successfully or when an error is encountered
 
-#### B.	Update and Delete a Title in Title Master Database
-
-#### (i) Update
+#### B.	Update a Title in Title Master Database
 
 On receiving a request to update a Title with the input parameters (code, name, descr, lang_code and is_active), the system updates the Title in the Title Database for the code received and performs the following steps:
 
-1. Validates if all required input parameters have been received as listed below for each specific request
-   * code - character (16) - Mandatory
-   * name - character (64) - Mandatory
-   * descr - character (128) - Optional
-   * lang_code - character (3) - Mandatory
-   * is_active - boolean - Mandatory
-2. For the code received in the request, replaces all the data received in the request against the data existing in the Title database against the same code.
-1. Deleted record are not updated
-1. Responds with data not found error if deleted record is received in the request
-1. Responds with the Title Code and Language Code for the Title created successfully
-1. In case of Exceptions, system triggers relevant error messages.
-
-#### (i) Delete
-
-On receiving a request to delete a Title with the input parameters (code), the system updates the is_deleted flag to true in the Title Database against the code received
-
-The system performs the following steps:
-
-1. Validates if all required input parameters have been received as listed below for each specific request
-   * code - int - Mandatory
-2. Delete all records for the code received
-1. Deleted record are not deleted again
-1. Responds with data not found error if deleted record is received in the request
-1. Responds with the Title Code for the Title created successfully
-1. In case of Exceptions, system triggers relevant error messages. 
+1. This API should only be accessible to Global Admin
+2. The API should accept only the below parameters
+   * code - Character - 36 - Mandatory
+   * name - Character - 64 - Mandatory
+   * descr - Character - 128 - Optional
+   * lang_code - Character - 3 - Mandatory
+   * is_active - boolean (true/false) - Mandatory
+3. All the mandatory input parameter(s) should be present in the reqeust. If not, throw an appropriate error message
+4. The API should validate the data type and length for each attribute as mentioned above.
+5. In case of any failed validation, API should respond with appropriate error message. Refer messages section
+6. If all the above validations are successfull, the API should update the data in the database agianst the code received
+API should perfrom below multi-language validations on the Title data recieved
+7. If in the database, all the mandatory data is present in primary langauge but not in the secondary langauge, API should update the data but mark the Title as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
+9. API should store upd_by as the Username of the user who is accessing this API
+10. API should store upd_dtimes as the date-time at which the user is modiying the Title details
+11. API should only allow creation of one record at a time and should restrict bulk creation
+12. API should audit the relevant data when the API is called successfully or when an error is encountered
 
 #### C. Fetch the List of Titles based on a Language Code
 
