@@ -189,16 +189,26 @@ The system performs the following steps in order to delete the loaction received
 #### A. Create Holiday data in Master Database
 
 Upon receiving a request to add Holiday Data with the input parameters (location_code, holiday_date, holiday_name, holiday_desc, lang_code and is_active), the system stores the Holiday in the Database. The following steps are performed by the system:
-1. Validates if all required input parameters have been received as listed below for each specific request
-   * location_code - character (36) - Mandatory
-   * holiday_date - date - Mandatory
-   * holiday_name - character (64) - Mandatory
-   * holiday_desc - character (128) - Optional
-   * lang_code - character (3) - Mandatory
-   * is_active - boolean - Mandatory
-2. The component restricts the bulk creation of Master Data
-1. Responds with the Location Code, Holiday Date, Holiday Name and Language Code for the Holiday created successfully
-1. In case of Exceptions, system will trigger error messages as received from the Database
+1. This API should only be accessible to Global Admin
+2. The API should accept only the below parameters
+   * location_code - Character - 128 - Mandatory
+   * holiday_date - Date Format (yyyy-mm-dd) - Mandatory
+   * holiday_name - Character - 64 - Mandatory
+   * holiday_desc - Character - 128 - Optional
+   * lang_code - Character - 3 - Mandatory
+   * is_active - boolean (true/false) - Mandatory
+3. All the mandatory input parameter(s) should be present in the reqeust. If not, throw an appropriate error message
+4. The API should validate the data type and length for each attribute as mentioned above.
+5. In case of any failed validation, API should respond with appropriate error message. Refer messages section
+6. ‘location_code' received should be from list of ‘codes’ from 'location’ masterdata table
+7. If not, the API should throw an error. Refer messages section
+8. If all the above validations are successfull, the API should update the data in the database agianst the id received
+9. API should perfrom below multi-language validations on the Holiday data recieved
+10. If in the database, all the mandatory data is present in primary langauge but not in the secondary langauge, API should update the data but mark the Holiday as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
+11. Perfrom the above validation using the utility develop as part of 
+12. API should store upd_by as the Username of the user who is accessing this API
+13. API should store upd_dtimes as the date-time at which the user is modiying the Holiday details
+14. This API shouldonly allow creation of one record at a time and should restrict bulk creation
 
 #### B. Fetch List of Holidays based on a Registration Center ID, a Year and a Language Code
 
