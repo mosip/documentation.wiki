@@ -24,15 +24,15 @@
     * [1.21 Working and Non-Working Days](#121-working-and-non-working-days-) _(ADM_FR_1.21)_
     * [1.22 Exceptional Holidays for a Center](#122-exceptional-holidays-for-a-center-) _(ADM_FR_1.22)_
   * [2. Registration Management](#2-registration-management-) 
-    * [2.1 Registration Center Type - Create/Update (WIP)](#21-registration-center-type---createreadupdate-) _(ADM_FR_2.1)_
+    * [2.1 Registration Center Type - Create/Update](#21-registration-center-type---createupdate-) _(ADM_FR_2.1)_
     * [2.2 Registration Center - Create/Read/Update/Delete](#22-registration-center---createreadupdatedecommission-) _(ADM_FR_2.2)_
-    * [2.3 List of Machine Types - Create/Update (WIP)](#23-list-of-machine-types---createupdate-) _(ADM_FR_2.3)_
-    * [2.4 List of Machine Specifications - Create/Update(WIP)](#24-list-of-machine-specifications---createupdate-) _(ADM_FR_2.4)_
+    * [2.3 List of Machine Types - Create/Update](#23-list-of-machine-types---createupdate-) _(ADM_FR_2.3)_
+    * [2.4 List of Machine Specifications - Create/Update](#24-list-of-machine-specifications---createupdate-) _(ADM_FR_2.4)_
     * [2.5 List of Machines - Create/Read/Update/Decommission](#25-list-of-machines---createreadupdatedecommission-) _(ADM_FR_2.5)_
     * [2.6 Mappings of Registration Center, Machine and User Mappings - Create/Read/Delete (WIP)](#26-mappings-of-registration-center-machine-and-user-mappings---createreaddelete-) _(ADM_FR_2.6)_
     * [2.7 List of Devices - Create/Read/Update/Decommission](#27-list-of-devices---createreadupdatedecommission-) _(ADM_FR_2.7)_
-    * [2.8 List of Device Specifications - Create/Read/Update (WIP)](#28-list-of-device-specifications---createreadupdate-) _(ADM_FR_2.8)_
-    * [2.9 List of Device Types - Create/Update (WIP)](#29-list-of-device-types---createupdate-) _(ADM_FR_2.9)_
+    * [2.8 List of Device Specifications - Create/Read/Update](#28-list-of-device-specifications---createreadupdate-) _(ADM_FR_2.8)_
+    * [2.9 List of Device Types - Create/Update](#29-list-of-device-types---createupdate-) _(ADM_FR_2.9)_
     * [2.10 Mappings of Registration Center and Machine - Create/Delete](#210-mappings-of-registration-center-and-machine---mapunmap-) _(ADM_FR_2.10)_
     * [2.11 Mappings of Registration Center and Device - Create/Read/Delete](#211-mappings-of-registration-center-and-device---mapunmapread-) _(ADM_FR_2.11)_
     * [2.12 Mappings of Registration Center, Machine and Device - Create/Delete (WIP)](#212-mappings-of-registration-center-machine-and-device---createdelete-) _(ADM_FR_2.12)_
