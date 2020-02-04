@@ -1,11 +1,11 @@
 ## Table Of Contents
 
   * [1. Master Data Management](#1-master-data-management-) 
-    * [1.1 Location Hierarchy - Create/Read/Update/Delete](#11-location-hierarchy---createreadupdatedelete-) _(ADM_FR_1.1)_
+    * [1.1 Location Hierarchy - Create/Read/Update/Delete](#11-location-hierarchy---createreadupdate-) _(ADM_FR_1.1)_
     * [1.2 List of Holidays - Create/Read/Update](#12-list-of-holidays---createreadupdatedelete-) _(ADM_FR_1.2)_
     * [1.3 Biometric Authentication Type - Create/Read (WIP)](#13-biometric-authentication-type---createread-) _(ADM_FR_1.3)_
     * [1.4 Biometric Attribute Type - Create/Read (WIP)](#14-biometric-attribute-type---createread-) _(ADM_FR_1.4)_
-    * [1.5 Gender - Create/Read/Update](#15-gender---createreadupdatedelete-) _(ADM_FR_1.5)_
+    * [1.5 Gender - Create/Read/Update](#15-gender---createreadupdate-) _(ADM_FR_1.5)_
     * [1.6 Document Category - Create/Read/Update/Delete (WIP)](#16-document-category---createreadupdatedelete-) _(ADM_FR_1.6)_
     * [1.7 Document Type - Create/Update/Delete](#17-document-type---createupdatedelete-) _(ADM_FR_1.7)_
     * [1.8 Applicant Type - Document Category - Document Type Mapping - Read (WIP)](#18-applicant-type---document-category---document-type-mapping---read-) _(ADM_FR_1.8)_
@@ -185,7 +185,7 @@ The system performs the following steps in order to delete the loaction received
 7. In case of Exceptions, system triggers relevant error messages. 
 
 
-### 1.2 List of Holidays - Create/Read/Update/Delete [**[↑]**](#table-of-contents)
+### 1.2 List of Holidays - Create/Read/Update [**[↑]**](#table-of-contents)
 #### A. Create Holiday data in Master Database
 
 Upon receiving a request to add Holiday Data with the input parameters (location_code, holiday_date, holiday_name, holiday_desc, lang_code and is_active), the system stores the Holiday in the Database. The following steps are performed by the system:
@@ -308,7 +308,7 @@ On receiving a request to fetch the List of Biometric Attributes with input para
 6. Responds to the source with the Fetched Data
 1. In case of Exceptions, system triggers relevant error messages
 
-### 1.5 Gender - Create/Read/Update/Delete [**[↑]**](#table-of-contents)
+### 1.5 Gender - Create/Read/Update [**[↑]**](#table-of-contents)
 #### A. Create Gender Types in Master Database
 
 1. This API should only be accessible to Global Admin
