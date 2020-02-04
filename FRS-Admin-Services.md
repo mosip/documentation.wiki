@@ -199,18 +199,42 @@ Upon receiving a request to add Holiday Data with the input parameters (location
    * is_active - boolean (true/false) - Mandatory
 3. All the mandatory input parameter(s) should be present in the reqeust. If not, throw an appropriate error message
 4. The API should validate the data type and length for each attribute as mentioned above.
-5. In case of any failed validation, API should respond with appropriate error message. Refer messages section
+5. In case of any failed validation, API should respond with appropriate error message.
 6. ‘location_code' received should be from list of ‘codes’ from 'location’ masterdata table
-7. If not, the API should throw an error. Refer messages section
+7. If not, the API should throw an error.
 8. If all the above validations are successfull, the API should update the data in the database agianst the id received
 9. API should perfrom below multi-language validations on the Holiday data recieved
 10. If in the database, all the mandatory data is present in primary langauge but not in the secondary langauge, API should update the data but mark the Holiday as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
-11. Perfrom the above validation using the utility develop as part of 
-12. API should store upd_by as the Username of the user who is accessing this API
-13. API should store upd_dtimes as the date-time at which the user is modiying the Holiday details
-14. This API shouldonly allow creation of one record at a time and should restrict bulk creation
+11. API should store upd_by as the Username of the user who is accessing this API
+12. API should store upd_dtimes as the date-time at which the user is modiying the Holiday details
+13. API should only allow creation of one record at a time and should restrict bulk creation
+14. API should audit the relevant data when the API is called successfully or when an error is encountered
 
-#### B. Fetch List of Holidays based on a Registration Center ID, a Year and a Language Code
+#### B. Update Holiday data in Master Database
+
+1. This API should only be accessible to Global Admin
+2. The API should accept only the below parameter
+   * id - Character - 36 - Mandatory
+   * location_code - Character - 128 - Mandatory
+   * holiday_date - Date Format (yyyy-mm-dd) - Mandatory
+   * holiday_name - Character - 64 - Mandatory
+   * holiday_desc - Character - 128 - Optional
+   * lang_code - Character - 3 - Mandatory
+   * is_active - boolean (true/false) - Mandatory
+3. All the mandatory input parameter(s) should be present in the reqeust. If not, throw an appropriate error message
+4. The API should validate the data type and length for each attribute as mentioned above.
+5. In case of any failed validation, API should respond with appropriate error message.
+6. 'location_code' received should be from list of ‘codes’ from 'location' masterdata table
+7. If not, the API should throw an error.
+8. If all the above validations are successfull, the API should update the data in the database agianst the id received
+9. API should perfrom below multi-language validations on the Template data recieved
+10. If in the database, all the mandatory data is present in primary langauge but not in the secondary langauge, API should update the data but mark the Template as Inactive (is_acitve = false) regardless of what is received in the request for is_active flag
+11. API should store upd_by as the Username of the user who is accessing this API
+12. API should store upd_dtimes as the date-time at which the user is modiying the Template  details
+13. API should only allow creation of one record at a time and should restrict bulk creation
+14. API should audit the relevant data when the API is called successfully or when an error is encountered
+
+#### c. Fetch List of Holidays based on a Registration Center ID, a Year and a Language Code
 
 On receiving a request to fetch the list of Holidays with the input parameters (Registration Center ID, Year and Language Code), the system fetches the list of Holidays  mapped to a Registration Center and for the year and Language Code received in input parameter as per the below steps:
 
