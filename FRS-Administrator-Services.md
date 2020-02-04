@@ -43,20 +43,20 @@
   * [6.2 View Master data for each table](#62-view-master-data-for-each-table-) _(ASR_FR_6.2)_
   * [6.3 Manage Master Data](#63-manage-master-data-) _(ASR_FR_6.3)_
     * [6.3.1 Manage Document Type (View, Create, Update, Activate,Deactivate)](#631-manage-document-type-view-create-update-activate-deactivate-) _(ASR_FR_6.4)_
-    * [6.3.2 Manage Document Categories (View)](#632-manage-document-categories-view-create-update-) _(ASR_FR_6.5)_
+    * [6.3.2 Manage Document Categories (ViewCreate, Update)](#632-manage-document-categories-view-create-update-) _(ASR_FR_6.5)_
     * [6.3.3 Manage Document Type to Document Category Mapping (Map, Unmap, View)](#633-manage-document-type-to-document-category-mapping-map-unmap-view-) _(ASR_FR_6.6)_ 
     * [6.3.4 Manage Location Data (View, Create, Update, Activate,Deactivate)](#634-manage-location-data-view-create-update-activate-deactivate-) _(ASR_FR_6.7)_
     * [6.3.5 Manage Blacklisted Words (View, Create, Update, Activate,Deactivate)](#635-manage-blacklisted-words-view-create-update-activate-deactivate-) _(ASR_FR_6.8)_
-     * [6.3.6 Manage Registration Center Types (View)](#636-manage-registration-center-types-view-create-update-) _(ASR_FR_6.9)_ 
-     * [6.3.7 Manage Machine Types (View)](#637-manage-machine-types-view-create-update-) _(ASR_FR_6.10)_ 
-     * [6.3.8 Manage Machine Specifications (View)](#638-manage-machine-specifications-view-create-update-) _(ASR_FR_6.11)_ 
-     * [6.3.9 Manage Device Types (View)](#639-manage-device-types-view-create-update-) _(ASR_FR_6.12)_ 
-     * [6.3.10 Manage Device Specifications (View)](#6310-manage-device-specifications-view-create-update-) _(ASR_FR_6.13)_ 
-     * [6.3.11 Manage Individual Types (View)](#6311-manage-individual-types-view-create-update-) _(ASR_FR_6.14)_ 
-     * [6.3.12 Manage List of Holidays (View)](#6312-manage-list-of-holidays-view-create-update-) _(ASR_FR_6.15)_ 
-     * [6.3.13 Manage List of Templates (View)](#6313-manage-list-of-templates-view-create-update-) _(ASR_FR_6.16)_ 
-     * [6.3.14 Manage List of Titles (View)](#6314-manage-list-of-titles-view-create-update-) _(ASR_FR_6.17)_ 
-     * [6.3.15 Manage Gender Types (View)](#6315-manage-gender-types-view-create-update-) _(ASR_FR_6.18)_ 
+     * [6.3.6 Manage Registration Center Types (View, Create, Update)](#636-manage-registration-center-types-view-create-update-) _(ASR_FR_6.9)_ 
+     * [6.3.7 Manage Machine Types (View, Create, Update)](#637-manage-machine-types-view-create-update-) _(ASR_FR_6.10)_ 
+     * [6.3.8 Manage Machine Specifications (View, Create, Update)](#638-manage-machine-specifications-view-create-update-) _(ASR_FR_6.11)_ 
+     * [6.3.9 Manage Device Types (View, Create, Update)](#639-manage-device-types-view-create-update-) _(ASR_FR_6.12)_ 
+     * [6.3.10 Manage Device Specifications (View, Create, Update)](#6310-manage-device-specifications-view-create-update-) _(ASR_FR_6.13)_ 
+     * [6.3.11 Manage Individual Types (View, Create, Update)](#6311-manage-individual-types-view-create-update-) _(ASR_FR_6.14)_ 
+     * [6.3.12 Manage List of Holidays (View, Create, Update)](#6312-manage-list-of-holidays-view-create-update-) _(ASR_FR_6.15)_ 
+     * [6.3.13 Manage List of Templates (View, Create, Update)](#6313-manage-list-of-templates-view-create-update-) _(ASR_FR_6.16)_ 
+     * [6.3.14 Manage List of Titles (View), Create, Update](#6314-manage-list-of-titles-view-create-update-) _(ASR_FR_6.17)_ 
+     * [6.3.15 Manage Gender Types (View, Create, Update)](#6315-manage-gender-types-view-create-update-) _(ASR_FR_6.18)_ 
 - [7. Approval Process](#7-approval-process-wip-) _(ASR_FR_7)_
   * [7.1 Approval for Resource Creation](#71-approval-for-resource-creation)
     * [7.1.1 Approval of Center](#711-approval-of-center) _(ASR_FR_7.1)_
