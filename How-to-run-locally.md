@@ -199,7 +199,7 @@ Angular requires Node.js version 10.9.0 or later.
 
 To check your version, run node -v in a terminal/console window.
 
-To get Node.js, go to nodejs.org
+To get Node.js, go to nodejs.org 
 
 npm package manager
 
@@ -215,11 +215,12 @@ we use the Angular CLI to create projects, generate application and library code
 
 To install the Angular CLI using npm, open a terminal/console window and enter the following command:
 
-   **npm install -g @angular/cli**
+     `npm install -g @angular/cli`
 
 #### Once the initial setup is done :
-     * Clone from the Git repository.
-     * Change the working directory to the respective UI folder.
-     * Run the following command to install the dependant libararies/packages .
-        **npm i or npm install  **
-     * Start Angular app by using the **ng serve** command.
+
+      Clone from the Git repository.
+      Change the working directory to the respective UI folder.
+      Run the following command to install the dependant libraries/packages .
+         `npm i or npm install`
+      Start Angular app by using the `ng serve` command.
