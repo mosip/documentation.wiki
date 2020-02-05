@@ -195,7 +195,7 @@ In order to run an Angular application, you need the following prerequisites to 
 
 #### &nbsp;&nbsp;_a. Node.js_
 
-Angular requires Node.js version 10.9.0 or later.
+Angular requires Node.js version 10.9.0.
 
 To check your version, run node -v in a terminal/console window.
 
@@ -224,3 +224,22 @@ To install the Angular CLI using npm, open a terminal/console window and enter t
       Run the following command to install the dependant libraries/packages .
          npm i or npm install
       Start Angular app by using the ng serve command.
+
+#### For example,
+     
+     1. Clone the git repository to your local by running the command in your terminal/console.
+
+           git clone https://github.com/mosip/mosip-ref-impl.git
+
+     2. Change to the respective UI directory by entering the command in terminal/console.
+
+          cd xxxx.
+
+     3. Once your into the your UI directory or UI source folder run the command .
+      
+         npm i or npm install
+    
+     4. After installing the packages , you are ready to start the app , to start run the command .
+
+         ng serve
+     
