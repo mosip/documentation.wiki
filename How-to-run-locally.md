@@ -193,7 +193,7 @@ In order to run an Angular application, you need the following prerequisites to 
 
 &nbsp;&nbsp;_b. Angular CLI_
 
-#### a. Node.js
+#### &nbsp;&nbsp;_a. Node.js_
 
 Angular requires Node.js version 10.9.0 or later.
 
@@ -209,18 +209,18 @@ This setup guide uses the npm client command line interface, which is installed 
 
 To check that you have the npm client installed, run npm -v in a terminal/console window.
 
-#### b. Angular CLI
+#### &nbsp;&nbsp;_b. Angular CLI_
 
 we use the Angular CLI to create projects, generate application and library code, and perform a variety of ongoing development tasks etc.
 
 To install the Angular CLI using npm, open a terminal/console window and enter the following command:
 
-     `npm install -g @angular/cli`
+     npm install -g @angular/cli
 
 #### Once the initial setup is done :
 
       Clone from the Git repository.
       Change the working directory to the respective UI folder.
       Run the following command to install the dependant libraries/packages .
-         `npm i or npm install`
-      Start Angular app by using the `ng serve` command.
+         npm i or npm install
+      Start Angular app by using the ng serve command.
