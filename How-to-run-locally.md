@@ -184,3 +184,42 @@ a. Config server should be up and running, as mentioned in the previous 'b. Conf
 **Steps to start the master data service with in-built H2DB**
 
 &lt;TODO&gt;
+
+### 3. Angular:
+
+In order to run an Angular application, you need the following prerequisites to be installed,
+
+&nbsp;&nbsp;_a.  Node.js_
+
+&nbsp;&nbsp;_b. Angular CLI_
+
+#### a. Node.js
+
+Angular requires Node.js version 10.9.0 or later.
+
+To check your version, run node -v in a terminal/console window.
+
+To get Node.js, go to nodejs.org
+
+npm package manager
+
+Angular, the Angular CLI, and Angular apps depend on features and functionality provided by libraries that are available as npm packages. To download and install npm packages, you must have an npm package manager.
+
+This setup guide uses the npm client command line interface, which is installed with Node.js by default.
+
+To check that you have the npm client installed, run npm -v in a terminal/console window.
+
+#### b. Angular CLI
+
+we use the Angular CLI to create projects, generate application and library code, and perform a variety of ongoing development tasks etc.
+
+To install the Angular CLI using npm, open a terminal/console window and enter the following command:
+
+   **npm install -g @angular/cli**
+
+#### Once the initial setup is done :
+     * Clone from the Git repository.
+     * Change the working directory to the respective UI folder.
+     * Run the following command to install the dependant libararies/packages .
+        **npm i or npm install  **
+     * Start Angular app by using the **ng serve** command.
