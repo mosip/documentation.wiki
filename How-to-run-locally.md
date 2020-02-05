@@ -233,13 +233,18 @@ To install the Angular CLI using npm, open a terminal/console window and enter t
 
      2. Change to the respective UI directory by entering the command in terminal/console.
 
-          cd xxxx.
+         ex. cd pre-registration-ui.
 
-     3. Once your into the your UI directory or UI source folder run the command .
+     3. Once your into the your UI directory folder run the command .
       
          npm i or npm install
     
      4. After installing the packages , you are ready to start the app , to start run the command .
 
          ng serve
+      
+     Once the below message is shown in the console/terminal you have successfully started the application .   
+
+
+    ** Angular Live Development Server is listening on localhost:4200, open your browser on http://localhost:4200/ **
      
