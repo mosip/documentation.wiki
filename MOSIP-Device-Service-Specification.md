@@ -734,37 +734,20 @@ Capture Request:
 ```
 
 **Allowed Values:**
-
-```
-
-env - Allowed values are Staging| Developer| Pre-Production | Production
-
-purpose - Allowed values are Auth| Registration
-
-version - version of the biometric block as specified in the authentication or customer registration specification.
-
-timeout - Max time the app will wait for the capture. Its expected that the api will respond back before timeout with the best frame. All timeouts are in milliseconds
-
-captureTime - time of capture in ISO format with timezone.
-
-domainUri - unique uri per auth providers. This can be used to federate across multiple providers or countries or unions.
-
-transactionId - unqiue Id of the transaction. This is an internal Id to the application thats providing the service. Use different id for every successfull auth. So even if the trnsaction fails after auth we expect this number to be unique.
-
-bio.type -  “FIR” , “IIR”, “Face”
-
-bio.count - number of biometric data that is collected for a given type. The device should validate and ensure that this number is in line with the type of biometric that's captured.
-
-bio.requestedScore - what is the expected quality? Upon reaching the necessary quality the biometric device is expected to auto capture the image.
-
-bio.deviceId - a unique Id per device service. In case a single device handles both face and iris the device Id will identify iris and camera uniquely. In case the Id is sent as 0 then the device is expected to capture biometric from both the devices.
-
-bio.deviceSubId  - a specific device sub Id.  Should be set to 0 if we don't know any specific device sub Id.
-
-bio.previousHash - For the first capture the previousHash is hash of empty utf8 string. From the second capture the previous captures hash (as hex encoded) is used as input. This is used to chain all the captures across modalities so all captures have happened for the same transaction and during the same time period. 
-
-customOpts - If in case the device vendor has additional parameters that they can take and act accordingly then those values can be sent by the application developers to the device service.
-```
+- `env`: "Staging", "Developer", "Pre-Production", "Production"
+- `purpose`: "Auth", "Registration".
+- `version`: Version of the biometric block as specified in the authentication or customer registration specification.
+- `timeout`: Max time the app will wait for the capture. Its expected that the api will respond back before timeout with the best frame. All timeouts are in milliseconds.
+- `captureTime`: Time of capture in ISO format with timezone.
+- `domainUri`: Unique uri per auth providers. This can be used to federate across multiple providers or countries or unions.
+- `transactionId`: Unqiue Id of the transaction. This is an internal Id to the application thats providing the service. Use different id for every successfull auth. So even if the trnsaction fails after auth we expect this number to be unique.
+- `bio.type`: "FIR", "IIR", "Face"
+- `bio.count`: Number of biometric data that is collected for a given type. The device should validate and ensure that this number is in line with the type of biometric that's captured.
+- `bio.requestedScore`: Expected quality? Upon reaching the necessary quality the biometric device is expected to auto capture the image.
+- `bio.deviceId`: A unique Id per device service. In case a single device handles both face and iris the device Id will identify iris and camera uniquely. In case the Id is sent as 0 then the device is expected to capture biometric from both the devices.
+- `bio.deviceSubId`: A specific device sub Id.  Should be set to 0 if we don't know any specific device sub Id.
+- `bio.previousHash`: For the first capture the previousHash is hash of empty utf8 string. From the second capture the previous captures hash (as hex encoded) is used as input. This is used to chain all the captures across modalities so all captures have happened for the same transaction and during the same time period. 
+- `customOpts`: If in case the device vendor has additional parameters that they can take and act accordingly then those values can be sent by the application developers to the device service.
 
 **Response:**
 
