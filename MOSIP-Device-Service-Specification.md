@@ -1060,7 +1060,9 @@ Type: POST
 }
 ```
 **Accepted Values:**
--`deviceData`: `base64urlencode(header).base64urlencode(payload).base64urlencode(signature)`
+
+-`deviceData`: `base64urlencode(header).base64urlencode(payload).base64urlencode(signature)`  
+
 Payload is the object in deviceData.
 
 Response:
