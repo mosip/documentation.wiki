@@ -252,10 +252,14 @@ To install the Angular CLI using npm, open a terminal/console window and enter t
 
 In Order to run any JavaFX Application, we need to install Java and JavaFX in local system.
 
-Steps :
+### Steps :
+
 1.From Java 1.8.X version JavaFX will be available embedded with Java.
+
 2.Download https://devops.mosip.io/artifactory/libs-release/io/mosip/registration/registration-client/0.10.0/registration-client-0.10.0-shaded.jar
+
 3. Run the application with below command :
+
 ###  Example :
 ```
  1. java -jar -Dspring.profile={environment_version} registration-client-0.10.0-shaded.jar
