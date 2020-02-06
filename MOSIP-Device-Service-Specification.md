@@ -445,21 +445,13 @@ As MOSIP deals with biometrics it is imperative that all devices that connect to
 ```
 {
     “serialNo”: "Serial number",
-
     “make”: "Make of the device",
-
     “model” : "Model of the device",
-
     “type”: [“Fingerprint”, “Iris”, “Face"], //More types will be added.
-
     “subType”: "subtypes of the biometric device",
-
     “deviceProvider”: "Device provider name",
-
     “deviceProviderId”: "Device provider Id",
-
     “dateTime”: "Datetime in ISO format with timezone.  Identity request time"
-
 }
 ```
 Signed with the JSON Web Signature (RFC 7515) using the “Foundational Trust Module” Identity key, this data is the fundamental identity of the device.  Every MOSIP compliant device will need the foundational trust module. 
@@ -477,29 +469,18 @@ Unsigned digital Id would look as follows.
 payload is the Digital ID json object.
 
 **Accepted Values**:
-```
-    serialNo - Same as the Physical Id
 
-    make - Brand name
-
-    model - Model of the device
-
-    type - [“Fingerprint”, “Iris”, “Face’’], //More types will be added.
-    
-    subType - subtype is based on the type.
-
-	Finger - “Slab”, “Single”, “Touchless”
-
-                Iris - “Single”, “Double”,
-
-               Face - Full face
-
-    deviceProvider - Device provider name, This would be a legal entity in the country,
-
-    deviceProviderId: Device provider Id issued by MOSIP
-    
-    dateTime:  ISO format with timezone.  Identity request time 
-```
+- `serialNo`: Same as the Physical Id    
+- `make`: Brand name
+- `model`: Model of the device
+- `type`: "Fingerprint", "Iris", "Face"    
+- `subType`: subtype is based on the type.
+  - `Finger`: "Slab", "Single", "Touchless"
+  - `Iris`: "Single", "Double"
+  - `Face`: Full face
+- `deviceProvider`: Device provider name. This would be a legal entity in the country
+- `deviceProviderId`: Device provider Id issued by MOSIP
+- `dateTime`:  ISO format with timezone.  Identity request time 
 ---
 ## 5. Device Service - Communication Interfaces
 
