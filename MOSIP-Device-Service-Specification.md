@@ -800,18 +800,14 @@ Capture Request:
 ]
 ```
 **Accepted values:**
-
-data.bioValue - Encrypted and Encoded to base64urlencode biometric value. AES GCM encryption with a random key. The IV for the encryption is set to last 16 digits of the timestamp. ISO formated bioValue. Look at the Authentication document to understand more about the encryption.  
-
-data - The entire data object is stored as follows. 
+- `data.bioValue`: Encrypted and Encoded to base64urlencode biometric value. AES GCM encryption with a random key. The IV for the encryption is set to last 16 digits of the timestamp. ISO formated bioValue. Look at the Authentication document to understand more about the encryption.
+- `data`: The entire data object is stored as follows. 
 ```
 "data" : "base64urlencode(header).base64urlencode(payload).base64urlencode(signature)
-
-payload is defined as the entire byte array of data block. The data block
 ```
-
-hash - the value of the previousHash atribute in the request object or the value of hash atribute of the previous data block (used to chain every single data block) concatenated with the hex encode sha256 hash of the current data block before encryption.  
-sessionKey - Random AES key used for the encryption of the bioValue. The encryption key is encrypted using the public key with RSA OAEP. Sent as base64urlencoded
+payload is defined as the entire byte array of data block. The data block
+- `hash`: Value of the previousHash atribute in the request object or the value of hash atribute of the previous data block (used to chain every single data block) concatenated with the hex encode sha256 hash of the current data block before encryption.     
+- `sessionKey`: Random AES key used for the encryption of the bioValue. The encryption key is encrypted using the public key with RSA OAEP. Sent as base64urlencoded
 
 #### Windows/Linux:
 
