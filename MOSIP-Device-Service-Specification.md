@@ -768,7 +768,7 @@ Capture Request:
             "requestedScore": "floating point number to represent the minimum required score for the capture",
             "qualityScore": "floating point number representing the score for the current capture"
         },
-        "hash": "sha256(sha256 hash in hex format of the previous data block + sha256 hash in hex format of the current data block before encryption)",
+        "hash": "sha256 hash",
         "sessionKey": "encrypted with MOSIP public key (dynamically selected based on the uri) and encoded session key biometric",
         "error": {
             "errorcode": "101",
@@ -805,8 +805,8 @@ Capture Request:
 ```
 "data" : "base64urlencode(header).base64urlencode(payload).base64urlencode(signature)
 ```
-payload is defined as the entire byte array of data block. The data block
-- `hash`: Value of the previousHash atribute in the request object or the value of hash atribute of the previous data block (used to chain every single data block) concatenated with the hex encode sha256 hash of the current data block before encryption.     
+Payload is defined as the entire byte array of data block.
+- `hash`: sha256 hash in hex format of the previous data block + sha256 hash in hex format of the current data block before encryption. Value of the previousHash atribute in the request object or the value of hash atribute of the previous data block (used to chain every single data block) concatenated with the hex encode sha256 hash of the current data block before encryption.     
 - `sessionKey`: Random AES key used for the encryption of the bioValue. The encryption key is encrypted using the public key with RSA OAEP. Sent as base64urlencoded
 
 #### Windows/Linux:
