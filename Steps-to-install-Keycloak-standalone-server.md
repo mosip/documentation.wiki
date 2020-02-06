@@ -92,7 +92,7 @@ To enable SSL we need a certificate which here in example we will use Lets encry
 
 Follow the steps in this link to create a certificate for your domain
 
-[https://certbot.eff.org/lets-encrypt/](https://certbot.eff.org/lets-encrypt)
+[https://certbot.eff.org/](https://certbot.eff.org/)
 
 We will create a keystore in which we will store certificate chain and private key and give them an alias
 
