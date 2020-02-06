@@ -21,8 +21,11 @@ This release is with **real biometrics**. This means that MOSIP Platform is now 
 Release Date: February 07, 2020
 
 Highlights of the 1.0.6 release include:
-* Modules included – Pre-Registration, Registration Client, Registration Processor, ID Authentication, Administration, Reference GUI implementation of Pre-Registration, Registration Client, Administration and Resident Services. 
-* Modules not included – Partner Management  
+* New Module added – Resident Services
+* Features added - New features added to MOSIP platform 
+* UI/UX refinements for Administration Module
+* Bug Fixes for all modules
+* Repository structure changes
 
 Module-wise features released as part of this release can be found [here](https://github.com/mosip/mosip-docs/wiki/_files/MOSIP_Feature_Release_v1.0.5.xlsx)
 
