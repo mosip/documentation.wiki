@@ -79,7 +79,7 @@ This [link] gives a detailed description about how feature is completed from inc
 	
 ### How to setup your development environment?
 As the contributor, if you decide to work on the following modules, the corresponding startup guide of be a great help. 
-[How-to-run-locally](how-to-run-locally.md)
+[How to run locally](https://github.com/mosip/documentation/wiki/How-to-run-locally)
 	
 Out of scope: This document doesn't cover Jenkins, Docker and Kubernetes. It is upto the user to choose any of the build automation or virtualization technologies. Eclipse neon can be used as IDE. 
 [SONAR Code quality ruleset](code-quality-ruleset.md)
