@@ -743,7 +743,7 @@ Capture Request:
 - `transactionId`: Unqiue Id of the transaction. This is an internal Id to the application thats providing the service. Use different id for every successfull auth. So even if the trnsaction fails after auth we expect this number to be unique.
 - `bio.type`: "FIR", "IIR", "Face"
 - `bio.count`: Number of biometric data that is collected for a given type. The device should validate and ensure that this number is in line with the type of biometric that's captured.
-- `bio.requestedScore`: Expected quality? Upon reaching the necessary quality the biometric device is expected to auto capture the image.
+- `bio.requestedScore`: Expected quality. Upon reaching the necessary quality the biometric device is expected to auto capture the image.
 - `bio.deviceId`: A unique Id per device service. In case a single device handles both face and iris the device Id will identify iris and camera uniquely. In case the Id is sent as 0 then the device is expected to capture biometric from both the devices.
 - `bio.deviceSubId`: A specific device sub Id.  Should be set to 0 if we don't know any specific device sub Id.
 - `bio.previousHash`: For the first capture the previousHash is hash of empty utf8 string. From the second capture the previous captures hash (as hex encoded) is used as input. This is used to chain all the captures across modalities so all captures have happened for the same transaction and during the same time period. 
