@@ -504,12 +504,10 @@ Discovery Request:
 
 }
 ```
-**Accepted Values **
-```
-type: “Biometric Device”, “Fingerprint”, “Face”, “Iris”
-
+**Accepted Values**
+-`type`: “Biometric Device”, “Fingerprint”, “Face”, “Iris”  
 Note: “Biometric Device” - is a special type and used in case if you are looking for any biometric device.
-```
+
 **Response:**
 ```
 [
