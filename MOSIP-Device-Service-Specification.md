@@ -646,27 +646,23 @@ So the API would respond in the following format.
 ```
 
 **Allowed values:**
+- `deviceInfo.status`: "Ready", "Busy", "Not Ready", "Not Registered"
+- `deviceInfo.deviceId`: Internal Id to identify the actual biometric device within the device service.
+- `deviceInfo.deviceStatus`: "Active" or "InActive"
+- `deviceInfo.firmware`: Exact version of the firmware.
+- `deviceInfo.certification`: "L0", "L1" - Level of certification.
+- `deviceInfo.serviceVersion`: Version of the current document.
+- `deviceInfo.biometric`: Device within the device service.
+- `deviceInfo.deviceSubId`: Internal id of the device. In case of iris when we have two iris capture modules in a single device, it is possible to address each device with a sub Id so we can identify or command each of it in isolation. This in an index that always starts with 1 and increments sequentially.
+- `deviceInfo.callbackId`: Base URL to communicate.
+- `deviceInfo.digitalId`: As defined under the digital id section for unsigned digital id.
+- `deviceInfo.purpose`: "Auth" or "Registration" or empty in case the status is "Not Registered".
+- `deviceInfo.specVersion`: Array of MDS specification version.
+- `error`: Relevant errors as defined under the "Error section" of this document.
 
-```
+The response is an array that we could have a single device enumerating with multiple biometric options.
 
-deviceInfo.status - “Ready”, “Busy”, “Not Ready”, "Not Registered" 
-deviceInfo.deviceId - Internal Id to identify the actual biometric device within the device service.
-deviceInfo.deviceStatus - "Active" or "InActive"
-deviceInfo.firmware - Exact version of the firmware
-deviceInfo.certification - “L0”, “L1” - Level of certification
-deviceInfo.serviceVersion - Version of the current document.
-deviceInfo.biometric device within the device service.
-deviceInfo.deviceSubId - is the internal id of the device. In case of iris when we have two iris capture modules in a single device, it is possible to address each device with a sub Id so we can identify or command each of it in isolation. This in an index that always starts with 1 and increments sequentially.
-deviceInfo.callbackId - base URL to communicate
-deviceInfo.digitalId - as defined under the digital id section for unsigned digital id.
-deviceInfo.purpose - "Auth" or "Registration" or empty in case the status is "Not Registered"
-deviceInfo.specVersion: "Array of MDS specification version",
-error - relevant errors as defined under the "Error section" of this document
-
-```
-**_Note_**: The response is an array that we could have a single device enumerating with multiple biometric options.
-
-**_Note_**: The service should ensure to respond only if the type parameter matches the type of device or the type parameter is a “Biometric Device”.
+The service should ensure to respond only if the type parameter matches the type of device or the type parameter is a “Biometric Device”.
 
 #### Windows/Linux:
 The applications that require more details of the MOSIP devices could get them by sending the http request to the supported port range.
