@@ -936,9 +936,7 @@ The API is used by the devices that are compatible for the registration module.
     {  
     }
 }
-
 ```
-
 **Accepted Values**
 - `env`: Allowed values are Staging| Developer| Pre-Production | Production
 - `version`: Version of the biometric block as specified in the registration specification.
@@ -954,95 +952,59 @@ The API is used by the devices that are compatible for the registration module.
 - `customOpts`: Max of 50 key value pair.  This is so that vendor specific parameters can be sent if necessary. The values must not be hardcoded, have to be configured by the apps server and should be modifiable upon need by the applications. Vendors are free to include additional parameters and fine-tuning parameters. None of these values should go undocumented by the vendor. No sensitive data should be available in the customOpts.         
 
 **Response:**
-
 ```
-{"biometrics": [
-
+{
+    "biometrics": [
         {
-          "specVersion" : "MDS Spec version",
-          
-          "data": {	
-
-            "digitalId": "Unsigned digital id of the device as per the Digital Id definition..",
-
-            "deviceCode": "A unique code given by MOSIP after successfull registration",
-
-            "deviceServiceVersion": "",
-
-            "bioSubType": "Middle Finger",
-
-            "purpose": "Auth  or Registration",
-            "env":  "target environment",
-
-            "bioValue": "<base64urlencoded biometric data (raw image)>",
-
-            "bioExtract": "<base64urlencoded extracted biometric (ISO format)",
-
-            "registrationId": "1234567890",
-
-            "timestamp": "2019-02-15T10:01:57.086+05:30",
-
-            "requestedScore": "<floating point number to represent the minimum required score for the capture. This ranges from 0-100>",
-
-            "qualityScore": "<floating point number representing the score for the current capture. This ranges from 0-100>"
-
-          },
-
-          "hash": "sha256(sha256 hash in hex format of the previous data block + sha256 hash in hex format of the current data block)",         
-
-         "error": {
-
-        "errorcode": "101",
-
-        "errorinfo": "Invalid JSON Value Type For Discovery.. ex: {type: “Biometric Device” or “Fingerprint” or “Face” or “Iris” or “Vein”} "
-
-    }
-
+            "specVersion" : "MDS Spec version",
+            "data": {	
+                "digitalId": "digital id of the device",
+                "deviceCode": "A unique code given by MOSIP after successfull registration",
+                "deviceServiceVersion": "",
+                "bioSubType": "Middle Finger",
+                "purpose": "Auth or Registration",
+                "env":  "target environment",
+                "bioValue": "<base64urlencoded biometric data (raw image)>",
+                "bioExtract": "<base64urlencoded extracted biometric (ISO format)",
+                "registrationId": "1234567890",
+                "timestamp": "2019-02-15T10:01:57.086+05:30",
+                "requestedScore": <float>, 
+                "qualityScore":  <float>
+            },
+            "hash": "sha256 hash",
+            "error": {
+                "errorcode": "101",
+                "errorinfo": ""
+            }
         },
-
         {
-          "specVersion" : "MDS Spec version",
-          "data": {
-
-            "deviceCode": "",
-
-            "digitalId": "Unsigned digital id of the device as per the Digital Id definition.", 
-
-            "deviceServiceVersion": "",
-
-            "bioSubType": "LEFT",
-
-            "purpose": "Auth  or Registration",
-            "env":  "<target environment>",             
-
-            "bioValue": "<base64urlencoded biometric data (raw image)>",
-
-            "bioExtract": "<base64urlencoded extracted biometric (ISO format)",
-
-            "registrationId": "1234567890",
-
-            "timestamp": "2019-02-15T10:01:57.086+05:30"
-
-          },
-
-          "hash": "sha256(sha256 hash in hex format of the previous data block + sha256 hash in hex format of the current data block before encryption)",
-
-    "error": {
-
-            "errorcode": "101",
-
-            "errorinfo": "Invalid JSON Value Type For Discovery.. ex: {type: “Biometric Device” or “Fingerprint” or “Face” or “Iris” or “Vein”} "
-
+            "specVersion" : "MDS Spec version",
+            "data": {
+                "deviceCode": "",
+                "digitalId": "Unsigned digital id of the device as per the Digital Id definition.", 
+                "deviceServiceVersion": "",
+                "bioSubType": "LEFT",
+                "purpose": "Auth  or Registration",
+                "env":  "<target environment>",             
+                "bioValue": "<base64urlencoded biometric data (raw image)>",
+                "bioExtract": "<base64urlencoded extracted biometric (ISO format)",
+                "registrationId": "1234567890",
+                "timestamp": "2019-02-15T10:01:57.086+05:30"
+            },
+            "hash": "sha256 code",
+            "error": {
+                "errorcode": "101",
+                "errorinfo": "",
+            }
         }
-
-        }
-
-      ]
+    ]
 }
 ```
-
 **Accepted values:**
-data - base64urlencode(header).base64urlencode(payload).base64urlencode(signature)
+- `data`: `base64urlencode(header).base64urlencode(payload).base64urlencode(signature)`
+- `requestedScore`: Floating point number to represent the minimum required score for the capture. This ranges from 0-100.
+- `qualityScore`: Floating point number representing the score for the current capture. This ranges from 0-100.
+- `hash`: sha256 hash in hex format of the previous data block + sha256 hash in hex format of the current data block.
 
 #### Windows/Linux: 
 
