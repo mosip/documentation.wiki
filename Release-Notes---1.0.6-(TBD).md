@@ -15,7 +15,7 @@
 - [List Of Acronyms](#list-of-acronyms-)
 ## Scope [**[↑]**](#table-of-contents)
 
-Version 1.0.6 of MOSIP Platform is a feature and stability release.
+Version **1.0.6** of MOSIP Platform is a feature and stability release.
 
 This release is with **real biometrics**. This means that MOSIP Platform is now integrated with SDK, MDS (MOSIP  Device Service), ABIS (Automated Biometrics Identification System) and Biometric devices.Non-functional requirements (Performance, Scale and Security) will be taken up in subsequent releases.
 
