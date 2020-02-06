@@ -1091,9 +1091,9 @@ Request:
 ```
 {
     "device": {
-    "deviceCode": "device code",
-    "env": "environment",
-    "timestamp": "iso format time of successful registration of the device"
+        "deviceCode": "device code",
+        "env": "environment",
+        "timestamp": "iso format time of successful registration of the device"
     }
     "signature": "signature of the device element using the device provider certificate"
 }
