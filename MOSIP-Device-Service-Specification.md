@@ -868,13 +868,9 @@ Used only for the registration module compatible devices. This api is visible on
     “deviceSubId”: "device sub Id’s",
 }
 ```
-
-**Accepted Values **
-
-```
-deviceId - Internal Id
-deviceSubId - The sub id of the device thats responsoible to stream the data.
-```
+**Accepted Values**:
+- `deviceId`: Internal Id
+- `deviceSubId`: The sub id of the device that is responsible to stream the data.
 
 **Response:**
 
@@ -909,7 +905,7 @@ No support for streaming
 No support for streaming
 
 ### 5.5 Device Registration Capture:
-The registration client application will send sample API. The sample API’s response will provide the actual biometric data in a digitally signed non encrypted form.   When the Device Registration Capture API is called the frames should not be added to the stream. The device is expected to send the images as well as its extraction values. For e.g. the segmented JPEG image is in the bioValue and the segmented and extracted will fit into the bioExtract.
+The registration client application will send sample API. The sample API’s response will provide the actual biometric data in a digitally signed non encrypted form.  When the Device Registration Capture API is called the frames should not be added to the stream. The device is expected to send the images as well as its extraction values. For e.g. the segmented JPEG image is in the bioValue and the segmented and extracted will fit into the bioExtract.
 
 The requestedScore is in the scale of 1-100.  In case the requestedScore is for all the count as average. So, in cases where you have four fingers the average of all will be considered for capture threshold.
 
@@ -918,79 +914,44 @@ Device Registration Capture Request:
 The API is used by the devices that are compatible for the registration module.
 
 **Request:**
-
 ```
-{
-
-“env”:  "target environment",
-
-"specVersion": "expected MDS spec version",
-
-"timeout": "timeout for registration capture",
-
-“captureTime”: "time of capture request in ISO format including timezone",
-
-“registrationId”: "registration Id for the current capture",
-
-“bio”: [
-
-  	{
-
-     		“type”: "type of the biometric data",
-
-			“count”:  "fingerprint/Iris count, in case of face max is set to 1",
-
-			“exception”: ["finger or iris to be excluded"],
-
-
-			“requestedScore”: "expected quality score that should match to complete a successful capture.",
-
-			“deviceId”: "internal Id",
-
-			“deviceSubId”: "specific device Id",
-
-			“previousHash”: "hash of the previous block"
-
-  	}
-
-],
-
-customOpts:
-
-{
-
-    //max of 50 key value pair. This is so that vendor specific parameters can be sent if necessary. The values cannot be hardcoded and have to be configured by the apps server and should be modifiable upon need by the applications. Vendors are free to include additional parameters and fine-tuning parameters. None of these values should go undocumented by the vendor. No sensitive data should be available in the customOpts.
-
- }
-
+{   
+    “env”:  "target environment",
+    "specVersion": "expected MDS spec version",
+    "timeout": "timeout for registration capture", 
+    “captureTime”: "time of capture request in ISO format including timezone",
+    “registrationId”: "registration Id for the current capture",
+    “bio”: [
+        {
+            “type”: "type of the biometric data", 
+            “count”:  "fingerprint/Iris count, in case of face max is set to 1",
+            “exception”: ["finger or iris to be excluded"],
+            “requestedScore”: "expected quality score that should match to complete a successful capture.",
+            “deviceId”: "internal Id",
+            “deviceSubId”: "specific device Id",
+            “previousHash”: "hash of the previous block"
+        }
+    ],
+    "customOpts": 
+    {  
+    }
 }
+
 ```
 
 **Accepted Values**
-
-```
-env - Allowed values are Staging| Developer| Pre-Production | Production
-
-version - version of the biometric block as specified in the registration specification.
-
-timeout - Max time the app will wait for the capture.
-
-captureTime - time of capture in ISO format with timezone.
-
-bio.type - “FMR”,  “FIR” , “IIR”, “Face”
-
-bio.count - number of biometric data that is collected for a given type. The device should validate and ensure this number is in line with the type of biometric that's captured.
-
-bio.exception: “LF_INDEX”, “LF_MIDDLE”, “LF_RING”, “LF_LITTLE”,  “LF_THUMB” “RF_INDEX”, “RF_MIDDLE”, “RF_RING”, “RF_LITTLE”,  “RF_THUMB”, “L_IRIS”, “R_IRIS”. This is an array and all the exceptions are marked. In case of an empty element assume there is no exception.
-
-bio.requestedScore - what is the expected quality? Upon reaching the necessary quality the biometric device is expected to auto capture the image.
-
-bio.deviceId - a unique Id per device service. In case a single device handles both face and iris the device Id will identify iris and camera uniquely. In case the Id is sent as 0 then the device is expected to capture biometric from both the devices.
-
-bio.deviceSubId  - a specific device sub Id.  Should be set to 0 if we don't know any specific device sub Id. In case of Fingerprint/IRIS its 1 for left and 2 for right fingerprint/iris. 3 for thumb/two iris.
-
-bio.previousHash - The previous hash for the image captured by this device per registration. For the first capture (per registration) use the hash of empty string.
-```
+- `env`: Allowed values are Staging| Developer| Pre-Production | Production
+- `version`: Version of the biometric block as specified in the registration specification.
+- `timeout`: Max time the app will wait for the capture.
+- `captureTime`: Time of capture in ISO format with timezone.
+- `bio.type`: "FMR",  "FIR" , "IIR", "Face"
+- `bio.count`: Number of biometric data that is collected for a given type. The device should validate and ensure this number is in line with the type of biometric that's captured.
+- `bio.exception`: "LF_INDEX", "LF_MIDDLE", "LF_RING", "LF_LITTLE", "LF_THUMB", "RF_INDEX", "RF_MIDDLE", "RF_RING", "RF_LITTLE", "RF_THUMB", "L_IRIS", "R_IRIS". This is an array and all the exceptions are marked. In case of an empty element assume there is no exception.
+- `bio.requestedScore`: Expected quality score. Upon reaching the necessary quality the biometric device is expected to auto capture the image.
+- `bio.deviceId`: A unique Id per device service. In case a single device handles both face and iris the device Id will identify iris and camera uniquely. In case the Id is sent as 0 then the device is expected to capture biometric from both the devices.
+- `bio.deviceSubId`: A specific device sub Id.  Should be set to 0 if we don't know any specific device sub Id. In case of fingerprint/iris it is 1 for left and 2 for right fingerprint/iris. 3 for thumb/two iris.
+- `bio.previousHash`: The previous hash for the image captured by this device per registration. For the first capture (per registration) use the hash of empty string.
+- `customOpts`: Max of 50 key value pair.  This is so that vendor specific parameters can be sent if necessary. The values must not be hardcoded, have to be configured by the apps server and should be modifiable upon need by the applications. Vendors are free to include additional parameters and fine-tuning parameters. None of these values should go undocumented by the vendor. No sensitive data should be available in the customOpts.         
 
 **Response:**
 
