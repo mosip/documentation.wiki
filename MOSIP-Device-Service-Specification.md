@@ -717,9 +717,8 @@ Capture Request:
     “bio”: [
         {
             “type”: <type of the biometric data>,
-            “count”:  <fingerprint/Iris count, in case of face max is set to 1>,
-
-            “requestedScore”: <expected quality score that should match to complete a successful capture>,
+            “count”:  <fingerprint/Iris count, in case of face max is set to 1>
+            “requestedScore”: <Score>,
             “deviceId”: <internal Id>,
             “deviceSubId”: <specific device Id>,
             “previousHash”: <hash of the previous block>
@@ -743,108 +742,63 @@ Capture Request:
 - `transactionId`: Unqiue Id of the transaction. This is an internal Id to the application thats providing the service. Use different id for every successfull auth. So even if the trnsaction fails after auth we expect this number to be unique.
 - `bio.type`: "FIR", "IIR", "Face"
 - `bio.count`: Number of biometric data that is collected for a given type. The device should validate and ensure that this number is in line with the type of biometric that's captured.
-- `bio.requestedScore`: Expected quality. Upon reaching the necessary quality the biometric device is expected to auto capture the image.
+- `bio.requestedScore`: Expected quality score. Upon reaching the necessary quality the biometric device is expected to auto capture the image.
 - `bio.deviceId`: A unique Id per device service. In case a single device handles both face and iris the device Id will identify iris and camera uniquely. In case the Id is sent as 0 then the device is expected to capture biometric from both the devices.
 - `bio.deviceSubId`: A specific device sub Id.  Should be set to 0 if we don't know any specific device sub Id.
 - `bio.previousHash`: For the first capture the previousHash is hash of empty utf8 string. From the second capture the previous captures hash (as hex encoded) is used as input. This is used to chain all the captures across modalities so all captures have happened for the same transaction and during the same time period. 
 - `customOpts`: If in case the device vendor has additional parameters that they can take and act accordingly then those values can be sent by the application developers to the device service. Max of 50 key value pair. The values must not be hardcoded, must be configured by the apps server and should be modifiable upon need by the applications. Vendors are free to include additional parameters and fine-tuning parameters. None of these values should go undocumented by the vendor. No sensitive data should be available in the customOpts.
 
 **Response:**
-
 ```
 [
-
-        {
-          "specVersion" : "MDS spec version",
-          "data": {	
-
+    {
+        "specVersion" : "MDS spec version",
+        "data": {    
             "digitalId" : "unsigned digital Id as described in this document",
-
             "deviceCode": "A unique code given by MOSIP after successfull registration",
-
             "deviceServiceVersion": "Service version",
-
             "bioType": "FIR",
-
             "bioSubType": "UNKNOWN",
-            
             "purpose": "Auth  or Registration",
-
             "env":  "target environment",
-
             "domainUri": "uri of the auth server",
-
             "bioValue": "encrypted with session key and base64urlencoded biometric data",
-
             "transactionId": "unique transaction id",
-
             "timestamp": "ISO format datetime with time zone",
-
             "requestedScore": "floating point number to represent the minimum required score for the capture",
-
             "qualityScore": "floating point number representing the score for the current capture"
-
-          },
-
-          "hash": "sha256(sha256 hash in hex format of the previous data block + sha256 hash in hex format of the current data block before encryption)",
-
-          "sessionKey": "encrypted with MOSIP public key (dynamically selected based on the uri) and encoded session key biometric",
-
-          "error": {
-
-        "errorcode": "101",
-
-        "errorinfo": "Invalid JSON Value"
-
-    }
-
+        },
+        "hash": "sha256(sha256 hash in hex format of the previous data block + sha256 hash in hex format of the current data block before encryption)",
+        "sessionKey": "encrypted with MOSIP public key (dynamically selected based on the uri) and encoded session key biometric",
+        "error": {
+            "errorcode": "101",
+            "errorinfo": "Invalid JSON Value"
+        } 
     },
-
-        {
-          "specVersion" : "MDS spec version",
-          "data": {
-
+    {
+        "specVersion" : "MDS spec version",
+        "data": {
             "digitalId": "unsigned digital Id as described in this document",
- 
             "deviceCode": "A unique code given by MOSIP after successfull registration",
-
             "deviceServiceVersion": "Service version",
-
             "bioType": "FIR",
-
             "bioSubType": "LEFT",
-
             "purpose": "Auth  or Registration",
-            
             "env":  "target environment", 
-            
             "domainUri": "uri of the auth server",          
-
             "bioValue": "encrypted with session key and base64urlencoded biometric data",
-
             "transactionId": "unique transaction id",
-
             "timestamp": "ISO Format date time with timezone"
-
-          },
-
-          "hash": "sha256(sha256 hash in hex format of the previous data block + sha256 hash in hex format of the current data block before encryption)",
-
-          "sessionKey": "encrypted with MOSIP public key and encoded session key biometric",
-
-          "error": {
-
-             "errorcode": "101",
-
-              "errorinfo": "Invalid JSON Value"
-
-         }
-
+        },
+        "hash": "sha256(sha256 hash in hex format of the previous data block + sha256 hash in hex format of the current data block before encryption)",
+        "sessionKey": "encrypted with MOSIP public key and encoded session key biometric",
+        "error": {
+            "errorcode": "101",
+            "errorinfo": "Invalid JSON Value"
+        }
     }
-
 ]
 ```
-
 **Accepted values:**
 
 data.bioValue - Encrypted and Encoded to base64urlencode biometric value. AES GCM encryption with a random key. The IV for the encryption is set to last 16 digits of the timestamp. ISO formated bioValue. Look at the Authentication document to understand more about the encryption.  
