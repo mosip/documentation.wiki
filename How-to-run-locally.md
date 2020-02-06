@@ -248,7 +248,7 @@ To install the Angular CLI using npm, open a terminal/console window and enter t
 
     ** Angular Live Development Server is listening on localhost:4200, open your browser on http://localhost:4200/ **
      
-4. JavaFX
+### 4. JavaFX
 
 In Order to run any JavaFX Application, we need to install Java and JavaFX in local system.
 
