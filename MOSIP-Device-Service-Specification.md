@@ -1042,73 +1042,44 @@ Note: This API is exposed by the MOSIP server to the device providers.
 http://device.mosip.io /device/register
 HTTP Request
 Type: POST
-
 ```
 {
-
-“deviceData”: { 
-
-“deviceId”: "unique Id to identify a biometric capture device",
-
-"purpose": "Auth  or Registration. Can not be empty",
-
-“deviceInfo”: {
-    “deviceSubId”: "an array of sub Ids that are available",
-    
-    “certification”:  "certification level",
-
-    "digitalId": "signed digital id of the device",
-
-    “firmware”: "firmware version",
-
-    “deviceExpiry”: "device expiry date",
-
-    “timestamp”:  "ISO format datetime with timezone"
-    },
-“foundationalTrustProviderId” : "foundation trust provider Id, in case of L0 this is empty"
-
-}
-
+    "deviceData": { 
+        "deviceId": "unique Id to identify a biometric capture device",
+        "purpose": "Auth  or Registration. Can not be empty",
+        "deviceInfo": {
+            "deviceSubId": "an array of sub Ids that are available",
+            "certification":  "certification level",
+            "digitalId": "signed digital id of the device",
+            "firmware": "firmware version",
+            "deviceExpiry": "device expiry date",
+            "timestamp"::  "ISO format datetime with timezone"
+        },
+        "foundationalTrustProviderId" : "foundation trust provider Id, in case of L0 this is empty"
+    }
 }
 ```
-Accepted Values:
-device data is sent in the following format.
-
-"deviceData" : base64urlencode(header).base64urlencode(payload).base64urlencode(signature)
-
-payload is the object in deviceData.
+**Accepted Values:**
+-`deviceData`: `base64urlencode(header).base64urlencode(payload).base64urlencode(signature)`
+Payload is the object in deviceData.
 
 Response:
-
 ```
-{
-
-"response": {
-
-    “status”:  "registration status",
-
-    “error”: {
-
-   	 "code": "error code if registration fails",
-
-   	 "message": "description of the error code",
-
+{   
+    "response": { 
+        "status":  "registration status",
+        "error": {
+            "code": "error code if registration fails",
+            "message": "description of the error code"
+        }
+        "deviceCode": "UUID RFC4122 Version 4 issued by MOSIP server",
+        "timestamp": "timestamp in ISO format",
+        "env": "prod/development/stage"
     }
-
-    "deviceCode": "UUID RFC4122 Version 4 for the device issued by the mosip server",
-
-    "timestamp": "timestamp in ISO format",
-
-    "env": "prod/development/stage"
-
-    }
-
 }
-
 ```
 The response is of the following format
-
-"response" : base64urlencode(header).base64urlencode(payload).base64urlencode(signature)
+- `response` : `base64urlencode(header).base64urlencode(payload).base64urlencode(signature)`
 
 The response should be sent to the device. The device is expected to store the deviceCode within its storage in a safe manner. This device code is used during the capture stage.
 
