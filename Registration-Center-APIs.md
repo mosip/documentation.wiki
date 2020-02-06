@@ -1187,16 +1187,16 @@ KER-MSD-106 | Error occurred while deleting a mapping of Machine and Center | re
 
 # Registration Center Device API
 
-* [POST /registrationcenterdevice](#post-registrationcenterdevice)
-* [DELETE /registrationcenterdevice/{regCenterId}/{deviceId}](#deleteregistrationcenterdeviceregcenteriddeviceid)
+* [GET /registrationcenterdevice/map/{regCenterId}/{deviceId}](#get-registrationcenterdevicemapregcenteriddeviceid)
+* [PUT /registrationcenterdevice/unmap/{deviceId}/{regCenterId}](#put-registrationcenterdeviceunmapdeviceidregcenterid)
 
-## POST /registrationcenterdevice
+## GET /registrationcenterdevice/map/{regCenterId}/{deviceId}
 Master data is required across the platform. 
 
 This service will create the mapping of registration canter and device in the RegistrationCenterDevice Master module. 
 
 ### Resource URL
-### `POST /registrationcenterdevice`
+### `GET /registrationcenterdevice/map/{regCenterId}/{deviceId}`
 
 ### Resource details
 
@@ -1212,89 +1212,25 @@ deviceId|Yes|Available device id| |
 regCenterId|Yes|Available registration center| | 
 
 ### Example Request
-```JSON  
-{
-  "id": "string",
-  "version": "string",
-  "metadata": {},
-  "requesttime": "yyyy-MM-dd'T'HH:mm:ss.SSS'Z'",
-  "request": {
-     "deviceId": "string",
-    "isActive": true,
-    "langCode": "string",
-    "regCenterId": "string"
-  }
-}
 
+https://mosip.io/v1/masterdata/registrationcenterdevice/map/10001/4cb310e3-965a-4afd-a28e-0db6b3db5423
 
-```
 ### Example Response
 ```JSON
- {
-  "id": "string",
-  "version": "string",
-  "metadata": {},
-  "responsetime": "yyyy-MM-dd'T'HH:mm:ss.SSS'Z'",
-  "errors": [{
-      "errorCode": "string",
-      "message": "string"
-    }],
-  "response":   {
-        "deviceId": "string",
-        "regCenterId": "string"
-  }
+{
+  "id": null,
+  "version": null,
+  "responsetime": "2020-02-06T06:06:52.037Z",
+  "metadata": null,
+  "response": {
+    "status": "Success",
+    "message": "DeviceId 4cb310e3-965a-4afd-a28e-0db6b3db5423 has been mapped to registration center 10001"
+  },
+  "errors": null
 }
 ```
 ### Response codes
-201
-
-Description: Created
-
-
-## DELETE/registrationcenterdevice/{regCenterId}/{deviceId}
-
-This service will provides the service for delete mapping of  Device-Machine. 
-
-
-### Resource URL
-### `DELETE /registrationcenterdevice/{regCenterId}/{deviceId}`
-
-### Resource details
-
-Resource Details | Description
------------- | -------------
-Response format | JSON
-Requires Authentication | Yes
-
-### Parameters
-Name | Required | Description | Default Value | Example
------|----------|-------------|---------------|--------
-regCenterId|Yes|Registration Center Id|
-deviceId|Yes|Device Id |
-
-
-### Example Response
-```JSON
-{
-  "id": "string",
-  "version": "string",
-  "metadata": {},
-  "responsetime": "yyyy-MM-dd'T'HH:mm:ss.SSS'Z'",
-  "errors": [{
-      "errorCode": "string",
-      "message": "string"
-    }],
-  "response":   {
-           "deviceId": "DV001",
-          "regCenterId": "RC001"
-    }
-}
-```
 200
-
-Description: Success
-
-
 
 ### Failure Response:
 ```JSON
@@ -1316,9 +1252,78 @@ Description: Success
 #### Failure details
 Error Code | Error Message | Error Description
 ------------|------------------------------|-------------
-KER-MSD-075 | Error occurred while inserting a mapping of Device and Center | registration center device create exception
-KER-MSD-115 | Mapping for Device and Center not found | registration center device data not found
-KER-MSD-105 | Error occurred while deleting a mapping of Device and Center | registration center device delete exception
+KER-MSD-411 | Admin not authorized to map/un-map this Registration Center | when user zone doesn't belong to the same zone of center
+KER-MSD-415 | Admin not authorized to map/un-map this Device | when user zone doesn't belong to the same zone of device
+KER-MSD-418 | Cannot map as the Registration Center/Device is Decommissioned | When center/device trying to map is decomissioned
+KER-MSD-419 | Cannot map the Device as it is mapped to another Registration Center | When the center/device are already mapped to center
+KER-MSD-416 | Device cannot be mapped to the Center as Center and Device does not belong to the same Administrative Zone | When the device doesn't belong to same category
+
+## PUT /registrationcenterdevice/unmap/{deviceId}/{regCenterId}
+
+This service will provides the service for un map the mapping of Device and Registration Center. 
+
+
+### Resource URL
+### `PUT /registrationcenterdevice/unmap/{deviceId}/{regCenterId}`
+
+### Resource details
+
+Resource Details | Description
+------------ | -------------
+Response format | JSON
+Requires Authentication | Yes
+
+### Parameters
+Name | Required | Description | Default Value | Example
+-----|----------|-------------|---------------|--------
+regCenterId|Yes|Registration Center Id|
+deviceId|Yes|Device Id |
+
+### Request
+
+https://mosip.io/v1/masterdata/registrationcenterdevice/unmap/4cb310e3-965a-4afd-a28e-0db6b3db5423/10001
+
+### Example Response
+```JSON
+{
+  "id": null,
+  "version": null,
+  "responsetime": "2020-02-06T06:57:11.596Z",
+  "metadata": null,
+  "response": {
+    "status": "un-mapped",
+    "message": "Device 4cb310e3-965a-4afd-a28e-0db6b3db5423 is successfully Un-Mapped to the Registration Center 10001 "
+  },
+  "errors": null
+}
+```
+
+### Failure Response:
+```JSON
+ {
+  "id": "string",
+  "version": "string",
+  "metadata": {},
+  "responsetime": "yyyy-MM-dd'T'HH:mm:ss.SSS'Z'",
+  "errors": [
+    {
+      "errorCode": "string",
+      "message": "string"
+    }
+  ],
+  "response" : null
+}
+```
+
+#### Failure details
+Error Code | Error Message | Error Description
+------------|------------------------------|-------------
+KER-MSD-411 | Admin not authorized to map/un-map this Registration Center | when user zone doesn't belong to the same zone of center
+KER-MSD-415 | Admin not authorized to map/un-map this Device | when user zone doesn't belong to the same zone of device
+KER-MSD-435 | Device Id %s - Center Id %s mapping does not exist | when center/device trying to unmap doesn't exist
+KER-MSD-434 | Device-Registration Center un-mapping already exist | When the center/device mapping already exists
+KER-MSD-416 | Device cannot be mapped to the Center as Center and Device does not belong to the same Administrative Zone | When the device doesn't belong to same category
+KER-MSD-436 | Error occurred while mapping Device to Registration Center | Exception while mapping device to registration center
 
 # Registration Center Machine Device API
 
