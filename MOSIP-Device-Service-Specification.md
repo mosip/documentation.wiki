@@ -727,7 +727,7 @@ Capture Request:
     ],
     customOpts:
     {
-        //max of 50 key value pair. This is so that vendor specific parameters can be sent if necessary. The values cannot be hardcoded and have to be configured by the apps server and should be modifiable upon need by the applications. Vendors are free to include additional parameters and fine-tuning parameters. None of these values should go undocumented by the vendor. No sensitive data should be available in the customOpts.
+        
     }
 
 }
@@ -747,7 +747,7 @@ Capture Request:
 - `bio.deviceId`: A unique Id per device service. In case a single device handles both face and iris the device Id will identify iris and camera uniquely. In case the Id is sent as 0 then the device is expected to capture biometric from both the devices.
 - `bio.deviceSubId`: A specific device sub Id.  Should be set to 0 if we don't know any specific device sub Id.
 - `bio.previousHash`: For the first capture the previousHash is hash of empty utf8 string. From the second capture the previous captures hash (as hex encoded) is used as input. This is used to chain all the captures across modalities so all captures have happened for the same transaction and during the same time period. 
-- `customOpts`: If in case the device vendor has additional parameters that they can take and act accordingly then those values can be sent by the application developers to the device service.
+- `customOpts`: If in case the device vendor has additional parameters that they can take and act accordingly then those values can be sent by the application developers to the device service. Max of 50 key value pair. The values must not be hardcoded, must be configured by the apps server and should be modifiable upon need by the applications. Vendors are free to include additional parameters and fine-tuning parameters. None of these values should go undocumented by the vendor. No sensitive data should be available in the customOpts.
 
 **Response:**
 
