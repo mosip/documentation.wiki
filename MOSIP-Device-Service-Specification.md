@@ -1079,7 +1079,7 @@ Response:
 }
 ```
 The response is of the following format
-- `response` : `base64urlencode(header).base64urlencode(payload).base64urlencode(signature)`
+- `response` : base64urlencode(header).base64urlencode(payload).base64urlencode(signature)
 
 The response should be sent to the device. The device is expected to store the deviceCode within its storage in a safe manner. This device code is used during the capture stage.
 
@@ -1088,18 +1088,16 @@ The response should be sent to the device. The device is expected to store the d
 ### 6.2 De-Register:
 http://device.mosip.io /device/deregister
 Request:
-
 ```
 {
- device: {
-“deviceCode”: <device code>,
-“env”: <environment>
- “timestamp”: <iso format time of successful registration of the device>
-}
- “signature”: “signature of the device element using the device provider certificate”
+    "device": {
+    "deviceCode": "device code",
+    "env": "environment",
+    "timestamp": "iso format time of successful registration of the device"
+    }
+    "signature": "signature of the device element using the device provider certificate"
 }
 ```
-
 ---
 
 ## 7. Management Server
