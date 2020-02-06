@@ -531,36 +531,22 @@ Note: “Biometric Device” - is a special type and used in case if you are loo
 ]
 ```
 **Accepted values:**
-```
+- `deviceStatus`: "Active", "Inactive or Not Registered"
+- `certification`: "L0", "L1" - Level of certification.
+- `serviceVersion`: Version of the MDS specification that is supported.
+- `deviceId`: Internal Id to identify the actual biometric device within the device service.
+- `deviceSubId`: Internal Id of the device. For example in case of iris capture, the device can have two modules in a single device, it is possible to address each device with a sub Id so we can identify or command each of it in isolation. Sub Id is a simple index which always starts with 1 and increases sequentially for each sub device present.
+- `callbackId`: Differs as per the OS. In case of Linux and windows operating systems it is a http URL. In the case of android, it is the intent name. In IOS it is the URL scheme. The call back url takes precedence over future request as a base URL.
+- `digitalId`: Unsigned digital id as per the Digital Id definition. 
+- `deviceCode`: A unique code given by MOSIP after successful registration.
+- `specVersion`: Array of supported MDS specification version.
+- `purpose`: Purpose of the device in the MOSIP ecosystem.
+- `errorCode`: Standardized error code.
+- `errorInfo`: Description of the error that can be displayed to end user. Multi lingual support. 
 
-deviceStatus - “Active”, “Inactive or Not Registered”
-
-certification - “L0”, “L1” - Level of certification
-
-serviceVersion - Version of the MDS specification that is supported.
-
-deviceId - Internal Id to identify the actual biometric device within the device service.
-
-deviceSubId - is the internal Id of the device. For example in case of iris capture, the device can have two modules in a single device, it is possible to address each device with a sub Id so we can identify or command each of it in isolation. Sub Id is a simple index which always starts with 1 and increases sequentially for each sub device present.
-
-callbackId - this differs as per the OS. In case of Linux and windows operating systems it is a http URL. In the case of android, it is the intent name. In IOS it is the URL scheme. The call back url takes precedence over future request as a base URL.
-
-digitalId - unsigned digital id as per the Digital Id definition.  
-
-deviceCode: A unique code given by MOSIP after successful registration,
-
-specVersion - Array of supported MDS specification version",
-
-purpose - Purpose of the device in the MOSIP ecosystem.
-
-errorCode - standardized error code.
-errorInfo - description of the error that can be displayed to end user. Multi lingual support. 
-
-```
 Note: The response is an array that we could have a single device enumerating with multiple biometric options.
 
 Note: The service should ensure to respond only if the type parameter matches the type of device or the type parameter is a “Biometric Device”.
-
 
 #### Windows/Linux:
 
