@@ -499,9 +499,7 @@ Discovery Request:
 **Request:**
 ```
 {
-
-“type”: "type of the device"
-
+  “type”: "type of the device"
 }
 ```
 **Accepted Values**
