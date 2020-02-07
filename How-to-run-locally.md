@@ -284,7 +284,7 @@ _**2)Steps for running secure Vert.x stage locally**_
               spring.cloud.config.uri=<cloud config uri>
               spring.cloud.config.label=<master branch>
               spring.profiles.active=<environment>
-	      eventbus.port=**5722**
+	      eventbus.port=5722
               registration.processor.zone=secure
               vertx.cluster.configuration=${spring.cloud.config.uri}/*/${spring.profiles.active}/${spring.cloud.config.label}/hazelcast_dmz.xml
         To verify if camel bridge is running you can check for camel routes in the console logs.
@@ -332,9 +332,12 @@ _**3)Steps for running both DMZ and secure vert.x stages**_
 	       Here we need to run two camel bridge instances.
 		   For running camel bridge in DMZ please follow step 1.
 		   For running camel bridge in secure please follow step 2.
-	  3.2)start Secure vert.x stage
+	  3.2)start Secure and DMZ vert.x stage
 	      edit the following bootstrap.properties file
-		   registration.processor.zone=dmz
+               spring.cloud.config.uri=<cloud config uri>
+               spring.cloud.config.label=<master branch>
+               spring.profiles.active=<environment>
+               registration.processor.zone=dmz
 
 ### 3. Angular:
 
