@@ -194,11 +194,27 @@ _**2. Prerequisite**_
 
 _**3. Running vert.x stages**_
 
-#### &nbsp;&nbsp;_1. Introduction:
+#### &nbsp;&nbsp; 1. Introduction:
 Registration processor has different modules and each module is a Vert.x stage.
 These Vert.x stages can be categorized to two zones
 *  DMZ (Demilitarized zone)
 *  Secure zone
+
+_Vert.x stages under DMZ zone_
+* Packet Receiver
+* Camel Bridge
+_Vert.x stages under secure zone_
+*  Camel Bridge
+*  Packet Uploader
+*  Packet Validator
+*  Quality Check
+*  Biometric Authentication stages
+*  Osi Validator stage
+*  Demodedupe stage
+*  Abis Handler stage
+*  Abis Middleware stage
+*  Bio Dedupe satge
+*  Uin Generator stage
 
 ### 3. Angular:
 
