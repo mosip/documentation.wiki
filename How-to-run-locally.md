@@ -186,11 +186,11 @@ a. Config server should be up and running, as mentioned in the previous 'b. Conf
 
 ### 2. Vert.x:
 Contents:
-```
-     _ 1. Introduction_
+
+     _1. Introduction_
      _2. Prerequisite_
      _3. Running vert.x stages_
-```
+
 #### &nbsp;&nbsp; 1. Introduction:
 
 Registration processor has different modules and each module is a Vert.x stage.
