@@ -239,14 +239,25 @@ _**1)Steps for running dmz vert.x stage**_
         Members {size:1, ver:1} [
 	Member [127.0.0.1]:5701 - bcb2d38e-331c-49a1-b5a1-b82aa4ee82f0 this
         ]
-        2020-02-06 15:27:44,387 [main] INFO [o.a.c.i.DefaultCamelContext].doStartOrResumeRouteConsumers.4034 : Route: packet-reciever-->packet-uploader new route started and consuming from: vertx://packet-receiver-new-bus-out
-2020-02-06 15:27:44,388 [main] INFO [o.a.c.i.DefaultCamelContext].doStartOrResumeRouteConsumers.4034 : Route: packet-reciever-->packet-uploader update route started and consuming from: vertx://packet-receiver-update-bus-out
-2020-02-06 15:27:44,389 [main] INFO [o.a.c.i.DefaultCamelContext].doStartOrResumeRouteConsumers.4034 : Route: packet-reciever-->packet-uploader activated route started and consuming from: vertx://packet-receiver-activated-bus-out
-2020-02-06 15:27:44,390 [main] INFO [o.a.c.i.DefaultCamelContext].doStartOrResumeRouteConsumers.4034 : Route: packet-reciever-->packet-uploader res_update route started and consuming from: vertx://packet-receiver-bus-res_update-out
-2020-02-06 15:27:44,391 [main] INFO [o.a.c.i.DefaultCamelContext].doStartOrResumeRouteConsumers.4034 : Route: packet-reciever-->packet-uploader deactivated route started and consuming from: vertx://packet-receiver-deactivated-bus-out
-2020-02-06 15:27:44,392 [main] INFO [o.a.c.i.DefaultCamelContext].doStartOrResumeRouteConsumers.4034 : Route: packet-reciever-->packet-uploader lost route started and consuming from: vertx://packet-receiver-lost-bus-out
-2020-02-06 15:27:44,393 [main] INFO [o.a.c.i.DefaultCamelContext].start.3186 : Total 6 routes, of which 6 are started
-2020-02-06 15:27:44,394 [main] INFO [o.a.c.i.DefaultCamelContext].start.3197 : Apache Camel 2.23.0 (CamelContext: camel-1) started in 0.967 seconds
+        2020-02-06 15:27:44,387 [main] INFO [o.a.c.i.DefaultCamelContext].doStartOrResumeRouteConsumers.4034 : Route: 
+        packet-reciever-->packet-uploader new route started and consuming from: vertx://packet-receiver-new-bus-out
+        2020-02-06 15:27:44,388 [main] INFO [o.a.c.i.DefaultCamelContext].doStartOrResumeRouteConsumers.4034 : Route: 
+        packet-reciever-->packet-uploader update route started and consuming from: vertx://packet-receiver-update-bus-out
+        2020-02-06 15:27:44,389 [main] INFO [o.a.c.i.DefaultCamelContext].doStartOrResumeRouteConsumers.4034 : Route: 
+        packet-reciever-->packet-uploader activated route started and consuming from: vertx://packet-receiver-activated- 
+        bus-out
+        2020-02-06 15:27:44,390 [main] INFO [o.a.c.i.DefaultCamelContext].doStartOrResumeRouteConsumers.4034 : Route: 
+        packet-reciever-->packet-uploader res_update route started and consuming from: vertx://packet-receiver-bus- 
+        res_update-out
+        2020-02-06 15:27:44,391 [main] INFO [o.a.c.i.DefaultCamelContext].doStartOrResumeRouteConsumers.4034 : Route: 
+        packet-reciever-->packet-uploader deactivated route started and consuming from: vertx://packet-receiver- 
+        deactivated-bus-out
+        2020-02-06 15:27:44,392 [main] INFO [o.a.c.i.DefaultCamelContext].doStartOrResumeRouteConsumers.4034 : Route: 
+        packet-reciever-->packet-uploader lost route started and consuming from: vertx://packet-receiver-lost-bus-out
+        2020-02-06 15:27:44,393 [main] INFO [o.a.c.i.DefaultCamelContext].start.3186 : Total 6 routes, of which 6 are 
+        started
+        2020-02-06 15:27:44,394 [main] INFO [o.a.c.i.DefaultCamelContext].start.3197 : Apache Camel 2.23.0 (CamelContext: 
+        camel-1) started in 0.967 seconds
 
 ### 3. Angular:
 
