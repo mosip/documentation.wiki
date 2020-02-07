@@ -37,45 +37,44 @@ id|yes|This is the id of the vendor|-NA|-NA-
 ### Example Request
 ```JSON
 {
-  "id": "string",
-  "metadata": {},
-  "request": {
-    "address": "test",
-    "certificateAlias": "added",
-    "contactNumber": "9000000000",
-    "email": "test@mosip.io",
-    "id": "11123",
-    "isActive": true,
-    "vendorName": "vendor1"
-  },
-  "requesttime": "2018-12-10T06:12:52.994Z",
-  "version": "string"
+	"id": "string",
+	"metadata": {},
+	"request": {
+		"address": "test1",
+		"certificateAlias": "test",
+		"contactNumber": "9663175928",
+		"email": "test@mosip.io",
+		"isActive": true,
+		"vendorName": "test vendor1"
+	},
+	"requesttime": "2018-12-10T06:12:52.994Z",
+	"version": "string"
 }
 ```
 
 ### Example success response
 ```JSON
 {
-  "id": null,
-  "version": null,
-  "responsetime": "2019-11-19T07:00:13.333Z",
-  "metadata": null,
- "response": {
-    "id": "11123",
-    "vendorName": "vendor1",
-    "address": "test",
-    "email": "test@mosip.io",
-    "contactNumber": "9663175928",
-    "certificateAlias": "added",
-    "isActive": true,
-    "createdBy": "110005",
-    "createdDateTime": "2019-11-19T07:00:13.375Z",
-    "updatedBy": null,
-    "updatedDateTime": null,
-    "isDeleted": null,
-    "deletedDateTime": null
-  },
-  "errors": []
+	"id": null,
+	"version": null,
+	"responsetime": "2020-02-06T09:13:59.522Z",
+	"metadata": null,
+	"response": {
+		"id": "0e90bb45-cc9b-4521-9644-72755f6aa1e9",
+		"vendorName": "test vendor1",
+		"address": "test1",
+		"email": "test@mosip.io",
+		"contactNumber": "9663175928",
+		"certificateAlias": "test",
+		"isActive": true,
+		"createdBy": "110006",
+		"createdDateTime": "2020-02-06T09:13:59.533Z",
+		"updatedBy": null,
+		"updatedDateTime": null,
+		"isDeleted": null,
+		"deletedDateTime": null
+	},
+	"errors": []
 }
 
 ```
@@ -950,23 +949,22 @@ swExpiryDateTime|Yes|Expiry date time of MDS| |
 ### Example Request
 ```JSON
 {
-  "id": "string",
-  "metadata": {},
-  "request": {
-    "isActive": true,
-    "deviceProviderId": "11123",
-    "id": "77777",
-    "make": "make1",
-    "model": "model1",
-    "regDeviceSubCode": "Slab",
-    "regDeviceTypeCode": "Finger",
-    "swBinaryHash": "test",
-    "swCreateDateTime": "2019-11-19T07:00:13.375Z",
-    "swExpiryDateTime": "2019-11-30T07:00:13.375Z",
-    "swVersion": "v1"
-  },
-  "requesttime": "2018-12-10T06:12:52.994Z",
-  "version": "string"
+	"id": "string",
+	"metadata": {},
+	"request": {
+		"deviceProviderId": "0e90bb45-cc9b-4521-9644-72755f6aa1e9",
+		"isActive": true,
+		"make": "test make",
+		"model": "test model",
+		"regDeviceSubCode": "Full face",
+		"regDeviceTypeCode": "Face",
+		"swBinaryHash": "test",
+		"swCreateDateTime": "2020-12-10T06:12:52.994Z",
+		"swExpiryDateTime": "2021-12-10T06:12:52.994Z",
+		"swVersion": "TestSwVersion1"
+	},
+	"requesttime": "2018-12-10T06:12:52.994Z",
+	"version": "string"
 }
 ```
 ### Example Response
@@ -975,49 +973,30 @@ swExpiryDateTime|Yes|Expiry date time of MDS| |
 
 ```JSON
 {
-  "id": "string",
-  "version": "string",
-  "responsetime": "2019-11-19T07:07:55.709Z",
-  "metadata": null,
-  "response": {
-    "isActive": true,
-    "createdBy": "110005",
-    "createdDateTime": "2019-11-19T07:07:55.731Z",
-    "updatedBy": null,
-    "updatedDateTime": null,
-    "isDeleted": null,
-    "deletedDateTime": null,
-    "id": "77777",
-    "swVersion": "v1",
-    "deviceProviderId": "11123",
-    "regDeviceTypeCode": "Finger",
-    "regDeviceSubCode": "Slab",
-    "make": "make1",
-    "model": "model1",
-    "swCreateDateTime": "2019-11-19T07:00:13.375Z",
-    "swExpiryDateTime": "2019-11-30T07:00:13.375Z",
-    "swBinaryHash": "test"
-  },
-  "errors": null
-}
-
-```
-
-##### Error Response:
-
-```JSON
-{
-  "id": "string",
-  "version": "string",
-  "metadata": {},
-  "responsetime": "yyyy-MM-dd'T'HH:mm:ss.SSS'Z'",
-  "errors": [
-    {
-      "errorCode": "string",
-      "message": "string"
-    }
-  ],
- "response": null
+	"id": "string",
+	"version": "string",
+	"responsetime": "2020-02-06T09:17:27.134Z",
+	"metadata": null,
+	"response": {
+		"isActive": true,
+		"createdBy": "110006",
+		"createdDateTime": "2020-02-06T09:17:27.144Z",
+		"updatedBy": null,
+		"updatedDateTime": null,
+		"isDeleted": null,
+		"deletedDateTime": null,
+		"id": "0f343b65-aba2-44d2-b836-e7511270b1ab",
+		"swVersion": "TestSwVersion1",
+		"deviceProviderId": "0e90bb45-cc9b-4521-9644-72755f6aa1e9",
+		"regDeviceTypeCode": "Face",
+		"regDeviceSubCode": "Full face",
+		"make": "test make",
+		"model": "test model",
+		"swCreateDateTime": "2020-12-10T06:12:52.994Z",
+		"swExpiryDateTime": "2021-12-10T06:12:52.994Z",
+		"swBinaryHash": "test"
+	},
+	"errors": null
 }
 
 ```
