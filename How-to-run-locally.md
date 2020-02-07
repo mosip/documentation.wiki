@@ -187,9 +187,9 @@ a. Config server should be up and running, as mentioned in the previous 'b. Conf
 ### 2. Vert.x:
 Contents:
 ```
-1. Introduction
-2. Prerequisite
-3. Running vert.x stages
+&nbsp;&nbsp;_1. Introduction
+&nbsp;&nbsp;_2. Prerequisite
+&nbsp;&nbsp;_3. Running vert.x stages
 ```
 #### &nbsp;&nbsp; 1. Introduction:
 
