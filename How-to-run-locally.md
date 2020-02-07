@@ -290,13 +290,12 @@ In Order to run Registration Application, we need to have Java and JavaFX (Curre
 
 ### Example
 
-```
-Variable Name = mosip.host.name
+variable Name = mosip.host.name
 
-Variable Value = {environment}.mosip.io
+variable Value = {environment}.mosip.io
 
-Variable Value = dev.mosip.io
-```
+variable Value = dev.mosip.io
+
 
 ```
 
@@ -328,5 +327,4 @@ mosip-sw-1.0.6.zip
 ```
 
 3. Run the run.bat file in extracted mosip-sw-{version}.zip folder.
-
 
