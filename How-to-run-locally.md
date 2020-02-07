@@ -223,18 +223,23 @@ _Vert.x stages under secure zone_
    For running only one Vert.x stage camel bridge is not required to start, but to run multiple Vert.x stages we need to start camel bridge(DMZ or secure or both) instance(s) to form cluster so that camel can route the message to particular vert.x stage based on event bus address.
 
 _**1)Steps for running dmz vert.x stage**_
+
       1.1) Start DMZ camel bridge instance
+
       1.2)start dmz vert.x stage
+
     Now we will go through above steps one by one
       1.1) Start DMZ camel bridge instance
       edit the following bootstrap.properties file
-		  	  eventbus.port=5723
-              registration.processor.zone=dmz
+	eventbus.port=5723
+        registration.processor.zone=dmz
               vertx.cluster.configuration=${spring.cloud.config.uri}/*/${spring.profiles.active}/${spring.cloud.config.label}/hazelcast_dmz.xml
 
-	  1.2)start dmz vert.x stage
+
+     1.2)start dmz vert.x stage
 	  	   edit the following bootstrap.properties file
 		   registration.processor.zone=dmz
+
 
 
 ### 3. Angular:
