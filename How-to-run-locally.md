@@ -222,13 +222,19 @@ _Vert.x stages under secure zone_
 Technology wise you need to know Vert.x and camel bridge.
 You also need to make sure all the dependent services of these vert.x stage should be up and running.
 All the dependent services for these vert.x stages are mentioned below:
+
 * registration-processor-packet-receiver-stage
+
      . cryptomanager in kernel module should be up and running.
      . auditmanager  in kernel module should be up and running. 
+
 * registration-processor-packet-uploader-stage
+
      . cryptomanager in kernel module should be up and running.
      . auditmanager  in kernel module should be up and running.
+
 * registration-processor-packet-validator-stage
+
      . maserdata
      . idrepository
      . preregistration
