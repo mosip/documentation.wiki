@@ -4,7 +4,7 @@
 	- [Code of conduct](#code-of-conduct)
 	- [Feature driven development](#feature-driven-development)
 	- [Roles](#roles)
-	- [Developers documentation](#developers-documentation)
+	- [Developer Guide](#developer-guide)
 	- [Git workflow](#git-workflow)
 	- [How Requirement, Code, testing, documents, configuration and infra comes together?](#how-everythings-comes-together)
 	- [How to setup your development environment?](#how-to-setup-your-development-environment)
@@ -67,8 +67,8 @@ Following are the various roles in the MOSIP open source community,
  
 The roles and responsibilities can be found [here](roles-and-responsibilities.md)&lt;TODO&gt;
 	
-### Developers documentation
-If you are a developer, please refer to the the [Developer's Handbook](developer-documentation.md)&lt;TODO&gt;
+### Developer Guide
+If you are a developer, please refer the [Developer Guide](https://github.com/mosip/documentation/wiki/Developer-Documentation)
 	
 ### Git workflow
 MOSIP uses Github workflow. Refer [MOSIP github workflow](mosip-github-workflow.md) for steps to take the code from MOSIP and contribute back. 
