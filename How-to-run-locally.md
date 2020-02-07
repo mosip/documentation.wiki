@@ -187,12 +187,14 @@ a. Config server should be up and running, as mentioned in the previous 'b. Conf
 
 ### 2. Vert.x:
 Contents:
+```
 
 _**1. Introduction**_
 
 _**2. Prerequisite**_
 
 _**3. Running vert.x stages**_
+```
 
 ### 3. Angular:
 
