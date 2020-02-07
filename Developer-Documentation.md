@@ -14,3 +14,5 @@ Documentation List:
 - [Auth Implementation](Auth-Implementation)
 
 - [Registration Client Developer Guide](Reg-client-implementation)
+
+- [Approach to Run The components Locally](https://github.com/mosip/documentation/wiki/How-to-run-locally)
