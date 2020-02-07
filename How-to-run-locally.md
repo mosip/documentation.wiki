@@ -185,6 +185,8 @@ a. Config server should be up and running, as mentioned in the previous 'b. Conf
 
 &lt;TODO&gt;
 
+### 2. Vert.x:
+
 ### 3. Angular:
 
 In order to run an Angular application, you need the following prerequisites to be installed,
