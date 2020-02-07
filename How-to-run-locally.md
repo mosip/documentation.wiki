@@ -289,11 +289,12 @@ In Order to run Registration Application, we need to have Java and JavaFX (Curre
 4. Set the environment variable under System Variables
 
 ### Example
+
 ```
 Variable Name = mosip.host.name
 
-### Example
 Variable Value = {environment}.mosip.io
+
 Variable Value = dev.mosip.io
 ```
 
@@ -302,10 +303,9 @@ Variable Value = dev.mosip.io
 
 ### Steps :
 
-1.Download 
+1.Download the Registration-client application
 
 ### Example
-
 
 ```
 https://devops.mosip.io/artifactory/libs-release/io/mosip/registration/registration-client/{version}/mosip-sw-{version}.zip
@@ -315,6 +315,7 @@ https://devops.mosip.io/artifactory/libs-release/io/mosip/registration/registrat
 ```
 https://devops.mosip.io/artifactory/libs-release/io/mosip/registration/registration-client/1.0.5/mosip-sw-1.0.5.zip
 ```
+
 
 2. Extract the zip :
 
