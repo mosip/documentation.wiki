@@ -278,7 +278,7 @@ To install the Angular CLI using npm, open a terminal/console window and enter t
      
 ### 4. JavaFX
 
-In Order to run Registration Application, we need to have Java and JavaFX (Curreently Registration client provides embedded JRE which includes JavaFX). From Java 1.8.X version JavaFX will be available embedded with Java.
+In Order to run Registration Application, we need to have Java and JavaFX (Currently Registration client provides embedded JRE which includes JavaFX). From Java 1.8.X version JavaFX will be available embedded with Java.
 
 ### Pre-Requisities : 
 
