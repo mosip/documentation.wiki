@@ -4,10 +4,14 @@
 
 This document is intended for the Open source developers. Before the contribution, the contributor might like to run the components locally. On a high level following technologies are there in MOSIP, please click on the items to refer to the knowledge base of the corresponding technologies you work. 
 
-1. Springboot 
-2. Vert.x 
-3. Angular 
-4. JavaFX
+[1. Springboot](https://github.com/mosip/documentation/wiki/How-to-run-locally#1-springboot)
+
+[2. Vert.x](https://github.com/mosip/documentation/wiki/How-to-run-locally#2-vertx)
+
+[3. Angular](https://github.com/mosip/documentation/wiki/How-to-run-locally#3-angular)
+
+[4. JavaFX](https://github.com/mosip/documentation/wiki/How-to-run-locally#4-javafx)
+
 
 ### 1. Springboot:
 
