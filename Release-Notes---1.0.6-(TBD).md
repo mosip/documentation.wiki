@@ -14,11 +14,19 @@
 - [Support Process (To Be Determined)](#support-process-to-be-determined-)
 - [List Of Acronyms](#list-of-acronyms-)
 ## Scope [**[↑]**](#table-of-contents)
-This release is with **real biometrics**. This means that MOSIP Platform is now integrated with SDK, MDS (MOSIP  Device Service), ABIS (Automated Biometrics Identification System) and Biometric devices. Also, this version is tested for Biometric functionalities. Non-functional requirements (Performance, Scale and Security) will be taken up in subsequent releases.
 
-* Modules included – Pre-Registration, Registration Client, Registration Processor, ID Authentication, Administration, Reference GUI implementation of Pre-Registration, Registration Client, Administration and Resident Services. 
-* Modules not included – Partner Management 
-* IAM - The Identity and Access Management(IAM) had been changed from custom implementation to Keycloak. 
+Version **1.0.6** of MOSIP Platform is a feature and stability release.
+
+This release is with **real biometrics**. This means that MOSIP Platform is now integrated with SDK, MDS (MOSIP  Device Service), ABIS (Automated Biometrics Identification System) and Biometric devices.Non-functional requirements (Performance, Scale and Security) will be taken up in subsequent releases.
+
+Release Date: February 07, 2020
+
+Highlights of the 1.0.6 release include:
+* New Module added – Resident Services
+* Features added - New features added to MOSIP platform 
+* UI/UX refinements for Administration Module
+* Bug Fixes across all modules
+* Repository structure changes
 
 Module-wise features released as part of this release can be found [here](https://github.com/mosip/mosip-docs/wiki/_files/MOSIP_Feature_Release_v1.0.5.xlsx)
 

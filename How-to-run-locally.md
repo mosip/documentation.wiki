@@ -185,6 +185,44 @@ a. Config server should be up and running, as mentioned in the previous 'b. Conf
 
 &lt;TODO&gt;
 
+### 2. Vert.x:
+Contents:
+
+_**1. Introduction**_
+
+_**2. Prerequisite**_
+
+_**3. Running vert.x stages**_
+
+#### &nbsp;&nbsp; 1. Introduction:
+Registration processor has different modules and each module is a Vert.x stage.
+These Vert.x stages can be categorized to two zones
+*  DMZ (Demilitarized zone)
+*  Secure zone
+
+_Vert.x stages under DMZ zone_
+* Packet Receiver
+* Camel Bridge
+
+_Vert.x stages under secure zone_
+*  Camel Bridge
+*  Packet Uploader
+*  Packet Validator
+*  Quality Check
+*  Biometric Authentication stages
+*  Osi Validator stage
+*  Demodedupe stage
+*  Abis Handler stage
+*  Abis Middleware stage
+*  Bio Dedupe satge
+*  Uin Generator stage
+
+#### &nbsp;&nbsp; 2. Prerequisite:
+
+ #### &nbsp;&nbsp; 3. Running Vert.x stage:
+   For running only one Vert.x stage camel bridge is not required to start, but to run multiple Vert.x stages we need to start camel bridge(DMZ or secure or both) instance(s) to form cluster so that camel can route the message to particular vert.x stage based on event bus address.
+
+
 ### 3. Angular:
 
 In order to run an Angular application, you need the following prerequisites to be installed,
@@ -248,3 +286,55 @@ To install the Angular CLI using npm, open a terminal/console window and enter t
 
     ** Angular Live Development Server is listening on localhost:4200, open your browser on http://localhost:4200/ **
      
+### 4. JavaFX
+
+In Order to run Registration Application, we need to have Java and JavaFX (Currently Registration client provides embedded JRE which includes JavaFX). From Java 1.8.X version JavaFX will be available embedded with Java.
+
+### Pre-Requisities : 
+
+```
+1. Mac-Address (Ethernet) and Host name of the system should mapped to the user_center in the master data (machine_master table).
+2. User Id has to be there according to the mac-address and center.
+3. Credentials should be saved in LDAP.
+4. Set the environment variable under System Variables
+
+### Example
+
+variable Name = mosip.host.name
+
+variable Value = {environment}.mosip.io
+
+variable Value = dev.mosip.io
+
+
+```
+
+
+### Steps :
+
+1.Download the Registration-client application
+
+### Example
+
+```
+https://devops.mosip.io/artifactory/libs-release/io/mosip/registration/registration-client/{version}/mosip-sw-{version}.zip
+```
+
+
+```
+https://devops.mosip.io/artifactory/libs-release/io/mosip/registration/registration-client/1.0.5/mosip-sw-1.0.5.zip
+```
+
+
+2. Extract the zip :
+
+```
+mosip-sw-{version}.zip
+```
+
+```
+mosip-sw-1.0.6.zip
+```
+
+3. Run the run.bat file in extracted mosip-sw-{version}.zip folder.
+

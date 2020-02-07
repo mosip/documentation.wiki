@@ -1,11 +1,10 @@
 - [Welcome note](#welcome-note)
 - [How to begin your contribution?](#how-to-begin-your-contribution)
-	- [Register yourself](#register-yourself)
 	- [Contributor License Agreement(CLA)](#contributor-license-agreementcla)
 	- [Code of conduct](#code-of-conduct)
 	- [Feature driven development](#feature-driven-development)
 	- [Roles](#roles)
-	- [Developers handbook](#developers-handbook)
+	- [Developers documentation](#developers-documentation)
 	- [Git workflow](#git-workflow)
 	- [How Requirement, Code, testing, documents, configuration and infra comes together?](#how-everythings-comes-together)
 	- [How to setup your development environment?](#how-to-setup-your-development-environment)
@@ -42,9 +41,6 @@ For (b) - (e), i.e. new bugs, specs, features or documentation improvements, ple
 
 If you wish to begin your contribution, following steps are helpful. 
 
-### Register yourself
-Please refer the [User Registration guide](user-registration-guide.md)&lt;TODO&gt; register yourself in the MOSIP community.
-	
 ### Contributor License Agreement(CLA)
 Please refer the [Contributor License Agreement guide](contributor-license-agreement-guide.md)&lt;TODO&gt; for the instructions to sign the CLA.
 
@@ -71,15 +67,8 @@ Following are the various roles in the MOSIP open source community,
  
 The roles and responsibilities can be found [here](roles-and-responsibilities.md)&lt;TODO&gt;
 	
-### Developers handbook
-If you are a developer, please refer to the the [Developer's Handbook](developers-handbook.md)&lt;TODO&gt;
-	
-### Coding standards
-Please go through the coding standards for, 
-	- [Java coding standards](java-coding-standards.md)&lt;TODO&gt;
-	- [Micro services developer guidelines](micro-services-developer-guidelines.md)&lt;TODO&gt;
-	- [Vert.x guidelines](vertx-guidelines.md)&lt;TODO&gt;
-	
+### Developers documentation
+If you are a developer, please refer to the the [Developer's Handbook](developer-documentation.md)&lt;TODO&gt;
 	
 ### Git workflow
 MOSIP uses Github workflow. Refer [MOSIP github workflow](mosip-github-workflow.md) for steps to take the code from MOSIP and contribute back. 
@@ -90,27 +79,11 @@ This [link] gives a detailed description about how feature is completed from inc
 	
 ### How to setup your development environment?
 As the contributor, if you decide to work on the following modules, the corresponding startup guide of be a great help. 
-
-- Kernel
-	- Services [Building and running kernel Services](building-and-running-kernel-services.md)&lt;TODO&gt;
-- Pre-registration
-	- Services [Building and running Pre Registration Services](building-and-running-pre-registration-services.md)&lt;TODO&gt;
-	- UI [Building and running Pre Registration UI](building-and-running-pre-pregistration-ui.md)&lt;TODO&gt;
-- Registration Client
-	- Services [Building and running Pre Registration Services](building-and-running-pre-registration-services.md)&lt;TODO&gt;
-- ID Repo
-	- Services [Building and running ID Repo Services](building-and-running-id-repo-services.md)&lt;TODO&gt;
-- Registration Processor
-	- Verticles [Building and running Registration Processor verticles](building-and-running-registration-processor-verticles.md)&lt;TODO&gt;
-- IDA
-	- Services [Building and running IDA Services](building-and-running-ida-services.md)&lt;TODO&gt;
-- Resident Services
-	- Services [Building and running Resident Services](building-and-running-resident-services.md)&lt;TODO&gt;
-	- UI [Building and running Resident Services UI](building-and-running-resident-services-ui.md)&lt;TODO&gt;
-
+[How to run locally](https://github.com/mosip/documentation/wiki/How-to-run-locally)
 	
-Out of scope: This document doesn't cover Jenkins, Docker and Kubernetes. It is upto the user to choose any of the build automation or virtualization technlogies. 
-	
+Out of scope: This document doesn't cover Jenkins, Docker and Kubernetes. It is upto the user to choose any of the build automation or virtualization technologies. Eclipse neon can be used as IDE. 
+[SONAR Code quality ruleset](code-quality-ruleset.md)
+
 ### Quality metrics
 
 - You can use SONAR to check the code quality
