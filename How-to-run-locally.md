@@ -191,6 +191,28 @@ Contents:
 2. Prerequisite
 3. Running vert.x stages
 ```
+1. Introduction
+Registration processor has different modules and each module is a Vert.x stage.
+These Vert.x stages can be categorized to two zones
+ . DMZ (Demilitarized zone)
+ . Secure zone
+
+Vert.x stages under DMZ zone
+ . packet Receiver
+ . Camel Bridge
+
+vert.x stages under secure zone
+ . Camel Bridge
+ . Packet Uploader
+ . Packet Validator
+ . Quality Check
+ . Biometric Authentication stages
+ . Osi Validator stage
+ . Demodedupe stage
+ . Abis Handler stage
+ . Abis Middleware stage
+ . Bio Dedupe satge
+ . Uin Generator stage
 ### 3. Angular:
 
 In order to run an Angular application, you need the following prerequisites to be installed,
