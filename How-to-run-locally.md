@@ -182,37 +182,9 @@ Pre-requisties:
 a. Config server should be up and running, as mentioned in the previous 'b. Config server' section. 
 
 **Steps to start the master data service with in-built H2DB**
+
 &lt;TODO&gt;
 
-### 2. Vert.x:
-Contents:
-
-     _1. Introduction_
-     _2. Prerequisite_
-     _3. Running vert.x stages_
-
-#### &nbsp;&nbsp; 1. Introduction:
-
-Registration processor has different modules and each module is a Vert.x stage.
-These Vert.x stages can be categorized to two zones
-*  DMZ (Demilitarized zone)
-*  Secure zone
-
-Vert.x stages under DMZ zone
- . packet Receiver
- . Camel Bridge
-vert.x stages under secure zone
- . Camel Bridge
- . Packet Uploader
- . Packet Validator
- . Quality Check
- . Biometric Authentication stages
- . Osi Validator stage
- . Demodedupe stage
- . Abis Handler stage
- . Abis Middleware stage
- . Bio Dedupe satge
- . Uin Generator stage
 ### 3. Angular:
 
 In order to run an Angular application, you need the following prerequisites to be installed,
