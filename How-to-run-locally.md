@@ -203,6 +203,7 @@ These Vert.x stages can be categorized to two zones
 _Vert.x stages under DMZ zone_
 * Packet Receiver
 * Camel Bridge
+
 _Vert.x stages under secure zone_
 *  Camel Bridge
 *  Packet Uploader
@@ -215,6 +216,12 @@ _Vert.x stages under secure zone_
 *  Abis Middleware stage
 *  Bio Dedupe satge
 *  Uin Generator stage
+
+#### &nbsp;&nbsp; 2. Prerequisite:
+
+ #### &nbsp;&nbsp; 3. Running Vert.x stage:
+   For running only one Vert.x stage camel bridge is not required to start, but to run multiple Vert.x stages we need to start camel bridge(DMZ or secure or both) instance(s) to form cluster so that camel can route the message to particular vert.x stage based on event bus address.
+
 
 ### 3. Angular:
 
