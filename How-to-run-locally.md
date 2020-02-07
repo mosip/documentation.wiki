@@ -237,7 +237,7 @@ _**1)Steps for running dmz vert.x stage**_
               spring.cloud.config.uri=<cloud config uri>
               spring.cloud.config.label=<master branch>
               spring.profiles.active=<environment>
-	      registration.processor.zone=dmz
+	          registration.processor.zone=dmz
 	Then Run the Vert.x stage as java application
 	java -jar <far file name>
 	To verify if Vert.x stage is running you can check for camel routes in the console logs.
@@ -269,11 +269,17 @@ _**2)Steps for running secure Vert.x stage locally**_
 
           2.1) Start secure camel bridge instance
 	      edit the following bootstrap.properties file
+              spring.cloud.config.uri=<cloud config uri>
+              spring.cloud.config.label=<master branch>
+              spring.profiles.active=<environment>
 	      eventbus.port=5723
               registration.processor.zone=secure
               vertx.cluster.configuration=${spring.cloud.config.uri}/*/${spring.profiles.active}/${spring.cloud.config.label}/hazelcast_dmz.xml
 	  2.2)start secure vert.x stage
 	      edit the following bootstrap.properties file
+              spring.cloud.config.uri=<cloud config uri>
+              spring.cloud.config.label=<master branch>
+              spring.profiles.active=<environment>
 	         registration.processor.zone=dmz
 	Then Run the Vert.x stage as java application
 	java -jar <far file name>
