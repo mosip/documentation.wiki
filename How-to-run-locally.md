@@ -278,23 +278,54 @@ To install the Angular CLI using npm, open a terminal/console window and enter t
      
 ### 4. JavaFX
 
-In Order to run any JavaFX Application, we need to install Java and JavaFX in local system.
+In Order to run Registration Application, we need to have Java and JavaFX (Curreently Registration client provides embedded JRE which includes JavaFX). From Java 1.8.X version JavaFX will be available embedded with Java.
+
+### Pre-Requisities : 
+
+```
+1. Mac-Address (Ethernet) and Host name of the system should mapped to the user_center in the master data (machine_master table).
+2. User Id has to be there according to the mac-address and center.
+3. Credentials should be saved in LDAP.
+4. Set the environment variable under System Variables
+
+### Example
+```
+Variable Name = mosip.host.name
+
+### Example
+Variable Value = {environment}.mosip.io
+Variable Value = dev.mosip.io
+```
+
+```
+
 
 ### Steps :
 
-1.From Java 1.8.X version JavaFX will be available embedded with Java.
+1.Download 
 
-2.Download 
+### Example
+
+
 ```
-https://devops.mosip.io/artifactory/libs-release/io/mosip/registration/registration-client/0.10.0/registration-client-0.10.0-shaded.jar
+https://devops.mosip.io/artifactory/libs-release/io/mosip/registration/registration-client/{version}/mosip-sw-{version}.zip
 ```
 
-3.Run the application with below command :
 
-###  Example :
 ```
- 1. java -jar -Dspring.profile={environment_version} registration-client-0.10.0-shaded.jar
+https://devops.mosip.io/artifactory/libs-release/io/mosip/registration/registration-client/1.0.5/mosip-sw-1.0.5.zip
 ```
+
+2. Extract the zip :
+
 ```
- 2. java -jar -Dspring.profile=qa registration-client-0.10.0-shaded.jar
+mosip-sw-{version}.zip
 ```
+
+```
+mosip-sw-1.0.6.zip
+```
+
+3. Run the run.bat file in extracted mosip-sw-{version}.zip folder.
+
+
