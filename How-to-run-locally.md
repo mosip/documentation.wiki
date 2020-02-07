@@ -225,13 +225,13 @@ All the dependent services for these vert.x stages are mentioned below:
 
 * registration-processor-packet-receiver-stage
 
-     . cryptomanager in kernel module should be up and running.
-     . auditmanager  in kernel module should be up and running. 
+     *  cryptomanager in kernel module should be up and running.
+     *  auditmanager  in kernel module should be up and running. 
 
 * registration-processor-packet-uploader-stage
 
-     . cryptomanager in kernel module should be up and running.
-     . auditmanager  in kernel module should be up and running.
+     *  cryptomanager in kernel module should be up and running.
+     *  auditmanager  in kernel module should be up and running.
 
 * registration-processor-packet-validator-stage
 
