@@ -259,6 +259,18 @@ _**1)Steps for running dmz vert.x stage**_
         2020-02-06 15:27:44,394 [main] INFO [o.a.c.i.DefaultCamelContext].start.3197 : Apache Camel 2.23.0 (CamelContext: 
         camel-1) started in 0.967 seconds
 
+_**2)Steps for running secure Vert.x stage locally**_
+          2.1) Start secure camel bridge instance
+	      edit the following bootstrap.properties file
+		  	  eventbus.port=5723
+              registration.processor.zone=secure
+              vertx.cluster.configuration=${spring.cloud.config.uri}/*/${spring.profiles.active}/${spring.cloud.config.label}/hazelcast_dmz.xml
+	  2.2)start secure vert.x stage
+	  	   edit the following bootstrap.properties file
+		   registration.processor.zone=dmz
+	Then Run the Vert.x stage as java application
+	java -jar <far file name>
+
 ### 3. Angular:
 
 In order to run an Angular application, you need the following prerequisites to be installed,
