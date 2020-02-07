@@ -194,6 +194,12 @@ _**2. Prerequisite**_
 
 _**3. Running vert.x stages**_
 
+#### &nbsp;&nbsp;_1. Introduction:
+Registration processor has different modules and each module is a Vert.x stage.
+These Vert.x stages can be categorized to two zones
+*  DMZ (Demilitarized zone)
+*  Secure zone
+
 ### 3. Angular:
 
 In order to run an Angular application, you need the following prerequisites to be installed,
