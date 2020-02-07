@@ -284,10 +284,31 @@ _**2)Steps for running secure Vert.x stage locally**_
               spring.cloud.config.uri=<cloud config uri>
               spring.cloud.config.label=<master branch>
               spring.profiles.active=<environment>
-	      eventbus.port=5723
+	      eventbus.port=**5722**
               registration.processor.zone=secure
               vertx.cluster.configuration=${spring.cloud.config.uri}/*/${spring.profiles.active}/${spring.cloud.config.label}/hazelcast_dmz.xml
-	  2.2)start secure vert.x stage
+        To verify if camel bridge is running you can check for camel routes in the console logs.
+        Example:
+        Members {size:1, ver:1} [
+	Member [127.0.0.1]:5701 - 18fc6bad-3932-4a96-a9a9-2796f31eec2d this
+        ]
+        ----------------------
+        2020-02-07 15:33:00,655 [main] INFO [o.a.c.i.DefaultCamelContext].doStartOrResumeRouteConsumers.4034 : Route: uin- 
+        generation-lost-->message-sender-stage-->printing-stage lost route started and consuming from: vertx://uin- 
+        generator-lost-bus-out
+        2020-02-07 15:33:00,656 [main] INFO [o.a.c.i.DefaultCamelContext].doStartOrResumeRouteConsumers.4034 : Route: 
+        manual-verification-lost-->uin-generation lost route started and consuming from: vertx://manual-verification-lost- 
+        bus-out
+        2020-02-07 15:33:00,657 [main] INFO [o.a.c.i.DefaultCamelContext].doStartOrResumeRouteConsumers.4034 : Route: 
+        abis-middleware route-->abis-handler lost route started and consuming from: vertx://abis-middle-ware-lost-bus-out
+        2020-02-07 15:33:00,658 [main] INFO [o.a.c.i.DefaultCamelContext].doStartOrResumeRouteConsumers.4034 : Route: 
+        packet-uploader-->printing-stage res_reprint route started and consuming from: vertx://packet-uploader- 
+        res_reprint-bus-out
+        2020-02-07 15:33:00,658 [main] INFO [o.a.c.i.DefaultCamelContext].start.3186 : Total 42 routes, of which 42 are 
+        started
+        2020-02-07 15:33:00,660 [main] INFO [o.a.c.i.DefaultCamelContext].start.3197 : Apache Camel 2.23.0 (CamelContext: 
+        camel-1) started in 1.797 seconds
+	2.2)start secure vert.x stage
 	      edit the following bootstrap.properties file
               spring.cloud.config.uri=<cloud config uri>
               spring.cloud.config.label=<master branch>
