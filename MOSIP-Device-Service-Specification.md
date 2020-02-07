@@ -822,18 +822,12 @@ HOST: 127.0.0.1: <apps port>
 EXT: <app name>
 
 **_HTTP Response:_**
-
 ```
 HTTP/1.1 200 ok
-
 CACHE-CONTROL:no-store
-
 LOCATION:[http://127.0.0.1](http://127.0.0.1):<device service port>
-
 Content-Length: length in bytes of the body
-
 Content-Type: application/json
-
 Connection: Closed
 ```
 
