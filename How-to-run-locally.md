@@ -316,6 +316,15 @@ _**2)Steps for running secure Vert.x stage locally**_
 	         registration.processor.zone=dmz
 	Then Run the Vert.x stage as java application
 	java -jar <far file name>
+        To verify if Vert.x stage is running check the console logs
+        Example:
+        Members {size:2, ver:2} [
+	Member [127.0.0.1]:5701 - 18fc6bad-3932-4a96-a9a9-2796f31eec2d
+	Member [127.0.0.1]:5702 - 178b67df-0847-4d69-9336-9b2fb03acc17 this
+        ]
+
+         Feb 07, 2020 3:43:27 PM com.hazelcast.core.LifecycleService
+         INFO: [127.0.0.1]:5702 [mosip] [3.9.4] [127.0.0.1]:5702 is STARTED
 
 _**3)Steps for running both DMZ and secure vert.x stages**_
 
