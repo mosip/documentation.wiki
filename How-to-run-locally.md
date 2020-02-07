@@ -242,6 +242,25 @@ All the dependent services for these vert.x stages are mentioned below:
 
 * registration-processor-osi-validator-stage
 
+     *  maserdata in kernel module
+     *  idrepository module all services.
+     *  auditmanager/audits in kernel module
+* registration-processor-manual-verification-stage
+    *  maserdata in kernel module
+    * signature/sign in kernel module
+* registration-processor-biometric-authentication-stage
+     *  idrepository module all services.
+     *  auditmanager/audits in kernel module
+* registration-processor-uin-generator-stage
+     * uingenerator/uin   in kernel module
+     *  idrepository module all services.
+     *  auditmanager/audits in kernel module
+* registration-processor-printing-stage
+     *  idrepository module all services.
+     *  auditmanager/audits in kernel module
+* registration-processor-demo-dedupe-stage
+     *  idrepository module all services.
+     *  auditmanager/audits in kernel module
 
  #### &nbsp;&nbsp; 3. Running Vert.x stage:
    For running only one Vert.x stage camel bridge is not required to start, but to run multiple Vert.x stages we need to start camel bridge(DMZ or secure or both) instance(s) to form cluster so that camel can route the message to particular vert.x stage based on event bus address.
