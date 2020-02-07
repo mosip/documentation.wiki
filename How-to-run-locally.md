@@ -191,7 +191,8 @@ Contents:
 2. Prerequisite
 3. Running vert.x stages
 ```
-1. Introduction
+#### &nbsp;&nbsp; 1. Introduction:
+
 Registration processor has different modules and each module is a Vert.x stage.
 These Vert.x stages can be categorized to two zones
  . DMZ (Demilitarized zone)
