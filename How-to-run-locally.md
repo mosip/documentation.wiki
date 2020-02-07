@@ -263,15 +263,24 @@ _**2)Steps for running secure Vert.x stage locally**_
 
           2.1) Start secure camel bridge instance
 	      edit the following bootstrap.properties file
-		  	  eventbus.port=5723
+	      eventbus.port=5723
               registration.processor.zone=secure
               vertx.cluster.configuration=${spring.cloud.config.uri}/*/${spring.profiles.active}/${spring.cloud.config.label}/hazelcast_dmz.xml
 	  2.2)start secure vert.x stage
-	  	   edit the following bootstrap.properties file
-		   registration.processor.zone=dmz
+	      edit the following bootstrap.properties file
+	         registration.processor.zone=dmz
 	Then Run the Vert.x stage as java application
 	java -jar <far file name>
 
+_**3)Steps for running both DMZ and secure vert.x stages**_
+
+	  3.1) Start both DMZ and secure camel bridge instance
+	       Here we need to run two camel bridge instances.
+		   For running camel bridge in DMZ please follow step 1.
+		   For running camel bridge in secure please follow step 2.
+	  3.2)start Secure vert.x stage
+	      edit the following bootstrap.properties file
+		   registration.processor.zone=dmz
 
 ### 3. Angular:
 
