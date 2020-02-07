@@ -260,6 +260,7 @@ _**1)Steps for running dmz vert.x stage**_
         camel-1) started in 0.967 seconds
 
 _**2)Steps for running secure Vert.x stage locally**_
+
           2.1) Start secure camel bridge instance
 	      edit the following bootstrap.properties file
 		  	  eventbus.port=5723
@@ -270,6 +271,7 @@ _**2)Steps for running secure Vert.x stage locally**_
 		   registration.processor.zone=dmz
 	Then Run the Vert.x stage as java application
 	java -jar <far file name>
+
 
 ### 3. Angular:
 
