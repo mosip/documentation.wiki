@@ -232,15 +232,7 @@ _**1)Steps for running dmz vert.x stage**_
 	      eventbus.port=5723
               registration.processor.zone=dmz
             vertx.cluster.configuration=${spring.cloud.config.uri}/*/${spring.profiles.active}/${spring.cloud.config.label}/hazelcast_dmz.xml
-	  1.2)start dmz vert.x stage
-	      edit the following bootstrap.properties file
-              spring.cloud.config.uri=<cloud config uri>
-              spring.cloud.config.label=<master branch>
-              spring.profiles.active=<environment>
-	          registration.processor.zone=dmz
-	Then Run the Vert.x stage as java application
-	java -jar <far file name>
-	To verify if Vert.x stage is running you can check for camel routes in the console logs.
+	To verify if camel bridge is running you can check for camel routes in the console logs.
         Example:
         Members {size:1, ver:1} [
 	Member [127.0.0.1]:5701 - bcb2d38e-331c-49a1-b5a1-b82aa4ee82f0 this
@@ -264,6 +256,26 @@ _**1)Steps for running dmz vert.x stage**_
         started
         2020-02-06 15:27:44,394 [main] INFO [o.a.c.i.DefaultCamelContext].start.3197 : Apache Camel 2.23.0 (CamelContext: 
         camel-1) started in 0.967 seconds
+	  1.2)start dmz vert.x stage
+	      edit the following bootstrap.properties file
+              spring.cloud.config.uri=<cloud config uri>
+              spring.cloud.config.label=<master branch>
+              spring.profiles.active=<environment>
+	          registration.processor.zone=dmz
+	Then Run the Vert.x stage as java application
+	java -jar <far file name>
+        To verify if vert.x stage has been started check the console logs.
+        Example:
+         Members {size:1, ver:1} [
+	Member [127.0.0.1]:5701 - d1a41979-46c3-4a36-afbe-b871d420137b this
+        ]
+
+        Feb 07, 2020 3:26:23 PM com.hazelcast.core.LifecycleService
+        INFO: [127.0.0.1]:5701 [mosip] [3.9.4] [127.0.0.1]:5701 is STARTED
+        Feb 07, 2020 3:26:24 PM com.hazelcast.internal.partition.impl.PartitionStateManager
+        INFO: [127.0.0.1]:5701 [mosip] [3.9.4] Initializing cluster partition table arrangement...
+
+
 
 _**2)Steps for running secure Vert.x stage locally**_
 
