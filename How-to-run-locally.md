@@ -190,9 +190,9 @@ Contents:
 
 _**1. Introduction**_
 
-**2. Prerequisite**
+_**2. Prerequisite**_
 
-**3. Running vert.x stages**
+_**3. Running vert.x stages**_
 
 ### 3. Angular:
 
