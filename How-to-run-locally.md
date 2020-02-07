@@ -187,21 +187,20 @@ a. Config server should be up and running, as mentioned in the previous 'b. Conf
 ### 2. Vert.x:
 Contents:
 ```
-&nbsp;&nbsp;_1. Introduction
-&nbsp;&nbsp;_2. Prerequisite
-&nbsp;&nbsp;_3. Running vert.x stages
+     _ 1. Introduction_
+     _2. Prerequisite_
+     _3. Running vert.x stages_
 ```
 #### &nbsp;&nbsp; 1. Introduction:
 
 Registration processor has different modules and each module is a Vert.x stage.
 These Vert.x stages can be categorized to two zones
- . DMZ (Demilitarized zone)
- . Secure zone
+*  DMZ (Demilitarized zone)
+*  Secure zone
 
 Vert.x stages under DMZ zone
  . packet Receiver
  . Camel Bridge
-
 vert.x stages under secure zone
  . Camel Bridge
  . Packet Uploader
