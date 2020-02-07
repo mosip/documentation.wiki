@@ -40,7 +40,7 @@ java –jar {jar Name} -Dspring.profiles.active=local -Dspring.autoconfigure.exc
 
 For example, 
 ```
-java –jar kernel-applicanttype-service -Dspring.profiles.active=local -Dspring.autoconfigure.exclude[0]=org.springframework.boot.autoconfigure.security.servlet.SecurityAutoConfiguration
+java –jar kernel-applicanttype-service.jar -Dspring.profiles.active=local -Dspring.autoconfigure.exclude[0]=org.springframework.boot.autoconfigure.security.servlet.SecurityAutoConfiguration
 ```
 
 #### b. Config server
@@ -96,18 +96,20 @@ ii. The properties for the module will be present in their respective "bootstrap
 
 Most of the components uses Audit services. If the audit service is not running, the Springboot component will fail. So, it is a must for a Springboot service contributor to run the Audit service, before he start his service. 
 
-Pre-requisties:
+**Prerequisite**
 a. Config server should be up and running, as mentioned in the previous 'b. Config server' section. 
 
 **Steps to start Audit manager in your local machine**
+
+Step i: Take the code from https://github.com/mosip/commons/tree/master/kernel/kernel-auditmanager-service
   
-Step i: Change the following properties in bootstrap.properties in kernel-auditmanager-service
+Step ii: Change the following properties in bootstrap.properties in kernel-auditmanager-service
 
     spring.cloud.config.uri=http://localhost:51000/config
 
     spring.profiles.active={profile}
 
-Step ii: Change the following properties in application-{profile}.properties in
+Step iii: Change the following properties in application-{profile}.properties in
 
     audit_database_url=jdbc:h2:mem:mosip_audit (in case of H2 database)
 
@@ -117,13 +119,13 @@ Step ii: Change the following properties in application-{profile}.properties in
 
     mosip.kernel.masterdata.audit-url=http://localhost:8081/v1/auditmanager/audits
 
-Step iii: Use the H2DB for Audit datbaase. To enable H2 console and for custom Console URL, add following properties in  bootstrap.properties
+Step iv: Use the H2DB for Audit datbaase. To enable H2 console and for custom Console URL, add following properties in  bootstrap.properties
 
     spring.h2.console.enabled=true
 
     spring.h2.console.path=/admin/h2-console/
 
-Step iv: Optionally, if you want to open the H2DB console, open the following URL, 
+Step v: Optionally, if you want to open the H2DB console, open the following URL, 
 
 ```
 http://localhost:{server.port}/{spring.h2.console.path}
@@ -137,7 +139,7 @@ http://localhost:8081/admin/h2-console/
 #### d. Database things necessary for the current service
 Almost all the services need some persistence to save the data. Since the developer should not be bothered with the setting up of a RDBMS, in-built H2DB is used. When the contributor starts working on any Springboot module, he shall configure the below properties, 
 
-Pre-requisties:
+**Prerequisite**
 a. Config server should be up and running, as mentioned in the previous 'b. Config server' section. 
 
 **Steps to start the service with in-built H2DB**
@@ -178,23 +180,32 @@ NOTE: If you are running multiple service, make sure that your H2DB port numbers
 #### e. Optional master data
 Master data is optional. But, having this will help you to have the feel that you are working on some real data.
 
-Pre-requisties:
+**Prerequisite**
 a. Config server should be up and running, as mentioned in the previous 'b. Config server' section. 
 
-**Steps to start the master data service with in-built H2DB**
+**Steps to start the master data service with PostgreSQL DB**
 
-&lt;TODO&gt;
+Step i: Install PostgreSQL DB. Reference: https://github.com/mosip/documentation/wiki/Getting-Started#6-installing-external-dependencies 
+
+Step ii: Execute the DDL and DML scripts necessary for the master data. Reference: 
+
+https://github.com/mosip/commons/tree/master/db_scripts/mosip_master/dml 
+
+https://github.com/mosip/commons/blob/master/db_scripts/mosip_master/mosip_master_dml_deploy.sql 
+
+Step iii: Take the code from https://github.com/mosip/commons/tree/master/kernel/kernel-masterdata-service and  configure it to point to the master data DB, which is created in the previous step, in the bootstrap.properties file.
+
+Step iv: Edit the properties for the config server, in the bootstrap.properties file.
+
+Step iv: start the kernel-masterdata-service 
+
 
 ### 2. Vert.x:
-Contents:
+Refer the below to start the Vert.x services. Following section refers only the Registration Processor module, in which Vert.x is used. 
 
-_**1. Introduction**_
+_** Running vert.x stages**_
 
-_**2. Prerequisite**_
-
-_**3. Running vert.x stages**_
-
-#### &nbsp;&nbsp; 1. Introduction:
+#### &nbsp;&nbsp; a. Introduction:
 Registration processor has different modules and each module is a Vert.x stage.
 These Vert.x stages can be categorized to two zones
 *  DMZ (Demilitarized zone)
@@ -217,7 +228,7 @@ _Vert.x stages under secure zone_
 *  Bio Dedupe satge
 *  Uin Generator stage
 
-#### &nbsp;&nbsp; 2. Prerequisite:
+#### &nbsp;&nbsp; b. Prerequisite:
 
 Technology wise you need to know Vert.x and camel bridge.
 You also need to make sure all the dependent services of these vert.x stage should be up and running.
@@ -262,7 +273,7 @@ All the dependent services for these vert.x stages are mentioned below:
      *  idrepository module all services.
      *  auditmanager/audits in kernel module
 
- #### &nbsp;&nbsp; 3. Running Vert.x stage:
+ #### &nbsp;&nbsp; c. Running Vert.x stage:
    For running only one Vert.x stage camel bridge is not required to start, but to run multiple Vert.x stages we need to start camel bridge(DMZ or secure or both) instance(s) to form cluster so that camel can route the message to particular vert.x stage based on event bus address.
 
 _**1)Steps for running dmz vert.x stage**_
@@ -449,7 +460,7 @@ To install the Angular CLI using npm, open a terminal/console window and enter t
 
 In Order to run Registration Application, we need to have Java and JavaFX (Currently Registration client provides embedded JRE which includes JavaFX). From Java 1.8.X version JavaFX will be available embedded with Java.
 
-### Pre-Requisities : 
+**Prerequisite**
 
 ```
 1. Mac-Address (Ethernet) and Host name of the system should mapped to the user_center in the master data (machine_master table).
@@ -457,7 +468,7 @@ In Order to run Registration Application, we need to have Java and JavaFX (Curre
 3. Credentials should be saved in LDAP.
 4. Set the environment variable under System Variables
 
-### Example
+For example, 
 
 variable Name = mosip.host.name
 
@@ -469,16 +480,16 @@ variable Value = dev.mosip.io
 ```
 
 
-### Steps :
+**Steps**
 
 1.Download the Registration-client application
 
-### Example
 
 ```
 https://devops.mosip.io/artifactory/libs-release/io/mosip/registration/registration-client/{version}/mosip-sw-{version}.zip
 ```
 
+For example, 
 
 ```
 https://devops.mosip.io/artifactory/libs-release/io/mosip/registration/registration-client/1.0.5/mosip-sw-1.0.5.zip
@@ -491,9 +502,12 @@ https://devops.mosip.io/artifactory/libs-release/io/mosip/registration/registrat
 mosip-sw-{version}.zip
 ```
 
+For example, 
+
 ```
 mosip-sw-1.0.6.zip
 ```
 
 3. Run the run.bat file in extracted mosip-sw-{version}.zip folder.
 
+_**NOTE:**_ The above section covers the high level topics. Let's say, you have to start Pre-Registrtion web service 'abc'. All the dependent services for 'abc' also should have started, in order for 'abc' service to work.
