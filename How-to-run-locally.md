@@ -183,6 +183,7 @@ a. Config server should be up and running, as mentioned in the previous 'b. Conf
 
 **Steps to start the master data service with in-built H2DB**
 
+### 2. Vert.x:
 &lt;TODO&gt;
 
 ### 3. Angular:
