@@ -226,12 +226,18 @@ _**1)Steps for running dmz vert.x stage**_
 
 	  1.1) Start DMZ camel bridge instance
 	      edit the following bootstrap.properties file
-		  	  eventbus.port=5723
+              spring.cloud.config.uri=<cloud config uri>
+              spring.cloud.config.label=<master branch>
+              spring.profiles.active=<environment>
+	      eventbus.port=5723
               registration.processor.zone=dmz
-              vertx.cluster.configuration=${spring.cloud.config.uri}/*/${spring.profiles.active}/${spring.cloud.config.label}/hazelcast_dmz.xml
+            vertx.cluster.configuration=${spring.cloud.config.uri}/*/${spring.profiles.active}/${spring.cloud.config.label}/hazelcast_dmz.xml
 	  1.2)start dmz vert.x stage
-	  	   edit the following bootstrap.properties file
-		   registration.processor.zone=dmz
+	      edit the following bootstrap.properties file
+              spring.cloud.config.uri=<cloud config uri>
+              spring.cloud.config.label=<master branch>
+              spring.profiles.active=<environment>
+	      registration.processor.zone=dmz
 	Then Run the Vert.x stage as java application
 	java -jar <far file name>
 	To verify if Vert.x stage is running you can check for camel routes in the console logs.
