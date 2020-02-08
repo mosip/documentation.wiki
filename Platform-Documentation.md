@@ -246,7 +246,7 @@ This module exposes few REST APIs which can be used to create/update/retrieve id
 * [OTP Manager API](Kernel-APIs#otp-manager-private)
 
 ### 6.2	Internal APIs
-* [Kernel APIs](Kernel-APIs)---
+* [Kernel APIs](Kernel-APIs)
 * [ID Repository API](ID-Repository-API)
 * [Admin APIs](Admin-APIs)
 * [AuthN & AuthZ APIs](AuthN-&-AuthZ-APIs)
