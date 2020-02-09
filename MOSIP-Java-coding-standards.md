@@ -32,19 +32,13 @@ When a java file is written, the following order is maintained,
 ### 2.3.1 Beginning documentation comment
 
 The beginning comment should be in a C-style comment. Following is the format of the comment.
-
-
-			/*
-
-			 * Firstname Lastname
-
-			 *
-
-			 * Copyright notice
-
-			 */
-
-
+```
+/*  
+ * Firstname Lastname
+ *           
+ * Copyright notice
+ */   
+```
 ### 2.3.2 Package statement
 
 The first non-comment line is the package statement.
@@ -52,22 +46,14 @@ The first non-comment line is the package statement.
 ### 2.3.3 Import statement
 
 - After a line-break below the package statement, import statements are placed. The import statements are grouped and segregated by a line-break. For example,
-
-
-			import java.util.List;
-
-			import java.util.Map;
-
-			import java.time.zone.ZoneRulesException;
-
-			import org.mosip.kernel.core.authn.LoginInfo;
-
-			import org.mosip.kernel.core.exception.InvalidInputException;
-
-			import org.mosip.kernel.core.exception.UnauthenticatedException;
-
-
-
+```
+import java.util.List;
+import java.util.Map;
+import java.time.zone.ZoneRulesException;
+import org.mosip.kernel.core.authn.LoginInfo;
+import org.mosip.kernel.core.exception.InvalidInputException;
+import org.mosip.kernel.core.exception.UnauthenticatedException;
+```	
 - Do not use asterisk symbol while importing packages.
 
 ### 2.3.4 Class comment
