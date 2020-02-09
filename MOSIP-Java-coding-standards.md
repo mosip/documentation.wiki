@@ -505,140 +505,83 @@ Special comments are used to give a hint for further development. Following are 
 - FIXME
 
 ## 10.12 Sample Java code
-
-			/*
-
-			 * Copyright 2002-2018 the original author or authors.
-
-			 *
-
-			 * Licensed under the Apache License, Version 2.0 (the "License");
-
-			 * you may not use this file except in compliance with the License.
-
-			 * You may obtain a copy of the License at
-
-			 *
-
-			 *      http://www.apache.org/licenses/LICENSE-2.0
-
-			 *
-
-			 * Unless required by applicable law or agreed to in writing, software
-
-			 * distributed under the License is distributed on an "AS IS" BASIS,
-
-			 * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-
-			 * See the License for the specific language governing permissions and
-
-			 * limitations under the License.
-
-			 */
-
-			package org.mosip.orm;
-
-			import org.mosip.dao.SomeDAO;
-
-			import org.mosip.exception.SMSException;
-
-			/**
-
-			 * This class does the so and so activity. And more description goes here. And
-
-			 * more description goes here. And more description goes here. And more
-
-			 * description goes here. And more description goes here.
-
-			 *
-
-			 * @author SadanandGowda
-
-			 * @since v1.0
-
-			 */
-
-			public class SampleReference extends SomeSuperClass {
-
-					/**
-
-					* someClass is used for so and so purpose
-
-					*/
-
-					@Nullable
-
-					private final Object someClass;
-
-					/**
-
-					* someIdentifier is used to identify something
-
-					*/
-
-					@Nullable
-
-					private final Object someidentifier;
-
-					/**
-
-					* Create some functionality with the with the given message, unless so and so
-
-					* functionality.
-
-					*
-
-					* @param msg
-
-					*            the display message
-
-					* @param cause
-
-					*            the source exception
-
-					*/
-
-					public SampleReference(String message, Throwable cause) {
-
-							super (message, cause);
-
-							this.someClass = null ;
-
-							this.someidentifier = null ;
-
-					}
-
-					/**
-
-					* Sends the SMS to the given phone number
-
-					*
-
-					* @param someClass
-
-					*            this is for this purpose
-
-					* @param mobileNumber
-
-					*            the mobile number to which the SMS have to be sent
-
-					* @param msg
-
-					*            the message sent to the phone number
-
-					* @return
-
-					*/
-
-					public String sendSMS(Class<?> someClass, int mobileNumber, String msg) {
-
-							// the SMS sending code comes here.
-
-					}
-
-			}
-
-
+```
+/*
+ * Copyright 2002-2018 the original author or authors.
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+package org.mosip.orm;
+import org.mosip.dao.SomeDAO;
+import org.mosip.exception.SMSException;
+
+/**
+ * This class does the so and so activity. And more description goes here. And
+ * more description goes here. And more description goes here. And more
+ * description goes here. And more description goes here.
+ *
+ * @author SadanandGowda
+ * @since v1.0
+ */
+
+public class SampleReference extends SomeSuperClass {
+    /**
+    * someClass is used for so and so purpose
+    */
+
+    @Nullable
+    private final Object someClass;
+    /**
+    * someIdentifier is used to identify something
+    */
+
+    @Nullable
+    private final Object someidentifier;
+
+    /**
+    * Create some functionality with the with the given message, unless so and so
+    * functionality.
+    *
+    * @param msg
+    *     the display message
+    * @param cause
+    *     the source exception
+    */
+
+    public SampleReference(String message, Throwable cause) {
+        super (message, cause);
+        this.someClass = null ;
+        this.someidentifier = null ;
+    }
+
+    /**
+    * Sends the SMS to the given phone number
+    *
+    * @param someClass
+    *     this is for this purpose
+    * @param mobileNumber
+    *     the mobile number to which the SMS have to be sent
+    * @param msg
+    *     the message sent to the phone number
+    * @return
+    */
+
+    public String sendSMS(Class<?> someClass, int mobileNumber, String msg) {
+        // the SMS sending code comes here.
+    }
+}
+```
 # References
 
 <div>http://www.oracle.com/technetwork/java/codeconventions-150003.pdf</div>
