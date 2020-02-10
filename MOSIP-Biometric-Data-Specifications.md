@@ -11,7 +11,7 @@ Multi modal biometrics (Fingerprint, Iris, Face...) will be a key component in M
 	Please refer the [**link**](//github.com/mosip/mosip-platform-mt/tree/master/kernel/kernel-cbeffutil-api) for details
 
 ## CBEFF XML
-* [CBEFF XML schema] (//docs.oasis-open.org/bioserv/BIAS/v2.0/csprd01/schemas/cbeff_ed2.xsd) 
+* [CBEFF XML schema](//docs.oasis-open.org/bioserv/BIAS/v2.0/csprd01/schemas/cbeff_ed2.xsd) 
 * CBEFF XML sample for all fingers, iris and face: 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
