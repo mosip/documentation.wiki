@@ -184,3 +184,12 @@ The dependent services for Pre-registration are mentioned below:
      *  Kernel-auth-service in Kernel module. 
      *  Kernel-config-server in Kernel module. 
      *  Kernel-masterdata-service in Kernel module.
+
+##Admin
+
+* admin-service
+     * Kernel-masterdata-service in Kernel module.
+     * Kernel-auditmanager-service in Kernel module.
+     * Kernel-auth-service in Kernel module.
+     * Kernel-config-server in Kernel module.  
+     * Registration-transaction-service in Registration-Processor module
