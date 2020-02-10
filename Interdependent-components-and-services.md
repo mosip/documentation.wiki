@@ -4,14 +4,13 @@ The dependent services for ID Repository are mentioned below:
 
 * id-repository-identity-service
 
-         *  Kernel-auditmanager-service in Kernel module.
-         *  Kernel-auth-service in Kernel module. 
-	 *  Kernel-config-server  in Kernel module. 
-	 *  Kernel-cryptomanager-service in Kernel module. 
-	 *  Kernel-masterdata-service in Kernel module. 
+	 *  Kernel-auditmanager-service in Kernel module.
+	 *  Kernel-auth-service in Kernel module.
+	 *  Kernel-config-server  in Kernel module.
+	 *  Kernel-cryptomanager-service in Kernel module.
+	 *  Kernel-masterdata-service in Kernel module.
 	 
 * id-repository-vid-service
-	 
 	 *  Kernel-auditmanager-service in Kernel module. 
 	 *  Kernel-auth-service in Kernel module. 
 	 *  Kernel-config-server in Kernel module. 
@@ -185,7 +184,3 @@ The dependent services for Pre-registration are mentioned below:
      *  Kernel-auth-service in Kernel module. 
      *  Kernel-config-server in Kernel module. 
      *  Kernel-masterdata-service in Kernel module.
-    
-     
-
- 
