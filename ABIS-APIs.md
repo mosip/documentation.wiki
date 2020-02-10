@@ -69,90 +69,93 @@ All the below operations send biometric data in CBEFF format. (Please refer to t
 
 ### IDENTIFY
 ```
-//Request
 {
-	"id" : "mosip.abis.identify",
-	"ver" : "1.0",
-	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
-	"timestamp" : "1539777717",
-	"referenceId" : "987654321-89AB-CDEF-0123-456789ABCDEF",
+    "id" : "mosip.abis.identify",
+    "ver" : "1.0",
+    "requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
+    "timestamp" : "1539777717",
+    "referenceId" : "987654321-89AB-CDEF-0123-456789ABCDEF",
         "referenceUrl" : "https://mosip.io/registrationprocessor/v1/bio-dedupe/biometricfile/2cce7b7d-b58a-4466-a006-c79297281789",
-	"maxResults" : 10,
-	"targetFPIR" : 30,
-	"gallery" : {
-		"referenceIds" : [ {
-			  "referenceId" : "2cce7b7d-b58a-4466-a006-c79297281123"
-			}, {
-			  "referenceId" : "2cce7b7d-b58a-4466-a006-c79297281456"
-			}, {
-			  "referenceId" : "2cce7b7d-b58a-4466-a006-c79297281678"
-			}, {
-			  "referenceId" : "2cce7b7d-b58a-4466-a006-c79297281098"
-			}, {
-			  "referenceId" : "2cce7b7d-b58a-4466-a006-c79297281321"
-			} 
-		]
-  }
+    "maxResults" : 10,
+    "targetFPIR" : 30,
+    "gallery" : {
+        "referenceIds" : [
+            {
+                "referenceId" : "2cce7b7d-b58a-4466-a006-c79297281123"
+            }, 
+            {
+                "referenceId" : "2cce7b7d-b58a-4466-a006-c79297281456"
+            }, 
+            {
+                "referenceId" : "2cce7b7d-b58a-4466-a006-c79297281678"
+            }, 
+            {
+                "referenceId" : "2cce7b7d-b58a-4466-a006-c79297281098"
+            }, 
+            {
+                "referenceId" : "2cce7b7d-b58a-4466-a006-c79297281321"
+            } 
+        ]
+    }
 }
 
 //Success response
 {
-	"id" : "mosip.abis.identify",
-	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
-	"timestamp" : "1539777717",
-	"returnValue" : 1,
-	"candidateList" : {
-	 "count" : "",
-	 "candidates" : [
-	{
-	 "referenceId" : "",
-	 "internalScore": "",
-	 "scaledScore" : "",
-	 "analytics": [
-	   {
-		"key1": "value1",
-		"key2": "value2"
-	   }
-	 ],
-	 "scores": [
-	  {
-	   "biometricType": "FIR",
-	   "scaledScore": "",
-	   "internalScore": "",
-	   "analytics": [
-		{
-		 "key1": "value1",
-		 "key2": "value2"
-		}
-	   ]
-	  },
-	  {
-	   "biometricType": "IIR",
-	   "scaledScore": "",
-	   "internalScore": "",
-	   "analytics": [
-	    {
-		 "key1": "value1",
-		 "key2": "value2"
-	    }
-	   ]
-	  }
-	 ]
-	}
-   ]
-  }
+    "id" : "mosip.abis.identify",
+    "requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
+    "timestamp" : "1539777717",
+    "returnValue" : 1,
+    "candidateList" : {
+        "count" : "",
+        "candidates" : [
+            {
+                "referenceId" : "",
+                "internalScore": "",
+                "scaledScore" : "",
+                "analytics": [
+                    {
+                        "key1": "value1",
+                        "key2": "value2"
+                    }
+                ],
+                "scores": [
+                    {
+                        "biometricType": "FIR",
+                        "scaledScore": "",
+                        "internalScore": "",
+                        "analytics": [
+                            {
+                                "key1": "value1",
+                                "key2": "value2"
+                            }
+                        ]
+                    },
+                    {
+                        "biometricType": "IIR",
+                        "scaledScore": "",
+                        "internalScore": "",
+                        "analytics": [
+                            {
+                                "key1": "value1",
+                                "key2": "value2"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
 }
 
 //Failure response
 {
-	"id" : "mosip.id.identify",
-	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
-	"timestamp" : "1539777717",
-	"returnValue" : 2,
-	"failureReason" : 7
+    "id" : "mosip.id.identify",
+    "requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
+    "timestamp" : "1539777717",
+    "returnValue" : 2,
+    "failureReason" : 7
 }
 ```
-
 ### Behavior of IDENTIFY
  - IDENTIFY request MUST provide a 1:n comparison
  - The input set for comparison can be provided by referenceID
