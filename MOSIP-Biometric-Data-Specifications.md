@@ -1,14 +1,12 @@
 Multi modal biometrics (Fingerprint, Iris, Face...) is key component in MOSIP to identify and provide a unique identity to an individual. The page details out the specifications for Biometrics data during data acquisition and verification.
 
-- MOSIP will use CBEFF ISO 19795 - 1 format to store and transfer biometrics data.
-- MOSIP will use XML data format of CBEFF to store the biometrics data.
-- MOSIP will use [OASIS patron format ISO/IEC JTC 1 SC 37 - biometrics](//ibia.org/cbeff/iso/bir-header-identifiers) for details), patron identifier 257, patron format identifier 11.
-- MOSIP will use [OASIS Binary Data Block Format Identifiers](//ibia.org/cbeff/iso/bdb-format-identifiers) for Format Type ISO/IEC JTC 1 SC 37-biometrics, patron identifier 257, BDB patron format identifier 7 for finger image, 8 for face image and 9 for iris image.
-- All the biometrics data captured for an individual is stored in a single XML file.
-- The biometrics data itself inside the CBEFF file will be in the respective ISO format encoded as base64 binary.
-- MOSIP has a [CBEFF Util](//github.com/mosip/commons/tree/master/kernel/kernel-cbeffutil-api) to create, update, search and validate CBEFF XML data.
+MOSIP uses ISO specified formats to represent the biometric data, while CBEFF XML is used as a container to store and exchange multiple biometric data. All the biometrics data captured for an individual is stored in a single XML file. The ISO binary data withing XML is base64 encoded.
 	
-## CBEFF XML
+## CBEFF
+* Standards:
+  * ISO 19785-3
+  * [OASIS patron format ISO/IEC JTC 1 SC 37 - biometrics](//ibia.org/cbeff/iso/bir-header-identifiers), patron identifier 257, patron format identifier 11
+  * [OASIS Binary Data Block Format Identifiers](//ibia.org/cbeff/iso/bdb-format-identifiers) for Format Type ISO/IEC JTC 1 SC 37-biometrics, patron identifier 257, BDB patron format identifier 7 for finger image, 8 for face image and 9 for iris image.
 * [Schema](//docs.oasis-open.org/bioserv/BIAS/v2.0/csprd01/schemas/cbeff_ed2.xsd) 
 * Sample for all fingers, iris and face: 
 ```
@@ -447,6 +445,8 @@ Multi modal biometrics (Fingerprint, Iris, Face...) is key component in MOSIP to
    </BIR>
 </BIR>
 ```
+* MOSIP has a [CBEFF Util](//github.com/mosip/commons/tree/master/kernel/kernel-cbeffutil-api) to create, update, search and validate CBEFF XML data.
+
 ## Data standards for Registration
 
 ### Finger Print
@@ -484,8 +484,7 @@ MOSIP will use face image for registration
 
 ## Data standards for Authentication
 ### Finger Print
-Only minutiae based authentication is available in version 1
-
+Minutiae based authentication 
 #### Finger Print Minutiae Record (FMR)
  * Minutiae specification: ISO/IEC 19794-2
  * Number of fingers: 1 or 2
@@ -494,8 +493,7 @@ Only minutiae based authentication is available in version 1
  * Storage: minutiae
 
 ### IRIS
-MOSIP will use Iris images only authentication
-
+Iris image based authentication
 #### IRIS Image Record (IIR)
  * Image specification: ISO/IEC 19794-6
  * Number of eyes: 1 or 2
@@ -503,4 +501,5 @@ MOSIP will use Iris images only authentication
  * Storage: JPEG2000 or PNG
 
 ### Face
-Face authentication will come in a future release of MOSIP
+Face authentication - future release of MOSIP.
+
