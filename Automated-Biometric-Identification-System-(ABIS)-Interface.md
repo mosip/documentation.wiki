@@ -48,39 +48,6 @@ GetPendingRequests      | Identify
 GetReferenceCounts      | Delete
 Configure| Ping
 
-
-
-## Key terminologies
-### ABIS
-Automated Biometric Identification System whose primary responsibility is de-duplication of biometric data (finger print & Iris).
-
-### Candidate list
-Each Identify request to ABIS can return zero or more records that match the provided biometric data. The returned records is referred to as the candidate list
-
-### Reference Database
-The database maintained with the ABIS system which stores the biometrics data of an individual
-
-### Gallery
-A subset of the population in the Reference Database used as a target to search for a specific entry. ABIS should have a provision to take an Identify or Verify request with a target gallery parameter
-
-### ID Repository
-The database within MOSIP which contains the ID details (demographic & biometric) of an Individual. This database is not related to Reference Database.
-
-### TargetFPIR
-FPIR is False Positive Identification Rate. This metric tells how many false positive identification an ABIS achieved. An ABIS should be able to send the FMR as defined below.
-```
-round (-10 * log10 (achieved targetFPIR))
-```
-
-The acceptable values are
-
-Target FPIR | score
-------------------------|------
-1 in 1,000              | 30
-1 in 10,000             | 40
-1 in 100,000            | 50
-
-
 ## API's to interact with an ABIS system
 
 [**ABIS APIs**](ABIS-APIs) details the API's that an ABIS system must support
