@@ -35,30 +35,30 @@ All the below operations send biometric data in CBEFF format. (Please refer to t
 ```
 //Request
 {
-	"id" : "mosip.abis.insert",
-	"ver" : "1.0",
-	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
-	"timestamp" : "1539777717",
-	"referenceId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
-	"referenceURL" : "https://mosip.io/biometric/45678"
-        	
+    "id" : "mosip.abis.insert",
+    "ver" : "1.0",
+    "requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
+    "timestamp" : "1539777717",
+    "referenceId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
+    "referenceURL" : "https://mosip.io/biometric/45678"
+            
 }
 
 //Success response
 {
-	"id" : "mosip.abis.insert",
-	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
-	"timestamp" : "1539777717",
-	"returnValue" : 1
+    "id" : "mosip.abis.insert",
+    "requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
+    "timestamp" : "1539777717",
+    "returnValue" : 1
 }
 
 //Failure response
 {
-	"id" : "mosip.abis.insert",
-	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
-	"timestamp" : "1539777717",
-	"returnValue" : 2,
-	"failureReason" : 7
+    "id" : "mosip.abis.insert",
+    "requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
+    "timestamp" : "1539777717",
+    "returnValue" : 2,
+    "failureReason" : 7
 }
 ```
 ### Behavior of Insert
