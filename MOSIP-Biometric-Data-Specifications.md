@@ -5,7 +5,7 @@ Multi modal biometrics (Fingerprint, Iris, Face...) will be a key component in M
 - MOSIP will use OASIS patron format ISO/IEC JTC 1 SC 37 – biometrics , 
   Patron identified – 257, patron format identifier 11 (Please refer to the [**link**](//ibia.org/cbeff/iso/bir-header-identifiers) for details)
 
-- MOSIP will use [OASIS Binary Data Block Format Identifiers](//ibia.org/cbeff/iso/bdb-format-identifiers) for Format Type ISO/IEC JTC 1 SC 37-biometrics, Patron identified -257 , BDB patron format identifier such as 7-finger image, 8-face image and 9-iris image (Please refer to the [**link**](//ibia.org/cbeff/iso/bdb-format-identifiers) for details)
+- MOSIP will use [OASIS Binary Data Block Format Identifiers](//ibia.org/cbeff/iso/bdb-format-identifiers) for Format Type ISO/IEC JTC 1 SC 37-biometrics, Patron identified -257 , BDB patron format identifier such as 7-finger image, 8-face image and 9-iris image.
 - All the biometrics data captured for an Individual is stored in a single XML file
 - The biometrics data itself inside the CBEFF file will be in the respective ISO format encoded as base64 binary
 - MOSIP has an util to create, update, search and validate cbeff xml data.
