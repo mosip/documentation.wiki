@@ -150,37 +150,31 @@ When the developer needs to explain in detail about some functionality, block co
 ### 5.1.2 Single-Line Comments
 
 Single line comments are used for short description. For example,
+```
+/* This is short description */
+if( height > 45) {
+    ...
 
-                /* This is short description */
-
-                if( height > 45) {
-
-                                ...
-
-                }
-
+}
+```
 ### 5.1.3 Trailing Comments
 
 Trailing comments are given in the same line where the source code resides. For example,
+```
+if(height > 45) { /* This is the trailing comment */
+    ...
 
-                if( height > 45) {        /* This is the trailing comment */
-
-                        ...
-
-                }
-
+}
+```
 ### 5.1.4 End-Of-Line comments
 
 The end-of-line comments are also used in the source file. For example,
+```
+if(width > 45) {
+    return false; // some description
+}
 
-                if(width > 45) {
-
-                        return false;// some description
-
-                }
-
-
-
+```
 ## 5.2 Documentation comments
 
 Documentation comments are used to generate the javadoc files. 
@@ -215,13 +209,11 @@ The return value is obvious. Parenthesis are not used while returning from the m
 ## 7.3 if, if-else, if-else-if-else Statements
 
 Always curly braces are used in the if-else statements. Even though there is a single statement below the if-else statement, curly braces is used. For example,
-
-                if(some_condition) {
-
-                        //some statement
-
-                }
-
+```
+if(width > 45) {
+    return false; // some description
+}
+```
 # 8 White Space
 
 ## 8.1 Blank Lines
@@ -243,11 +235,11 @@ Only for the following situations, 1 blank line is used,
 Under the following circumstances, blank space are used,
 
 1. When a keyword followed by parenthesis, a blank space should be given after the keyword. For example,
-
-
+```
 while(age > 60)  {
-
-
+    ...
+}
+```
 2. In the argument list, the parameters are given a space after comma.
 
 # 9 Naming Conventions
@@ -286,23 +278,18 @@ The instance variables should not be made public unless you have a specific reas
 ## 10.2 Referring to Class Variables and Methods
 
 Always use the class name to call the static method. For example,
-
-			LogFactory.getLogger();
-
+```
+LogFactory.getLogger();
+```
 ## 10.3 Constants
 
 Numerical values should not used in the code directly. Declare them and use it in the code. For example,
-
-
-			int MAX_AGE = 60;
-
-			while (age > MAX_AGE) {
-
-					...
-
-			}
-				
-
+```
+int MAX_AGE = 60;
+while (age > MAX_AGE) {
+    ...
+}
+```
 ## 10.4 Variable Assignments
 
 Avoid multiple assignments in the same line. For example,
