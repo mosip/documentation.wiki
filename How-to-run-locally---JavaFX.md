@@ -52,4 +52,12 @@ mosip-sw-1.0.6.zip
 
 3. Run the run.bat file in extracted mosip-sw-{version}.zip folder.
 
-_**NOTE:**_ The above section covers the high level topics. Let's say, you have to start Pre-Registrtion web service 'abc'. All the dependent services for 'abc' also should have started, in order for 'abc' service to work.
+_**Dependencies:**_
+
+Following services should be up and running, 
+
+https://github.com/mosip/commons/tree/master/kernel/kernel-syncdata-service
+
+https://github.com/mosip/commons/tree/master/kernel/kernel-auth-service
+
+To setup the Registration Client, refer https://github.com/mosip/documentation/wiki/Registration-Client-Setup 
