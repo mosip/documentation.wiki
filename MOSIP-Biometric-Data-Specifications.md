@@ -47,7 +47,7 @@ MOSIP will use face image for registration
 
 ## Data standards for Authentication
 ### Fingerprint
-Minutiae based authentication 
+Minutiae based authentication   
 **Fingerprint Minutiae Record (FMR)**
  * Minutiae specification: ISO/IEC 19794-2
  * Number of fingers: 1 or 2
