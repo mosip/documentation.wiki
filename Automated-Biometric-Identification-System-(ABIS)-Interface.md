@@ -1,38 +1,18 @@
 Providing unique identity for an individual is one of key features of any identity platform.  To achieve this, MOSIP interfaces with Automated Biometric Identification System (ABIS) to de-duplicate an individual's biometric data. MOSIP is designed to integrate with multiple ABISs to leverage expertise of different ABIS providers.  Note that ABIS is used for deduplication during registration, but not for authentication.
 
-# Overview
+## Overview
 ![](_images/arch_diagrams/ABIS_middleware.png)
 
-- MOSIP will interact with ABIS only via message queues
-- JSON format will be used for all control messages like INSERT, IDENTIFY etc... to interact with ABIS
-- CBEFF XML format will be used to send biometrics data to ABIS
-  (Please refer to [**MOSIP Biometric Data Specifications**](MOSIP-Biometric-Data-Specifications) for cbeff data sample)
-- Inside the CBEFF XML individual biometrics data must be in respective ISO format
+## MOSIP-ABIS interface
+MOSIP interacts with ABIS only via message queues.  JSON format is used for all control messages.  Biometrics data is exchanged as per [**MOSIP Biometric Data Specifications**](MOSIP-Biometric-Data-Specifications) 
 
-Biometric data sent to ABIS will follow the below standards.
+ABIS must support the following types of biometric images
+* Unsegmented fingerprint images (4-4-2), (4-1-4-1) and (2-2-2-2-2).
+* Individual fingerprint images (segmented)
+* IRIS images (left, right)
+* Face photograph
 
-- CBEFF: ISO/IEC 19785-3 (Please refer to [**MOSIP Biometric Data Specifications**](MOSIP-Biometric-Data-Specifications) for 
-  details)
-- Fingerprints
-  * Finger Print Minutiae Record (FMR) - ISO/IEC 19794-2
-  * Finger Print Image Record (FIR) - ISO/IEC 19794-4
-
-- IRIS
-  * Iris Image Record (IIR) - ISO/IEC 19794-6
-
-- Face
-  * Face Image Data (FID) - ISO/IEC 19794-5
-
-ABIS should support the following types of biometric images
-- Unsegmented fingerprint images (4-4-2), or 
-- Unsegmented fingerprint images (4-1-4-1), or
-- Unsegmented fingerprint images (2-2-2-2-2), or 
-- Individual fingerprint images (segmented)
-- IRIS images (Left, and Right)
-- Face photograph
-
-
-ABIS should support the following requests
+ABIS must support the following requests
 
 Management | Registration
 -----------|-------------
@@ -41,6 +21,4 @@ GetPendingRequests      | Identify
 GetReferenceCounts      | Delete
 Configure| Ping
 
-## API's to interact with an ABIS system
-
-[**ABIS APIs**](ABIS-APIs) details the API's that an ABIS system must support
+ABIS must support [**ABIS APIs**](ABIS-APIs)
