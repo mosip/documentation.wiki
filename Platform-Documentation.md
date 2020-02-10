@@ -214,7 +214,7 @@ This section illustrates the packet creation flow along with the encryption proc
 ### 5.4 ABIS Middleware
 This section provides details on the ability of MOSIP to support a single or multi-ABIS solution, specifics on the Components & APIs of ABIS Middleware, Strategies for Biometric data management in ABIS and Strategies for de-duplication in case of multiple ABIS systems.
 
-[More details on ABIS Middleware](MOSIP-ABIS-Middleware)
+[[More details on ABIS Middleware|Automated Biometric Identification System (ABIS)##MOSIP ABIS Middleware)]]
 ### 5.5 Biometric Data Standards
 This section details out the specifications for Biometric data during data acquisition and verification. 
 
