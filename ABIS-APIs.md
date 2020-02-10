@@ -174,28 +174,28 @@ All the below operations send biometric data in CBEFF format. (Please refer to t
 ```
 //Request
 {
-	"id" : "mosip.abis.delete",
-	"ver" : "1.0",
-	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
-	"timestamp" : "1539777717",
-	"referenceId" : ""
+    "id" : "mosip.abis.delete",
+    "ver" : "1.0",
+    "requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
+    "timestamp" : "1539777717",
+    "referenceId" : ""
 }
 
 //Success response
 {
-	"id" : "mosip.abis.delete",
-	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
-	"timestamp" : "1539777717",
-	"returnValue" : 1
+    "id" : "mosip.abis.delete",
+    "requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
+    "timestamp" : "1539777717",
+    "returnValue" : 1
 }
 
 //Failure response
 {
-	"id" : "mosip.abis.delete",
-	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
-	"timestamp" : "1539777717",
-	"returnValue" : 2,
-	"failureReason" : 1
+    "id" : "mosip.abis.delete",
+    "requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
+    "timestamp" : "1539777717",
+    "returnValue" : 2,
+    "failureReason" : 1
 }
 ```
 
@@ -207,18 +207,18 @@ All the below operations send biometric data in CBEFF format. (Please refer to t
 ```
 //Request
 {
-	"id" : "mosip.abis.ping",
-	"ver" : "1.0",
-	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
-	"timestamp" : "1539777717"
+    "id" : "mosip.abis.ping",
+    "ver" : "1.0",
+    "requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
+    "timestamp" : "1539777717"
 }
 
 //Success response
 {
-	"id" : "mosip.abis.ping",
-	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
-	"timestamp" : "1539777717",
-	"returnValue" : 1
+    "id" : "mosip.abis.ping",
+    "requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
+    "timestamp" : "1539777717",
+    "returnValue" : 1
 }
 ```
 
@@ -229,19 +229,19 @@ A PING request should respond with a response on the liveness of the ABIS system
 ```
 //Request
 {
-	"id" : "mosip.abis.pendingJobs",
-	"ver" : "1.0",
-	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
-	"timestamp" : "1539777717"
+    "id" : "mosip.abis.pendingJobs",
+    "ver" : "1.0",
+    "requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
+    "timestamp" : "1539777717"
 }
 
 //Success response
 {
-	"id" : "mosip.abis.pendingJobs",
-	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
-	"timestamp" : "1539777717",
-	"jobscount" : "",
-	"returnValue" : 1
+    "id" : "mosip.abis.pendingJobs",
+    "requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
+    "timestamp" : "1539777717",
+    "jobscount" : "",
+    "returnValue" : 1
 }
 ```
 
@@ -252,19 +252,19 @@ A PING request should respond with a response on the liveness of the ABIS system
 ```
 //Request
 {
-	"id" : "mosip.abis.referenceCount",
-	"ver" : "1.0",
-	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
-	"timestamp" : "1539777717"
+    "id" : "mosip.abis.referenceCount",
+    "ver" : "1.0",
+    "requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
+    "timestamp" : "1539777717"
 }
 
 //Success response
 {
-	"id" : "mosip.abis.referenceCount",
-	"requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
-	"timestamp" : "1539777717",
-	"count" : "",
-	"returnValue" : 1
+    "id" : "mosip.abis.referenceCount",
+    "requestId" : "01234567-89AB-CDEF-0123-456789ABCDEF",
+    "timestamp" : "1539777717",
+    "count" : "",
+    "returnValue" : 1
 }
 ```
 ### Behavior of Reference Count
