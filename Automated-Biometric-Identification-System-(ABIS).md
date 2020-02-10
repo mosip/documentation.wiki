@@ -4,7 +4,7 @@ Providing unique identity for an individual is one of key features of any identi
 ![](_images/arch_diagrams/ABIS_middleware.png)
 
 ## MOSIP ABIS Middleware
-MOSIP ABIS middleware will have the following components
+MOSIP ABIS middleware has the following components
 - MOSIP ABIS request handler 
 - Request router (based on routing policy, an ABIS request is routed to the correct ABIS system)
 - ABIS response handler
