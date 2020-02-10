@@ -293,23 +293,20 @@ while (age > MAX_AGE) {
 ## 10.4 Variable Assignments
 
 Avoid multiple assignments in the same line. For example,
-
-			int MAX_AGE = MAX_YEARS = 10;                // AVOID
-
-			MAX_CALC = (RETIREMENT_AGE = MAX_YEARS + THRESHOLD);                // AVOID
-
+```
+int MAX_AGE = 60;
+while (age > MAX_AGE) {
+    ...
+}
+```
 ## 10.5 Lambdas
 ### 10.5.1 Parameter type inference
 
 Always use parameter type inference. For example,
-
-
-(employee, requesterEmployee) -> employee.name.compareTo(requesterEmployee.name)// PREFER
-
-(Employee employee, Employee requesterEmployee) -> {employee.name.compareTo(requesterEmployee.name)}// PREFER
-
-
-
+```
+(employee, requesterEmployee) -> employee.name.compareTo(requesterEmployee.name) // PREFER
+(Employee employee, Employee requesterEmployee) -> {employee.name.compareTo(requesterEmployee.name)} // PREFER
+```
 ### 10.5.2 Parenthesis when optional
 
 Do not use the parenthesis wherever it is optional
@@ -317,71 +314,50 @@ Do not use the parenthesis wherever it is optional
 ### 10.5.3 Expression lambdas
 
 Avoid using the block lambdas wherever an expression lambda are used. For example,
+```
+// PREFER
+someVar -> someVar.toUpperCase(Constants.SOME_CONST);
 
-			// PREFER
-
-			someVar -> someVar.toUpperCase(Constants.SOME_CONST);
-
-			// AVOID
-
-			someVar -> {
-
-					**return** someVar.toUpperCase(Constants.SOME_CONST);
-
-			}
-
+// AVOID
+someVar -> {
+**return** someVar.toUpperCase(Constants.SOME_CONST);
+}
+```
 ## 10.6 Functional Interfaces
 
 Whenever calling the functional interface, place them at last in the parameter list. For example,
+```
+// PREFER
+public Foo parse(Locale locale, **Function<Locale,Foo> fn** );
 
-			// PREFER
-
-			public Foo parse(Locale locale, **Function<Locale,Foo> fn** );
-
-			// AVOID
-
-			public Foo parse( **Function<Locale,Foo> fn** , Locale locale);
-
+// AVOID
+public Foo parse( **Function<Locale,Foo> fn** , Locale locale);
+```
 ## 10.7 Exceptions
 ### 10.7.1 Specific exceptions
 
 Throw specific exceptions are caught, rather than generic exceptions. For example,
-
-			public void myMethod()throws Exception{        // AVOID
-
-			public void myMethod()throws NumberFormatException{        // PREFER
-
+```
+public void myMethod()throws Exception{  // AVOID
+public void myMethod()throws NumberFormatException{ // PREFER
+```
 ### 10.7.2 Documenting exceptions
 
 The exceptions are documented clearly. For example,
+```
+/**
+* The method description goes here ...
+*
+* @param input
+* @throws PacketNotValidException
+* if so and so... happens
+*/
 
-			/**
-
-			* The method description goes here ...
-
-			*
-
-			* @param input
-
-			* @throws PacketNotValidException
-
-			* if so and so... happens
-
-			*/
-
-			public void myMethod(String someInput) throws PacketNotValidException {
-
+public void myMethod(String someInput) throws PacketNotValidException {
+```
 ### 10.7.3 Error and Throwable
 
 Error and Throwable are never caught in MOSIP. For example,
-
-			try {
-
-					// some code
-
-			} catch (Error e) {
-
-			}
 
 ### 10.7.4 Exception hierarchy
 
