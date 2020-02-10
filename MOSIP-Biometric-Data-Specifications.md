@@ -14,8 +14,7 @@ MOSIP uses ISO specified formats to represent the biometric data, while CBEFF XM
 ## Data standards for Registration
 
 ### Fingerprint
-
-#### Fingerprint Image Record (FIR)
+**Fingerprint Image Record (FIR)**
  * Image specification: ISO/IEC 19794-4 
  * Number of Fingers: maximum 10, minimum 1
  * Format: JPEG2000 (lossless)
@@ -23,13 +22,13 @@ MOSIP uses ISO specified formats to represent the biometric data, while CBEFF XM
  * Transmission format: JPEG2000
  * Storage: JPEG2000 or PNG
 
-#### Fingerprint Minutiae Record (FMR)
+**Fingerprint Minutiae Record (FMR)**
 Only FIR is captured during registration
 
 ### IRIS
 MOSIP will use Iris images only for registration
 
-#### IRIS Image Record (IIR)
+**IRIS Image Record (IIR)**
  * Image specification: ISO/IEC 19794-6
  * Number of eyes: 2
  * Format: JPEG2000 (lossless) 
@@ -39,7 +38,7 @@ MOSIP will use Iris images only for registration
 ### Face
 MOSIP will use face image for registration
 
-#### Face Image Data (FID)
+**Face Image Data (FID)**
  * Image specification: ISO/IEC 19794-5
  * Image details: Full frontal image, +/- 5 degrees rotation, 24 bit RGB, white background, 35 mm width, 45 mm height
  * Format: JPEG2000 or PNG (lossless) 
@@ -49,7 +48,7 @@ MOSIP will use face image for registration
 ## Data standards for Authentication
 ### Fingerprint
 Minutiae based authentication 
-#### Fingerprint Minutiae Record (FMR)
+**Fingerprint Minutiae Record (FMR)**
  * Minutiae specification: ISO/IEC 19794-2
  * Number of fingers: 1 or 2
  * Quality: NIST Fingerprint Quality (NFIQ) value of 1, 2 and 3 is acceptable
@@ -58,7 +57,8 @@ Minutiae based authentication
 
 ### IRIS
 Iris image based authentication
-#### IRIS Image Record (IIR)
+
+**IRIS Image Record (IIR)**
  * Image specification: ISO/IEC 19794-6
  * Number of eyes: 1 or 2
  * Transmission format: JPEG2000 (lossless)
