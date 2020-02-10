@@ -28,14 +28,14 @@ Highlights of the 1.0.6 release include:
 * Bug Fixes across all modules
 * Repository structure changes
 
-Module-wise features released as part of this release can be found [here](https://github.com/mosip/mosip-docs/wiki/_files/MOSIP_Feature_Release_v1.0.5.xlsx)
+Module-wise features released as part of this release can be found [here](https://github.com/mosip/mosip-docs/wiki/_files/MOSIP_Feature_Release_v1.0.6.xlsx)
 
 ## Documentation [**[↑]**](#table-of-contents)
 ### 1. Platform Documentation 
 Includes Functional requirements, Process flows, Architecture and High level design, Getting started and Deployment guide, Developer documentation etc.  
    [**Link to Platform Documentation**](Platform-Documentation)
 ### 2. Detailed Documentation
-[**Low Level design**](https://github.com/mosip/mosip-platform/tree/master/design) and [**Test cases**](https://github.com/mosip/mosip-functional-tests/wiki/_files/testing/Test_automation)
+[**Low Level design**](https://github.com/mosip/mosip-platform/tree/master/design)
 ### 3. Platform Configurability for RBR    
 MOSIP Platform can be configured to be used for Real Biometrics.  [Guide to configure MOSIP for Real Biometrics](https://github.com/mosip/mosip-docs/wiki/Guide-to-configure-MOSIP-for-Real-Biometrics)
 
@@ -69,8 +69,8 @@ The [code](https://github.com/mosip/mosip-platform/releases/tag/1.0.0) and [auto
 
 |Title	|Description|
 |------|------|
-|Modules Tested|<li> Pre-registration (UI & Server) <li> Registration Client (UI & APIs) <li> Kernel (APIs) <li> Registration Processor (Server) <li> ID Authentication (APIs) <li> ID Repo (APIs) <li> Administration (UI & APIs)|
-| Version Tag Tested|	1.0.5|
+|Modules Tested|<li> Pre-registration (UI & Server) <li> Registration Client (UI & APIs) <li> Kernel (APIs) <li> Registration Processor (Server) <li> ID Authentication (APIs) <li> ID Repo (APIs) <li> Administration (UI & APIs) <li> Resident Services (APIs)|
+| Version Tag Tested|	1.0.6|
 |Test Methodology| <li>  Manual <li>  Test Automation|
 |Types of testing|<li>	 Smoke <li> Functional <li>  Integration <li> 	Regression|
 |Testing Levels|![Image](_images/test_rig_automation/image1.jpg) |
@@ -95,11 +95,12 @@ The [code](https://github.com/mosip/mosip-platform/releases/tag/1.0.0) and [auto
 |3|	Registration Client|<li> Tested Manually <li> Test Automation|PASS|
 |4|Registration Processor|<li> Tested Manually <li> Test Automation	|PASS |
 |5|	ID Authentication	|	<li>  Test Automation	|PASS|
-|6|	ID Repo	|	<li> Test Automation	|PASS|	
-|7|Pre-Registration to Registration Client integration testing|	<li> Tested Manually|PASS	|	
-|8|	Registration Client to Registration Processor integration testing|	<li> Tested Manually|PASS|	
-|9|	Registration Processor to IDA integration testing|<li> 	Tested Manually|PASS|
-|10|	IDA to ID Repo|<li> 	Tested Manually|PASS	|
+|6|	ID Repo	|	<li> Test Automation	|PASS|
+|7|	Resident Services	|	<li> Test Automation	|PASS|	
+|8|Pre-Registration to Registration Client integration testing|	<li> Tested Manually|PASS	|	
+|9|	Registration Client to Registration Processor integration testing|	<li> Tested Manually|PASS|	
+|10|	Registration Processor to IDA integration testing|<li> 	Tested Manually|PASS|
+|11|	IDA to ID Repo|<li> 	Tested Manually|PASS	|
 
 #### 4. Types of Testing [**[↑]**](#table-of-contents)
 
@@ -111,10 +112,10 @@ The [code](https://github.com/mosip/mosip-platform/releases/tag/1.0.0) and [auto
 |Regression Testing|Tests to ensure that any change doesn't break existing functionality|
 	
 #### 5. Test Execution Summary [**[↑]**](#table-of-contents)
-![Image](_images/test_rig_automation/ExecutionSummary_1.0.5.jpg)  
+![Image](_images/test_rig_automation/ExecutionSummary_1.0.6.jpg)  
 
 ## Known Issues [**[↑]**](#table-of-contents)
-![Image](_images/test_rig_automation/KnownIssues_1.0.5.jpg) 
+![Image](_images/test_rig_automation/KnownIssues_1.0.6.jpg) 
 
 ## Support Process (To Be Determined) [**[↑]**](#table-of-contents)
 Process to be followed for support required, escalation matrix, etc.
