@@ -425,12 +425,9 @@ The return values are made sure that it is understandable.
 ### 10.11.3 Expressions before '?' in the Conditional Operator
 
 If any binary operator is used before "?" in the ternary operator, then parentheses is used.
-
-
-			(age >= 25) ? true : false ;
-
-
-
+```
+(age >= 25) ? true : false ;
+```
 ### 10.11.4 Special Comments
 
 Special comments are used to give a hint for further development. Following are the special comments used in MOSIP project,
@@ -521,5 +518,4 @@ public class SampleReference extends SomeSuperClass {
 # References
 
 <div>http://www.oracle.com/technetwork/java/codeconventions-150003.pdf</div>
-
 <div>https://www.jfokus.se/jfokus17/preso/Java-SE-8-best-practices.pdf</div>
