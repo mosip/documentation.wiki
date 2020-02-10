@@ -9,7 +9,7 @@ MOSIP uses ISO specified formats to represent the biometric data, while CBEFF XM
   * [OASIS Binary Data Block Format Identifiers](//ibia.org/cbeff/iso/bdb-format-identifiers) for Format Type ISO/IEC JTC 1 SC 37-biometrics, patron identifier 257, BDB patron format identifier 7 for finger image, 8 for face image and 9 for iris image.
 * [Schema](//docs.oasis-open.org/bioserv/BIAS/v2.0/csprd01/schemas/cbeff_ed2.xsd) 
 * [[CBEFF XML Sample|CBEFF XML Sample]] 
-* MOSIP has a [CBEFF Util](//github.com/mosip/commons/tree/master/kernel/kernel-cbeffutil-api) to create, update, search and validate CBEFF XML data.
+* MOSIP's [CBEFF Utility](//github.com/mosip/commons/tree/master/kernel/kernel-cbeffutil-api) to create, update, search and validate CBEFF XML data.
 
 ## Data standards for Registration
 
