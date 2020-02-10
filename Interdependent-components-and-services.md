@@ -185,7 +185,7 @@ The dependent services for Pre-registration are mentioned below:
      *  Kernel-config-server in Kernel module. 
      *  Kernel-masterdata-service in Kernel module.
 
-##Admin
+## Admin
 
 * admin-service
      * Kernel-masterdata-service in Kernel module.
