@@ -22,7 +22,7 @@ MOSIP uses ISO specified formats to represent the biometric data, while CBEFF XM
  * Transmission format: JPEG2000
  * Storage: JPEG2000 or PNG
 
-**Fingerprint Minutiae Record (FMR)**
+**Fingerprint Minutiae Record (FMR)**  
 Only FIR is captured during registration
 
 ### IRIS
