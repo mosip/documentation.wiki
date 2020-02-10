@@ -10,10 +10,9 @@ Multi modal biometrics (Fingerprint, Iris, Face...) will be a key component in M
 - MOSIP has an util to create, update, search and validate cbeff xml data.
 	Please refer the [**link**](//github.com/mosip/mosip-platform-mt/tree/master/kernel/kernel-cbeffutil-api) for details
 
-# CBEFF XML
-Please refer to the [**link**](//docs.oasis-open.org/bioserv/BIAS/v2.0/csprd01/schemas/cbeff_ed2.xsd) for the XML schema of CBEFF XML format.
-Below is a sample of CBEFF XML for all fingers, iris and face.
-
+## CBEFF XML
+* [CBEFF XML schema] (//docs.oasis-open.org/bioserv/BIAS/v2.0/csprd01/schemas/cbeff_ed2.xsd) 
+* CBEFF XML sample for all fingers, iris and face: 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <BIR xmlns="http://standards.iso.org/iso-iec/19785/-3/ed-2/">
@@ -450,64 +449,60 @@ Below is a sample of CBEFF XML for all fingers, iris and face.
    </BIR>
 </BIR>
 ```
-# Data standards for Registration
+## Data standards for Registration
 
-## Finger Print
+### Finger Print
 
-### Finger Print Image Record (FIR)
- * Image specification - ISO/IEC 19794 - 4 
- * File format - ???
- * Number of Fingers - maximum 10; minimum - 1
- * Format - JPEG2000 (lossless)
- * Quality - NIST Fingerprint Quality (NFIQ) value of 1, 2 and 3 is acceptable
- * Transmission format - JPEG2000
- * Storage - JPEG2000 or PNG
+#### Finger Print Image Record (FIR)
+ * Image specification: ISO/IEC 19794-4 
+ * Number of Fingers: maximum 10, minimum 1
+ * Format: JPEG2000 (lossless)
+ * Quality: NIST Fingerprint Quality (NFIQ) value of 1, 2 and 3 is acceptable
+ * Transmission format: JPEG2000
+ * Storage: JPEG2000 or PNG
 
-### Finger Print Minutiae Record (FMR)
+#### Finger Print Minutiae Record (FMR)
 Only FIR is captured during registration
 
-## IRIS
+### IRIS
 MOSIP will use Iris images only for registration
 
-### IRIS Image Record (IIR)
- * Image specification - ISO/IEC 19794 - 6
- * File format - ???
- * Number of eyes - 2
- * Format - JPEG2000 (lossless) 
- * Transmission format - JPEG2000
- * Storage - JPEG2000 or PNG
+#### IRIS Image Record (IIR)
+ * Image specification: ISO/IEC 19794-6
+ * Number of eyes: 2
+ * Format: JPEG2000 (lossless) 
+ * Transmission format: JPEG2000
+ * Storage: JPEG2000 or PNG
 
-## Face
+### Face
 MOSIP will use face image for registration
 
-### Face Image Data (FID)
- * Image specification - ISO/IEC 19794 - 5
- * Image details - Full frontal image, +/- 5 degrees rotation, 24 bit RGB, white background, 35 mm width, 45 mm height
- * Format - JPEG2000 or PNG (lossless) 
- * Transmission format - JPEG2000
- * Storage - JPEG2000 or PNG
+#### Face Image Data (FID)
+ * Image specification: ISO/IEC 19794-5
+ * Image details: Full frontal image, +/- 5 degrees rotation, 24 bit RGB, white background, 35 mm width, 45 mm height
+ * Format: JPEG2000 or PNG (lossless) 
+ * Transmission format: JPEG2000
+ * Storage: JPEG2000 or PNG
 
-# Data standards for Authentication
-## Finger Print
+## Data standards for Authentication
+### Finger Print
 Only minutiae based authentication is available in version 1
 
-### Finger Print Minutiae Record (FMR)
- * Minutiae specification - ISO/IEC 19794 - 2
- * Record format - ???
- * Number of fingers - 1 or 2
- * Quality - NIST Fingerprint Quality (NFIQ) value of 1, 2 and 3 is acceptable
- * Transmission format - minutiae
- * Storage - minutiae
+#### Finger Print Minutiae Record (FMR)
+ * Minutiae specification: ISO/IEC 19794-2
+ * Number of fingers: 1 or 2
+ * Quality: NIST Fingerprint Quality (NFIQ) value of 1, 2 and 3 is acceptable
+ * Transmission format: minutiae
+ * Storage: minutiae
 
-## IRIS
+### IRIS
 MOSIP will use Iris images only authentication
 
-### IRIS Image Record (IIR)
- * Image specification - ISO/IEC 19794 - 6
- * Record format - ???
- * Number of eyes - 1 or 2
- * Transmission format - JPEG2000 (lossless)
- * Storage - JPEG2000 or PNG
+#### IRIS Image Record (IIR)
+ * Image specification: ISO/IEC 19794-6
+ * Number of eyes: 1 or 2
+ * Transmission format: JPEG2000 (lossless)
+ * Storage: JPEG2000 or PNG
 
-## Face
+### Face
 Face authentication will come in a future release of MOSIP
