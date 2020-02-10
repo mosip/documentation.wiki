@@ -1,11 +1,4 @@
-Providing unique identity for an individual is one of key features of MOSIP platform. To do this MOSIP will 
-
-- Use multi modal biometric information of an individual
-- Leverage Automated Biometric Identification System (ABIS) to de-duplicate Individual's biometric data
-- Design for integrating with multiple ABIS providers to leverage expertise of different ABIS providers
-- Not use ABIS for authentication (deduplication only)
-
-This document will provide the specification an ABIS provider must implement to meet MOSIP's requirements.
+Providing unique identity for an individual is one of key features of any identity platform.  To achieve this, MOSIP interfaces with Automated Biometric Identification System (ABIS) to de-duplicate an individual's biometric data. MOSIP is designed to integrate with multiple ABISs to leverage expertise of different ABIS providers.  Note that ABIS is used for deduplication during registration, but not for authentication.
 
 # Overview
 ![](_images/arch_diagrams/ABIS_middleware.png)
