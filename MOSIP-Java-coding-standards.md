@@ -59,24 +59,15 @@ import org.mosip.kernel.core.exception.UnauthenticatedException;
 ### 2.3.4 Class comment
 
 - Class comment goes in the order of class description, version and author. For example,
-
-
-			/*
-
-			 * Class description goes here
-
-			 *
-
-			 * @version 2.4 05 July 2018
-
-			 * @author Rajkumar Mahanty
-
-			 *
-
-			 */
- 
- 
-
+```
+/*
+ * Class description goes here
+ *
+ * @version 2.4 05 July 2018
+ * @author Rajkumar Mahanty
+ *
+ */
+```
 ### 2.3.5 Public class or interface definition
 
 - Then the public class or interface is defined.
@@ -149,17 +140,13 @@ This is the comment type used for better understanding of the code. Most of the 
 ### 5.1.1 Block Comments
 
 When the developer needs to explain in detail about some functionality, block comments are used. Block comments are used anywhere in the code. It can be for the class or interface declarations or it can be within the java methods also. Example of block comments,
-
-                /*
-
-                * This is the block comment. This is the block comment. This is the block
-
-                * comment. This is the block comment. This is the block comment. This is                
-                
-                * block comment.
-
-                */
-
+```
+/*
+* This is the block comment. This is the block comment. This is the block
+* comment. This is the block comment. This is the block comment. This is                
+* block comment.
+*/
+```
 ### 5.1.2 Single-Line Comments
 
 Single line comments are used for short description. For example,
