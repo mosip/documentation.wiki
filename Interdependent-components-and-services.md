@@ -4,8 +4,8 @@ The dependent services for ID Repository are mentioned below:
 
 * id-repository-identity-service
 
-     *  Kernel-auditmanager-service in Kernel module.
-     *  Kernel-auth-service in Kernel module. 
+         *  Kernel-auditmanager-service in Kernel module.
+         *  Kernel-auth-service in Kernel module. 
 	 *  Kernel-config-server  in Kernel module. 
 	 *  Kernel-cryptomanager-service in Kernel module. 
 	 *  Kernel-masterdata-service in Kernel module. 
@@ -113,3 +113,79 @@ The dependent services for the Registration Processor vert.x stages are mentione
 * registration-processor-demo-dedupe-stage
      *  idrepository module all services.
      *  auditmanager/audits in Kernel module
+
+## Pre-registration
+
+The dependent services for Pre-registration are mentioned below:
+
+* pre-registration-login-service
+	 
+     *  Kernel-auditmanager-service in Kernel module. 
+     *  Kernel-auth-service in Kernel module. 
+     *  Kernel-config-server in Kernel module. 
+
+* pre-registration-demographic-service
+
+     *  Kernel-auditmanager-service in Kernel module.
+     *  Kernel-auth-service in Kernel module. 
+     *  Kernel-config-server  in Kernel module. 
+     *  Kernel-cryptomanager-service in Kernel module. 
+     *  Kernel-masterdata-service in Kernel module. 
+     *  Kernel-pridgenerator-service in Kernel module. 
+	 
+* pre-registration-document-service
+	 
+     *  Kernel-auditmanager-service in Kernel module. 
+     *  Kernel-auth-service in Kernel module. 
+     *  Kernel-config-server in Kernel module. 
+     *  Kernel-cryptomanager-service in Kernel module. 
+     *  Kernel-masterdata-service in Kernel module. 
+
+* pre-registration-booking-service
+	 
+     *  Kernel-auditmanager-service in Kernel module. 
+     *  Kernel-auth-service in Kernel module. 
+     *  Kernel-config-server in Kernel module.  
+     *  Kernel-masterdata-service in Kernel module. 
+
+* pre-registration-notification-service
+	 
+     *  Kernel-auditmanager-service in Kernel module. 
+     *  Kernel-auth-service in Kernel module. 
+     *  Kernel-config-server in Kernel module. 
+     *  Kernel-cryptomanager-service in Kernel module. 
+     *  Kernel-masterdata-service in Kernel module. 
+     *  Kernel-emailnotification-service in Kernel module. 
+     *  Kernel-smsnotification-service in Kernel module. 
+
+* pre-registration-datasync-service
+	 
+     *  pre-registration-demographic-service in pre-reg module. 
+     *  pre-registration-document-service in pre-reg module. 
+     *  pre-registration-booking-service in pre-reg module. 
+     *  Kernel-auditmanager-service in Kernel module. 
+     *  Kernel-auth-service in Kernel module. 
+     *  Kernel-config-server in Kernel module. 
+
+* pre-registration-generateqrcode-service
+	 
+     *  Kernel-auditmanager-service in Kernel module. 
+     *  Kernel-auth-service in Kernel module. 
+     *  Kernel-config-server in Kernel module.  
+
+* pre-registration-tranlitration-service
+
+     *  Kernel-config-server in Kernel module.  
+
+* pre-registration-batchjob
+
+     *  pre-registration-notification-service in pre-reg module.
+     *  pre-registration-booking-service in pre-reg module.
+     *  Kernel-auditmanager-service in Kernel module. 
+     *  Kernel-auth-service in Kernel module. 
+     *  Kernel-config-server in Kernel module. 
+     *  Kernel-masterdata-service in Kernel module.
+    
+     
+
+ 
