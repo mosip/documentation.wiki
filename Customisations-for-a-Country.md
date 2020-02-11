@@ -36,7 +36,7 @@
     1. Email/SMS gateway
     1. Bio SDK (in Reg Client and Reg Proc)
     1. Manual Adjudication
-    1. IAM (OAuth2 compliant)
+    1. IAM (OAuth 2.0 compliant)
 
 ## FAQ
 ### What's there in MOSIP and what's not
