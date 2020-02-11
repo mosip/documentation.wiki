@@ -18,7 +18,9 @@ MOSIP is a community working towards a larger goal for global public good.  As a
 	* Localize documents (French, Arabic, Spanish are most needed now!) 
 
 ### Where to begin ?
-* Read about [MOSIP basics](#link), various [modules](#Link) and the [technology stack](https://github.com/mosip/documentation/wiki/Technology-Stack)
+* You can get started with the [MOSIP Blue Book](https://www.mosip.io/uploads/resources/5c9e073f0668fMOSIP%20-%20Blue%20Book.pdf) (26 pages)
+* Sit back, relax and check this introductory [webinar](https://zoom.us/recording/play/GSWnvtI3wMIKD3Tig3MeuRgCGGUOz0CPTHo9dUVLL8oQIxyzahuytImAtBrntiZ9?continueMode=true) (1 hr)
+* Get to know the [Technology Stack](https://github.com/mosip/documentation/wiki/Technology-Stack)
 * Get to know the [MOSIP github repo structure](https://github.com/mosip)
 * Deploy and try MOSIP using the [MOSIP deployer for developers](https://github.com/mosip/mosip-infra/tree/master/deployment/sandbox)
 
