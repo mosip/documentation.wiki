@@ -214,7 +214,7 @@ The dependent services for Pre-registration are mentioned below:
 
 ## Kernel
 
-For the services in Kernel module have to run, following services are necessary, 
+* For the services in Kernel module have to run, following services are necessary, 
 
      * Kernel-auditmanager-service in Kernel module.
      * Kernel-auth-service in Kernel module.
