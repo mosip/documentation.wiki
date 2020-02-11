@@ -1,6 +1,6 @@
 ## MOSIP customisations for a country
 1. ID Object
-    1. [ID Object Definition](https://github.com/mosip/documentation/wiki/MOSIP-ID-Object-Definition)
+    1. [Definition](https://github.com/mosip/documentation/wiki/MOSIP-ID-Object-Definition)
     1. [Schema](https://github.com/mosip/mosip-config/blob/master/config-templates/mosip-identity-json-schema-env.json)
     1. Schema and field custom validations on Reg Client and Reg Processor. [Ref validator.](https://github.com/mosip/mosip-ref-impl/tree/master/kernel/kernel-ref-idobjectvalidator)  
 
