@@ -11,7 +11,7 @@
 |Technical Help Desk|No||
 |Customer Relationship Management|No||
 |Backup/Restore Management|No||
-|Manual Adjutication|No||
+|Manual Adjudication|No||
 |Manual Verification|No||
 |Analytics|No||
 |Authentication OTP|Yes||
