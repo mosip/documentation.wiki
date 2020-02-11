@@ -1,7 +1,5 @@
 ## ID Repository
 
-The dependent services for ID Repository are mentioned below:
-
 * id-repository-identity-service
 
 	 *  Kernel-auditmanager-service in Kernel module.
@@ -21,8 +19,6 @@ The dependent services for ID Repository are mentioned below:
 	 
 	 
 ## ID Authentication
-
-The dependent services for ID Authentication are mentioned below:
 
 * authentication-internal-service
 	 
@@ -71,8 +67,6 @@ The dependent services for ID Authentication are mentioned below:
 	 
 	 
 ## Registration Processor
-
-The dependent services for the Registration Processor vert.x stages are mentioned below:
 
 * registration-processor-packet-receiver-stage
 
@@ -193,3 +187,20 @@ The dependent services for Pre-registration are mentioned below:
      * Kernel-auth-service in Kernel module.
      * Kernel-config-server in Kernel module.  
      * Registration-transaction-service in Registration-Processor module
+
+## Resident Services
+
+* resident-services
+
+     * registration-processor-registration-status-service in Registration Processor module.
+     * registration-processor-print-service in Registration Processor.
+     * registration-processor-request-handler-service in Registration Processor
+     * Kernel-cryptomanager-service in Kernel module.
+     * Kernel-auth-service in Kernel module.
+     * Kernel-config-server  in Kernel module.
+     * authentication-internal-service in IDA module.
+     * authentication-otp-service in IDA module.
+     * Kernel-masterdata-service in Kernel module.
+     * idrepository module all services.
+     * Kernel-emailnotification-service in Kernel module.
+     * Kernel-smsnotification-service in Kernel module.
