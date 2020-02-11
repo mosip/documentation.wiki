@@ -58,7 +58,9 @@ MOSIP Platform can be configured to be used for Real Biometrics.  [Guide to conf
 |Maps	|OpenstreetMap|
 |Supporting key based digital signatures, not using digital certificates||	
 |Transliteration|	ICU4J (Library with French, Arabic languages)|
-|ABIS |TECH5 abis| version v2.0.5
+|ABIS |TECH5 abis version v2.0.5| 
+|SDK |Identy SDK version v0.0.0.9| 
+
 
 ## Code [**[↑]**](#table-of-contents)
 The [code](https://github.com/mosip/mosip-platform/releases/tag/1.0.0) and [automation tests](https://github.com/mosip/mosip-functional-tests) are available on GitHub. The code needs to be built and deployed as per the procedure documented in [**Building And Deploying MOSIP**](Platform-Documentation#9-building-and-deploying-mosip). We will actively support System Integrators during their first deployment.
