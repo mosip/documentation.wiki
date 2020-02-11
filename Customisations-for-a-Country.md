@@ -12,7 +12,7 @@
 |Technical Help Desk|No||
 |Customer Relationship Management|No||
 |Backup/Restore Management|No||
-|Manual Adjudication|No||
+|Manual Adjudication|No|APIs available to retrieve data and approve/reject a packet when a Biometric Duplicate is found|
 |Manual Verification|No||
 |Analytics|No||
 |Authentication OTP|Yes||
@@ -20,9 +20,8 @@
 |Knowledge Management System|No||
 |Payment Gateway|No||
 |Card Production|No||
-|Card Management|No||
+|Card Management|No| Implementation available for sending cards in queue to print and forward to postal system|
 |Fraud Management|No||
-|Asset Tracking/Management|No||
 |Supporting Document Retrieval|No|Registration processor may be customized for the same|
 |Token Management at Registration Center|No||
 |Registration of Pre-registered/Appointment|Yes|If MOSIP PreReg module is deployed|
@@ -31,7 +30,7 @@
 |Update of Biometric data|Yes||
 |Grievance Reporting|No||
 |Lock UIN against Auth|Yes||
-|Transaction History Generator|No|Audit logs and DB records available for queries|
+|Transaction History Generator|No|Audit logs, DB records, and Resident Services APIs available|
 |Enrollment Status/Update|Yes|[Resident Services APIs](https://github.com/mosip/documentation/wiki/Resident-Service-APIs) available.  Portal to be made by SI|
 |Payment Gateway|No||
 |Mobile/Table Registration App|No||
