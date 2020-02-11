@@ -4,17 +4,17 @@
     1. [Schema](https://github.com/mosip/mosip-config/blob/master/config-templates/mosip-identity-json-schema-env.json)
     1. Schema and field custom validations on Reg Client and Reg Processor. [Ref validator.](https://github.com/mosip/mosip-ref-impl/tree/master/kernel/kernel-ref-idobjectvalidator)  
 
+1. Languages
+   1. Defining primary and secondary languages
+   1. Transliteration libraries integration in Reg Client
+   1. Messaging templates (master data and configuration files)
+
 1. Master Data: Country specific master data 
 
 1. Adding/modifying Reg Processor flow 
    1. Adding a new stage (e.g. fetch data from CRVS system). [Camel configurations.](https://github.com/mosip/mosip-config/blob/master/config-templates)
    1. Remove or re-arrange the stages 
    1. Demographic dedup logic
-
-1. Languages
-   1. Defining primary and secondary languages
-   1. Transliteration libraries integration in Reg Client
-   1. Messaging templates (master data and configuration files)
 
 1. [Configurations](https://github.com/mosip/mosip-config/blob/master/config-templates/)
 
