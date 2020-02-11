@@ -18,9 +18,9 @@ MOSIP is a community working towards a larger goal for global public good.  As a
 	* Localize documents (French, Arabic, Spanish are most needed now!) 
 
 ### Where to begin ?
-* Read about [MOSIP basics](#link), various [modules](#Link) and the [technology stack](#link)  
+* Read about [MOSIP basics](#link), various [modules](#Link) and the [technology stack](https://github.com/mosip/documentation/wiki/Technology-Stack)
 * Get to know the [MOSIP github repo structure](https://github.com/mosip)
-* Deploy and try MOSIP using the [MOSIP deployer for developers](#link)
+* Deploy and try MOSIP using the [MOSIP deployer for developers](https://github.com/mosip/mosip-infra/tree/master/deployment/sandbox)
 
 ### Did you find a bug?
 Great!  We would love to hear from you.  Submit it in our [issues repository](#link). Please see the [issue reporting guidelines](#link).
