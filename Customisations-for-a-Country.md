@@ -7,7 +7,7 @@
 1. Master Data: Country specific master data 
 
 1. Adding/modifying Reg Processor flow 
-   1. Adding a new stage (e.g. fetch data from CRVS system). [Camel configurations](https://github.com/mosip/mosip-config/blob/master/config-templates)
+   1. Adding a new stage (e.g. fetch data from CRVS system). [Camel configurations.](https://github.com/mosip/mosip-config/blob/master/config-templates)
    1. Remove or re-arrange the stages 
    1. Demographic dedup logic
 
