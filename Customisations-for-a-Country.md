@@ -35,3 +35,4 @@
 |Enrollment Status/Update|Yes|[Resident Services APIs](https://github.com/mosip/documentation/wiki/Resident-Service-APIs) available.  Portal to be made by SI|
 |Payment Gateway|No||
 |Mobile/Table Registration App|No||
+|Virus Scanner|No|Integration hooks provided. SI to procure and integrate|
