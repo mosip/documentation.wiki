@@ -211,3 +211,12 @@ The dependent services for Pre-registration are mentioned below:
 
      * Kernel-auth-service in Kernel module.
      * kernel-syncdata-service in Kernel module. 
+
+## Kernel
+
+For the services in Kernel module have to run, following services are necessary, 
+
+     * Kernel-auditmanager-service in Kernel module.
+     * Kernel-auth-service in Kernel module.
+     * Kernel-config-server in Kernel module.
+     * Kernel-cryptomanager-service in Kernel module.
