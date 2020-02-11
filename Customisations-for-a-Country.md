@@ -23,4 +23,4 @@
 |Card Management|No||
 |Fraud Management|No||
 |Asset Tracking/Management|No||
-|Supporting Document Retrieval||Registration processor may be customized for the same|
+|Supporting Document Retrieval|No|Registration processor may be customized for the same|
