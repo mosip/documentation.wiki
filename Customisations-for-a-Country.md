@@ -1,4 +1,5 @@
-## FAQ - what's there in MOSIP and what's not
+## FAQ
+### What's there in MOSIP and what's not
 |Features|Present in MOSIP?|Comments
 |---|---|---|
 |UIN Generator|Yes||
