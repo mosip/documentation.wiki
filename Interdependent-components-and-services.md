@@ -207,5 +207,7 @@ The dependent services for Pre-registration are mentioned below:
 
 ## Registration client
 
+* Registration client application 
+
      * Kernel-auth-service in Kernel module.
      * kernel-syncdata-service in Kernel module. 
