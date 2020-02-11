@@ -33,3 +33,4 @@
 |Transaction History Generator|No|Audit logs and DB records available for queries|
 |Enrollment Status/Update|Yes|[Resident Services APIs](https://github.com/mosip/documentation/wiki/Resident-Service-APIs) available.  Portal to be made by SI|
 |Payment Gateway|No||
+|Mobile/Table Registration App|No||
