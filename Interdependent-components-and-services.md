@@ -204,3 +204,8 @@ The dependent services for Pre-registration are mentioned below:
      * idrepository module all services.
      * Kernel-emailnotification-service in Kernel module.
      * Kernel-smsnotification-service in Kernel module.
+
+## Registration client
+
+     * Kernel-auth-service in Kernel module.
+     * kernel-syncdata-service in Kernel module. 
