@@ -19,7 +19,7 @@ Version **1.0.6** of MOSIP Platform is a feature and stability release.
 
 This release is with **real biometrics**. This means that MOSIP Platform is now integrated with SDK, MDS (MOSIP  Device Service), ABIS (Automated Biometrics Identification System) and Biometric devices.Non-functional requirements (Performance, Scale and Security) will be taken up in subsequent releases.
 
-Release Date: February 07, 2020
+Release Date: February 11, 2020
 
 Highlights of the 1.0.6 release include:
 * New Module added – Resident Services
