@@ -1,4 +1,4 @@
-## MOSIP customisation for a country:
+## MOSIP customisations for a country
 MOSIP Platform customizations for a country deployment:
 1. ID Object
   1. [ID Object Definition](https://github.com/mosip/documentation/wiki/MOSIP-ID-Object-Definition)
