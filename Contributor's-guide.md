@@ -15,7 +15,7 @@
 ## Welcome note
 First of all, congratulations and a warm welcome to the contributors. This guide be the starting point for any contrubutor and will help the contributors to contribute to MOSIP. 
 
-Please go through the high level introduction about [MOSIP architecture and components](mosip-architecture-and-components.md)
+Please go through the high level introduction about [MOSIP architecture and components](https://raw.githubusercontent.com/wiki/mosip/documentation/_images/arch_diagrams/MOSIP_DataArchitecture.jpg)
 
 
 ## How to begin your contribution?
