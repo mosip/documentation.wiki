@@ -20,4 +20,4 @@
   1. Printers (optional)
   
 ### Customisation for a country
-MOSIP allows high configurability to customize fo
+MOSIP allows high configurability to customise and deploy for a country.  Refer [[here|Customisations for a Country]] for details.
