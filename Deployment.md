@@ -5,7 +5,7 @@
 [Architecture diagram](https://github.com/mosip/mosip-infra/blob/master/deployment/production/mosip_deployment_architecture.png)
 
 ### Hardware required
-[[Bill of Material|Bill of Material]
+[[Bill of Material|Bill of Material]]
 
 ### Customisation for a country
 MOSIP allows high configurability to customise and deploy for a country.  Refer [[here|Customisations for a Country]] for details.
