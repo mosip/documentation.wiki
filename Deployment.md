@@ -9,4 +9,4 @@
 * [[Bill of Material|Bill of Material]]
 
 ### Customisation for a country
-MOSIP allows high configurability to customise and deploy for a country.  Refer [[here|Customisations for a Country]] for details.
+MOSIP offers high configurability to customise and deploy for a country.  Refer [[here|Customisations for a Country]] for details.
