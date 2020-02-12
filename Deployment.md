@@ -3,5 +3,21 @@
 
 ### Production Deployment
 * [Architecture diagram](https://github.com/mosip/mosip-infra/blob/master/deployment/production/mosip_deployment_architecture.png)
-* Hardware required
-* [[Customisations for a country|Customisations for a Country]]
+### Bill Of Material _(WIP)_
+  1. Compute machines (VM/Bare Metal):  4 Core, 16GB RAM
+  1. DB machines: 4 Core, 32 GB
+  1. Storage - SAN/NAS 
+  1. HSM (Hardware Security Module)
+  1. Load Balancers
+  1. Firewalls
+  1. Routers/Software Defined Network
+  1. IDS/IPS 
+  1. Laptops with TPM (for registrations)
+  1. Fingerprint slap scanners
+  1. Iris scanners
+  1. Camera
+  1. Document scanners (optional)
+  1. Printers (optional)
+  
+### Customisation for a country
+MOSIP allows high configurability to customize fo
