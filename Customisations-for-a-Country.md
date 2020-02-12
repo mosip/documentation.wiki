@@ -35,7 +35,7 @@ MOSIP offers many components out of the box.  However, for a specific deployment
     1. Bio SDK (in Reg Client and Reg Proc)
     1. Manual Adjudication
     1. IAM (OAuth 2.0 compliant)
-    1. HSM (Hardware Security Module)
+    1. [[HSM (Hardware Security Module)|Hardware Security Module (HSM) Specifications]]
     1. Postal service
     1. Email/SMS gateway
 
