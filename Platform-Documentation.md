@@ -170,7 +170,7 @@ Further Certificates are used by Partners for signing the authentication request
 <!---  #### 3.5.6 [Resident Services](Resident-services) --->
 #### 3.5.7 [Administrator Services](Admin)
 #### 3.5.8 [ID Repository](ID-Repository)
-### 3.6 [Deployment Architecture](Deployment-Architecture)
+### 3.6 [Deployment Architecture](Deployment)
 
 ## 4. REQUIREMENT SPECIFICATIONS[**[↑]**](#table-of-contents)
 ### 4.1 Functional Requirement Specifications
@@ -214,7 +214,7 @@ This section illustrates the packet creation flow along with the encryption proc
 ### 5.4 ABIS Middleware
 This section provides details on the ability of MOSIP to support a single or multi-ABIS solution, specifics on the Components & APIs of ABIS Middleware, Strategies for Biometric data management in ABIS and Strategies for de-duplication in case of multiple ABIS systems.
 
-[More details on ABIS Middleware](MOSIP-ABIS-Middleware)
+[[More details on ABIS Middleware|Automated Biometric Identification System (ABIS)##MOSIP ABIS Middleware)]]
 ### 5.5 Biometric Data Standards
 This section details out the specifications for Biometric data during data acquisition and verification. 
 
@@ -239,14 +239,12 @@ This module exposes few REST APIs which can be used to create/update/retrieve id
 * [Pre-Registration APIs](Pre-Registration-Services)
 * [Registration Processor APIs](Registration-Processor-APIs)
 * [ID Authentication APIs](ID-Authentication-APIs).
-<!--- * [Resident Services APIs (WIP)](Resident-Service-APIs).--->
-<!--- * [Partner Management APIs (WIP)](Partner-Management-APIs) --->
 * [ABIS APIs](ABIS-APIs).
 * [Biometric APIs](MOSIP-Biometric-APIs)
 * [OTP Manager API](Kernel-APIs#otp-manager-private)
 
 ### 6.2	Internal APIs
-* [Kernel APIs](Kernel-APIs)---
+* [Kernel APIs](Kernel-APIs)
 * [ID Repository API](ID-Repository-API)
 * [Admin APIs](Admin-APIs)
 * [AuthN & AuthZ APIs](AuthN-&-AuthZ-APIs)

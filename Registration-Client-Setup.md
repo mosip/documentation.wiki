@@ -23,7 +23,8 @@ A Trusted Platform Module (TPM) is a specialized chip on a local machines that s
 
    **Following files to be modified before building the application:**    
      -  spring.properties - [registration-services module] - It contains the environment based REST client URL to make different service calls and all the required properties.  
-     -  As part of the Jenkins, the required environment should be passed as run time argument **environment** for the build. Ex: "mvn clean install -Denvironment=hostname".
+	 -  mosip-application.properties - [registration-libs module] - It contains Reg-Client Download , Configuration URL and Properties to check application online/offline status and Reg client download url from JFrog repository and all the required properties.
+     -  As part of the Jenkins, the required environment should be passed as run time argument **environment** for the build. Ex: "mvn clean install -Denvironment=mosip.hostname".
      -  Post completion of above-mentioned changes, build 'mosip-parent' pom.xml file to build the application.  
      -  Make sure that 'maven-metadata.xml' is generated under the '**registration-client**' module, post successful build generation. Which is referred by the reg-client application to download the required jars based on the version.   
      - Post-build process 'META-INF.MF' file also should be present in the Secure JFROG repository[Https --> Hostname], which consists of the jar files checksum.   
@@ -41,7 +42,7 @@ A Trusted Platform Module (TPM) is a specialized chip on a local machines that s
 **Application Prerequisites:**  
    Before running the 'Registration client' application, following prerequisites to be completed.
 
-   - Before building the 'registration-services' module, all the external [dependent services](#dependent-services-) URLs should be configured in the **'spring.properties'** file.     
+   - Before building the 'registration-services' module, all the external [dependent services](#dependent-services-) URLs should be configured in the **'spring.properties'** and **'mosip-application.properties'** files.     
    - [Property file](#property-file-) - **[spring.properties]** should be updated with right environment [env] and other detail.     
    - All **Master data** should be loaded at MOSIP kernel database [Refer MOISP document](https://github.com/mosip/mosip-docs/wiki/Getting-Started#7-configuring-mosip-).    
    - User, machine, center mapping, and all other required table and data setup should exist in MOSIP kernel database along with the profile and desired roles configuration in LDAP server.    [This is required until the Admin module is delivered. Post-delivery, all the configuration can be done through the Admin module.]   
