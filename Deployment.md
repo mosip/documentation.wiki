@@ -5,6 +5,7 @@
 [Architecture diagram](https://github.com/mosip/mosip-infra/blob/master/deployment/production/images/mosip-cell-deployment.jpg)
 
 ### Hardware required
+
 [[Bill of Material|Bill of Material]]
 
 ### Customisation for a country
