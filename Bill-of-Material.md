@@ -1,4 +1,4 @@
-The section below lists all the hardware that is needed for deploying MOSIP.  Only hardware components are listed.  Quantity will depend on specific deployments.
+The section below lists all the hardware that is needed for deploying MOSIP.  Only hardware components are listed.  Quantity will depend on specific deployments. Systems external to MOSIP (like ABIS, IAM etc) are not included here.
 
 Item|Spec|Quantity
 ---|---|---
