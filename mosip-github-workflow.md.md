@@ -117,7 +117,7 @@ git push -f origin feature/${JIRA_ID}
 When the feature or issue is completed, the contributor have to raise a pull request for the change to be merged to the MOSIP. Following are the DOs and DONTs
 
 #### Checklist before your submit a pull request
- - In case of code contribution, ensure that your code completely builds with the necessary checklists as mentioned in the [Developer's Handbook](developers-handbook.md) such as Coding standards, Quality metrics, Documentation standards etc., 
+ - In case of code contribution, ensure that your code completely builds with the necessary checklists as mentioned in the [Developer's Handbook](https://github.com/mosip/documentation/wiki/Developer-Documentation) such as Coding standards, Quality metrics, Documentation standards etc., 
  - If any of the items in the checklist is not covered, your pull request will be rejected. 
 
 #### Get your code reviewed
