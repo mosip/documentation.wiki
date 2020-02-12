@@ -440,114 +440,167 @@ Resource Details | Description
 Response format | JSON
 Requires Authentication | Yes
 
-### Parameters
-Name | Required | Description | Default Value | Example
------|----------|-------------|---------------|--------
-deviceId|yes|This is the id of the device|-NA|-NA-
-deviceProviderSignature|yes|This is the signature about the device provider|-NA|-NA-
-certificationLevel|yes|This is the certification level of the device|-NA|-NA-
-deviceSTypeCode|yes|This is the device subtype of the device|-NA|-NA-
-deviceSubId|yes|This is the device subId of the device|-NA|-NA-
-deviceTypeCode|yes|This is the device type of the device|-NA|-NA-
-deviceSubId|yes|This is the sub type id of the device|-NA|-NA-
-firmware|yes|This is the firmware of the device|-NA|-NA-
-timestamp|yes|This is the timestamp of the record|-NA|-NA-
-foundationTrustCertificate|no|This is the foundational trust provider's certificate|-NA|-NA-
-foundationalTPId|no|This is the id of the foundational trust provider|-NA|-NA-
-foundationalTrustSignature|no|This is the signature of the foundational trust provider|-NA|-NA-
-statusCode|yes|This is the statuscode of the device|-NA|-NA-
-expiryDate|no|This is the expiry date of the device|-NA|-NA-
+1) Device data contains the device details in Base64 encoded format.
 
-DigitalIdDTO Object
-
-### Parameters
-Name | Required | Description | Default Value | Example
------|----------|-------------|---------------|--------
-dp|yes|This is the name of the device provider|-NA|-NA-
-dpId|yes|This is the id of the device provider|-NA|-NA-
-type|yes|This is the type of the device|-NA|-NA-
-serialNo|yes|This is the serial number of the device|-NA|-NA-
-make|yes|This is the make of the device|-NA|-NA-
-model|yes|This is the model of the device|-NA|-NA-
-dateTime|yes|This is the dateTime of the device|-NA|-NA-
-
-### Example Request
+Request : 
 ```JSON
 {
   "id": "string",
   "metadata": {},
   "request": {
-    "certificationLevel": "L0",
-    "deviceId": "1111",
-    "deviceProviderSignature": "test",
-    "deviceSTypeCode": "Slab",
-    "deviceSubId": "1",
-    "deviceTypeCode": "Finger",
-    "digitalIdDto": {
-      "dateTime": "string",
-      "dp": "vendor1",
-      "dpId": "11123",
-      "make": "make1",
-      "model": "model1",
-      "serialNo": "11122333",
-      "type": "Finger"
-    },
-    "expiryDate": "2018-12-10T06:12:52.994Z",
-    "firmware": "",
-    "foundationalTPId": "string",
-    "foundationalTrustCertificate": "string",
-    "foundationalTrustSignature": "string",
-    "purpose": "AUTH",
-    "statusCode": "REGISTERED"
+    "deviceData": "eyJkZXZpY2VJZCI6IjcwOTU5ZGQ1LWU0NWYtNDM4YS05ZmY4LTliMjYzOTA4ZTU3MiIsInB1cnBvc2UiOiJBVVRIIiwiZGV2aWNlSW5mbyI6eyJkZXZpY2VTdWJJZCI6IjEiLCJjZXJ0aWZpY2F0aW9uIjoiTDAiLCJkaWdpdGFsSWQiOiJleUp6WlhKcFlXeE9ieUk2SWpFNE1ERXhOakE1T1RJaUxDSmtaWFpwWTJWUWNtOTJhV1JsY2lJNklsTlpUa05DV1ZSRklpd2laR1YyYVdObFVISnZkbWxrWlhKSlpDSTZJbE5aVGtOQ1dWUkZMazFETURGQklpd2liV0ZyWlNJNklrMURNREZCSWl3aWJXOWtaV3dpT2lKVFRVbEVRMHdpTENKa1lYUmxWR2x0WlNJNklqSXdNakF0TURFdE1UTlVNRGM2TWpBNk5ESXVNVGsxV2lJc0luUjVjR1VpT2lKR2FXNW5aWEp3Y21sdWRDSXNJbk4xWWxSNWNHVWlPaUpUYVc1bmJHVWlmUT09IiwiZmlybXdhcmUiOiJmaXJtd2FyZSIsImRldmljZUV4cGlyeSI6IjIwMjAtMDEtMTNUMTI6NTA6NDIuMTk2WiIsInRpbWVTdGFtcCI6IjIwMjAtMDEtMTNUMTI6NTA6NDIuMjA4WiJ9LCJmb3VuZGF0aW9uYWxUcnVzdFByb3ZpZGVySWQiOiIifQ=="
   },
   "requesttime": "2018-12-10T06:12:52.994Z",
   "version": "string"
 }
-
 ```
 
-### Example success response
+### Parameters
+Name | Required | Description | Default Value | Example
+-----|----------|-------------|---------------|--------
+deviceData|yes|This contains the encrypted device data|-NA|-NA-
+
+2) Device data : 
+
+Device data contains the device id, device info 
+
+Decoded Json :
 ```JSON
 {
-  "id": "string",
-  "version": "string",
-  "responsetime": "2019-11-19T07:41:44.407Z",
-  "metadata": null,
-  "response": {
-    "code": "d4387feb-2f90-4519-a303-1993824a68a0",
-    "deviceTypeCode": "Finger",
-    "devicesTypeCode": "Slab",
-    "statusCode": "REGISTERED",
-    "deviceId": "1111",
-    "deviceSubId": "1",
-    "purpose": "AUTH",
-    "firmware": "added",
-    "expiryDate": "2018-12-10T06:12:52.994Z",
-    "certificationLevel": "L0",
-    "foundationalTPId": "string",
-    "foundationalTrustSignature": "string",
-    "foundationalTrustCertificate": "test",
-    "deviceProviderSignature": "test",
-    "digitalIdDto": {
-      "serialNo": "11122333",
-      "dp": "vendor1",
-      "dpId": "11123",
-      "make": "make1",
-      "model": "model1",
-      "type": "Finger",
-      "dateTime": "string"
-    },
-    "isActive": true,
-    "createdBy": "110005",
-    "createdDateTime": "2019-11-19T07:41:44.557Z",
-    "updatedBy": null,
-    "updatedDateTime": null,
-    "isDeleted": null,
-    "deletedDateTime": null
-  },
-  "errors": null
+              "deviceId": "70959dd5-e45f-438a-9ff8-9b263908e572",
+              "purpose": "AUTH",
+              "deviceInfo": {
+                             "deviceSubId": "1",
+                             "certification": "L0",
+                             "digitalId": "eyJzZXJpYWxObyI6IjE4MDExNjA5OTIiLCJkZXZpY2VQcm92aWRlciI6IlNZTkNCWVRFIiwiZGV2aWNlUHJvdmlkZXJJZCI6IlNZTkNCWVRFLk1DMDFBIiwibWFrZSI6Ik1DMDFBIiwibW9kZWwiOiJTTUlEQ0wiLCJkYXRlVGltZSI6IjIwMjAtMDEtMTNUMDc6MjA6NDIuMTk1WiIsInR5cGUiOiJGaW5nZXJwcmludCIsInN1YlR5cGUiOiJTaW5nbGUifQ==",
+                             "firmware": "firmware",
+                             "deviceExpiry": "2020-01-13T12:50:42.196Z",
+                             "timeStamp": "2020-01-13T12:50:42.208Z"
+              },
+              "foundationalTrustProviderId": ""
 }
 ```
+
+### Parameters
+Name | Required | Description | Default Value | Example
+-----|----------|-------------|---------------|--------
+deviceId|yes|This is the id of the device|-NA|-NA-
+foundationalTrustProviderId|no|This is the id of the foundational trust provider|-NA|-NA-
+purpose|yes|This is the purpose of the device|-NA|-AUTH or REGISTRATION
+
+Device Info : 
+
+### Parameters
+Name | Required | Description | Default Value | Example
+-----|----------|-------------|---------------|--------
+certificationLevel|yes|This is the certification level of the device|-NA|-NA-
+deviceSubId|yes|This is the sub type id of the device|-NA|-NA-
+firmware|yes|This is the firmware of the device|-NA|-NA-
+timestamp|yes|This is the timestamp of the record|-NA|-NA-
+expiryDate|no|This is the expiry date of the device|-NA|-NA-
+
+
+Digital Id will be encoded , Please find the decoded json : 
+```JSON
+{
+              "serialNo": "1801160992",
+              "deviceProvider": "SYNCBYTE",
+              "deviceProviderId": "SYNCBYTE.MC01A",
+              "make": "MC01A",
+              "model": "SMIDCL",
+              "dateTime": "2020-01-13T07:20:42.195Z",
+              "type": "Fingerprint",
+              "subType": "Single"
+}
+```
+DigitalIdDTO Object
+
+### Parameters
+Name | Required | Description | Default Value | Example
+-----|----------|-------------|---------------|--------
+deviceProvider|yes|This is the name of the device provider|-NA|-NA-
+deviceProviderId|yes|This is the id of the device provider|-NA|-NA-
+type|yes|This is the type of the device|-NA|-NA-
+type|yes|This is the sub type of the device|-NA|-NA-
+serialNo|yes|This is the serial number of the device|-NA|-NA-
+make|yes|This is the make of the device|-NA|-NA-
+model|yes|This is the model of the device|-NA|-NA-
+dateTime|yes|This is the dateTime of the device|-NA|-NA-
+
+Validations : 
+
+We have added a configurable time value +timevalue , which will accept the request within configured time in timestamp of Device Info.
+
+Property : masterdata.registerdevice.timestamp.validate=+5
+
+Currently we have kept the time to be 5 min. If a request comes more than 5 min then we are throwing an exception.
+
+Response : 
+```JSON
+{
+    "id": "string",
+    "version": "string",
+    "responsetime": "2020-01-13T07:25:29.764Z",
+    "metadata": null,
+    "response": "eyJhbGciOiJSUzI1NiIsInR5cGUiOiJKV1MifQ==.eyJzdGF0dXMiOiJSRUdJU1RFUkVEIiwiZGlnaXRhbElkIjoiZXlKelpYSnBZV3hPYnlJNklqRTRNREV4TmpBNU9USWlMQ0prWlhacFkyVlFjbTkyYVdSbGNpSTZJbE5aVGtOQ1dWUkZJaXdpWkdWMmFXTmxVSEp2ZG1sa1pYSkpaQ0k2SWxOWlRrTkNXVlJGTGsxRE1ERkJJaXdpYldGclpTSTZJazFETURGQklpd2liVzlrWld3aU9pSlRUVWxFUTB3aUxDSmtZWFJsVkdsdFpTSTZJakl3TWpBdE1ERXRNVE5VTURjNk1qQTZOREl1TVRrMVdpSXNJblI1Y0dVaU9pSkdhVzVuWlhKd2NtbHVkQ0lzSW5OMVlsUjVjR1VpT2lKVGFXNW5iR1VpZlEiLCJkZXZpY2VDb2RlIjoiOGNkNDI4NjQtMmNkYy00MDY3LThkMTEtNDBiMjVmZjhjNzYwIiwiZW52IjoibG9jYWwiLCJ0aW1lU3RhbXAiOiIyMDIwLTAxLTEzVDEyOjU1OjI5LjkxOFoifQ==.dkd3Mlo2TStDT2JpM1lHY2Q1OFNJRkJ6T0E5bFZ6dUFlZnN3NHhQZzEzWE42LzAvWVZ6Qm0yNnpmZXFPRXdmWHNKQUN4aC9QNExuM2RHcjhSR2diZjEvRXgwNktCOEhhbEM1VjhPMFh4VGxmK3ZSZFlJeTZhbFh0cS8rY0s0VjRSYUpHYjVDL2kweHdzMFF3bHh0UEo4cFIvbnVrb1d5dzNNTmRDSkNZaVlGSkxVUUpKbnhyaEtYR3dvM1ZlcVNkaEYrMStjS1ZpSzFWSlQ5OHFsMjFhTUp0MGd4Wko1Rzg5V0lSbi9yTnU1Slg1N0c0dnNya1JhN3JEUURsNDI5dEdkT3RYYVJYK3dOb0FESmI5V0psOFlLOW5hUFkyNExkZ3FkOXRydEw2VUoyaTc5ek1Qclk0cjhIQWFQaXlxc0REQmRPVFdhanN5VmhOODFuU0JCQ0tBPT0=",
+    "errors": null
+}
+```
+3) Signed Response :
+
+Response follows the JWT format :
+
+1)           Header : 
+
+eyJhbGciOiJSUzI1NiIsInR5cGUiOiJKV1MifQ==.
+
+Decoded : 
+```JSON
+{
+              "alg": "RS256",
+              "type": "JWS"
+}
+```
+
+2)           Pay load : 
+
+eyJzdGF0dXMiOiJSRUdJU1RFUkVEIiwiZGlnaXRhbElkIjoiZXlKelpYSnBZV3hPYnlJNklqRTRNREV4TmpBNU9USWlMQ0prWlhacFkyVlFjbTkyYVdSbGNpSTZJbE5aVGtOQ1dWUkZJaXdpWkdWMmFXTmxVSEp2ZG1sa1pYSkpaQ0k2SWxOWlRrTkNXVlJGTGsxRE1ERkJJaXdpYldGclpTSTZJazFETURGQklpd2liVzlrWld3aU9pSlRUVWxFUTB3aUxDSmtZWFJsVkdsdFpTSTZJakl3TWpBdE1ERXRNVE5VTURjNk1qQTZOREl1TVRrMVdpSXNJblI1Y0dVaU9pSkdhVzVuWlhKd2NtbHVkQ0lzSW5OMVlsUjVjR1VpT2lKVGFXNW5iR1VpZlEiLCJkZXZpY2VDb2RlIjoiOGNkNDI4NjQtMmNkYy00MDY3LThkMTEtNDBiMjVmZjhjNzYwIiwiZW52IjoibG9jYWwiLCJ0aW1lU3RhbXAiOiIyMDIwLTAxLTEzVDEyOjU1OjI5LjkxOFoifQ==
+
+Decoded : 
+```JSON
+{
+  "status": "REGISTERED",
+  "digitalId": "eyJzZXJpYWxObyI6IjE4MDExNjA5OTIiLCJkZXZpY2VQcm92aWRlciI6IlNZTkNCWVRFIiwiZGV2aWNlUHJvdmlkZXJJZCI6IlNZTkNCWVRFLk1DMDFBIiwibWFrZSI6Ik1DMDFBIiwibW9kZWwiOiJTTUlEQ0wiLCJkYXRlVGltZSI6IjIwMjAtMDEtMTNUMDc6MjA6NDIuMTk1WiIsInR5cGUiOiJGaW5nZXJwcmludCIsInN1YlR5cGUiOiJTaW5nbGUifQ",
+  "deviceCode": "8cd42864-2cdc-4067-8d11-40b25ff8c760",
+  "env": "local",
+  "timeStamp": "2020-01-13T12:55:29.918Z"
+}
+```
+
+2a)Digital Id: 
+
+  Digital Id will be unsigned and will be base64 encoded.
+
+eyJzZXJpYWxObyI6IjE4MDExNjA5OTIiLCJkZXZpY2VQcm92aWRlciI6IlNZTkNCWVRFIiwiZGV2aWNlUHJvdmlkZXJJZCI6IlNZTkNCWVRFLk1DMDFBIiwibWFrZSI6Ik1DMDFBIiwibW9kZWwiOiJTTUlEQ0wiLCJkYXRlVGltZSI6IjIwMjAtMDEtMTNUMDc6MjA6NDIuMTk1WiIsInR5cGUiOiJGaW5nZXJwcmludCIsInN1YlR5cGUiOiJTaW5nbGUifQ
+
+ Decoded : 
+```JSON   
+{
+              "serialNo": "1801160992",
+              "deviceProvider": "SYNCBYTE",
+              "deviceProviderId": "SYNCBYTE.MC01A",
+              "make": "MC01A",
+              "model": "SMIDCL",
+              "dateTime": "2020-01-13T07:20:42.195Z",
+              "type": "Fingerprint",
+              "subType": "Single"
+   }
+   ```
+
+3) Signed Response : 
+Signed response from signature api 
+dkd3Mlo2TStDT2JpM1lHY2Q1OFNJRkJ6T0E5bFZ6dUFlZnN3NHhQZzEzWE42LzAvWVZ6Qm0yNnpmZXFPRXdmWHNKQUN4aC9QNExuM2RHcjhSR2diZjEvRXgwNktCOEhhbEM1VjhPMFh4VGxmK3ZSZFlJeTZhbFh0cS8rY0s0VjRSYUpHYjVDL2kweHdzMFF3bHh0UEo4cFIvbnVrb1d5dzNNTmRDSkNZaVlGSkxVUUpKbnhyaEtYR3dvM1ZlcVNkaEYrMStjS1ZpSzFWSlQ5OHFsMjFhTUp0MGd4Wko1Rzg5V0lSbi9yTnU1Slg1N0c0dnNya1JhN3JEUURsNDI5dEdkT3RYYVJYK3dOb0FESmI5V0psOFlLOW5hUFkyNExkZ3FkOXRydEw2VUoyaTc5ek1Qclk0cjhIQWFQaXlxc0REQmRPVFdhanN5VmhOODFuU0JCQ0tBPT0=
+
 
 ### Response codes
 200
