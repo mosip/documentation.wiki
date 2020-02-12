@@ -7,8 +7,6 @@ Documentation List:
 
 - [MOSIP Java Coding Standards](MOSIP-Java-coding-standards)
 
-- [MOSIP Best practices of Git](MOSIP---Best-practices-of-Git)
-
 - [Eclipse Markdown Editor](Eclipse-Markdown-Editor)
 
 - [Auth Implementation](Auth-Implementation)
