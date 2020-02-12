@@ -205,13 +205,3 @@ https://hackernoon.com/restful-api-designing-guidelines-the-best-practices-60e1d
 https://restfulapi.net/resource-naming/
 ```
 
-# Contact
-```
-Shravan Poorigali (shravan.poorigali@mindtree.com)
-
-Karthik Ramanan (Karthik.Ramanan@mindtree.com)
-
-Rudra Prasad Tripathy (Rudra.Tripathy@mindtree.com)
-
-John David (John.Panneerselvam@mindtree.com)
-```
