@@ -1,4 +1,12 @@
-## July 2019 to June 2020
+# MOSIP Roadmap
+As of Feb 2020
+
+The Roadmap consists of 5 bucket of features that we want to develope and contribute over the coming year: Functionality, Modularity, Testing, Security and Scale.
+
+## Functionality
+* Master Data sync: allow different installations to have their own master data, and sync is without code changes with the Registration Cient
+* Data Enrichment Rigidity: allow data input from existing functional ID systems for verification and / or updation. Currently this mechanism is very fluid, we would like it to be configuration driven with intervention at specific points in data processing in Registration Processor
+* Automated 
 
 **Seed Contribution**
 
