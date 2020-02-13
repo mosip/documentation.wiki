@@ -36,3 +36,24 @@
 
 ***
 
+#### Features/Enhancement request guidelines
+
+1. Check if the feature is already reported.
+
+1. Check if the feature is already fixed.
+
+1. If not, just go and file the feature request
+
+1. Template for filing new feature request
+
+> **What is the current limitation without the feature**
+
+> **Describe the feature request**
+
+> **What would the key benefits of this feature**
+
+> **Do you have any recommendations and solutions that are existing in the field**
+
+> **Any technology/solution recommendation would be highly appreciated**
+
+
