@@ -1,33 +1,42 @@
 ## Contributors Guide
-MOSIP is a community working towards a larger goal for global public good.  As a community members, you can contribute to one or more of the following
+
+### Where to begin ?
+* Read the [MOSIP Blue Book](https://www.mosip.io/uploads/resources/5c9e073f0668fMOSIP%20-%20Blue%20Book.pdf).  Gives you a good overview of foundational ID and MOSIP.
+* Sit back, relax and check this introductory [webinar](https://zoom.us/recording/play/GSWnvtI3wMIKD3Tig3MeuRgCGGUOz0CPTHo9dUVLL8oQIxyzahuytImAtBrntiZ9?continueMode=true) (1 hr).  A focused presentation on MOSIP with some Q&A.
+* Get to know the [Technology Stack](https://github.com/mosip/documentation/wiki/Technology-Stack)
+* Get to know the [MOSIP github repo structure](https://github.com/mosip)
+* If you do not have a github account, get one.
+* Deploy and try MOSIP using the [MOSIP deployer for developers](https://github.com/mosip/mosip-infra/tree/master/deployment/sandbox).  You need a laptop/desktop running a Linux OS (preferably Ubuntu) with about 8 GB RAM.
+
+That's it!  You have bootsrapped yourself into the world of MOSIP.  Welcome!
+
+***
+### What else could be done ?
+Well, there are many things that you could get involved with, like 
+
 * Requirements and design
      * Tell us about new requirements
      * Review design and architecture
 * Coding   
-	* Fix bugs
+	* Fix issues
 	* Review code
-	* Triagw and Report bugs
+	* Triage bugs
+        * Report bugs
 * Testing 
 	* Run tests on unstable builds
 	* Add tests
 	* Fix test scripts 
+        * Generate test data
 * Documentation
 	* Correct documentation
 	* Test documentation and report doc issues
 	* Fix doc issues
 	* Localize documents (French, Arabic, Spanish are most needed now!) 
 
-### Where to begin ?
-* Read the [MOSIP Blue Book](https://www.mosip.io/uploads/resources/5c9e073f0668fMOSIP%20-%20Blue%20Book.pdf)
-* Sit back, relax and check this introductory [webinar](https://zoom.us/recording/play/GSWnvtI3wMIKD3Tig3MeuRgCGGUOz0CPTHo9dUVLL8oQIxyzahuytImAtBrntiZ9?continueMode=true) (1 hr)
-* Get to know the [Technology Stack](https://github.com/mosip/documentation/wiki/Technology-Stack)
-* Get to know the [MOSIP github repo structure](https://github.com/mosip)
-* Deploy and try MOSIP using the [MOSIP deployer for developers](https://github.com/mosip/mosip-infra/tree/master/deployment/sandbox)
+### Did you find an issue?
+Great!  We would love to hear from you.  Submit it in our [issues repository](https://mosip.atlassian.net). Please see the [issue reporting guidelines](https://github.com/mosip/documentation/wiki/Issue-Reporting-Guideline).
 
-### Did you find a bug?
-Great!  We would love to hear from you.  Submit it in our [issues repository](#link). Please see the [issue reporting guidelines](#link).
-
-### Can you fix a bug?
+### Can you fix an issue?
 Very good!  Submit a pull request.
 See the [code submission guidelines](#Link)
 
@@ -35,10 +44,10 @@ See the [code submission guidelines](#Link)
 Don't worry!  Here are some [GOOD FIRST BUGS](#link) that you can try to work on. These are simple ones and wouldn't take long time to fix.  But they are great to start with.
 
 ### Did you find a missing feature or an enhancement?
-Hurray!  We love you.  You are certainly helping the community by making the docs better.  You can open an issue in our [Issues repository](#link) and outline the problem or improvement you have.  Please follow the [doc issue reporting guidlines](#link)
+Hurray!  We love you.  You certainly want to make MOSIP better.  You can open an issue in our [Issues repository](https://mosip.atlassian.net) outlining the problem or improvement you have.  Refer to [Feature reporting guidelines](https://github.com/mosip/documentation/wiki/Issue-Reporting-Guideline).
 
 ### Running and enhancing tests 
-For the quality gurus and the testing geeks!  Join the MOSIP testers group where you get to contribute towards  improving the quality of MOSIP releases making it stable and better adoptable.  
+For the quality gurus and the testing geeks!  Join the MOSIP testers group where you get to contribute towards  improving the quality of MOSIP releases making it stable and better adoptable.  Lots of material about [MOSIP functional test rig](https://github.com/mosip/mosip-functional-tests) such as building and running the test rig, documentation to modify code, test scripts, test data generation have been made available.
 
 ### Getting in touch!
 We are here to help you!
