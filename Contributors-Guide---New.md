@@ -37,8 +37,8 @@ Well, there are many things that you could get involved with, like
 Great!  We would love to hear from you.  Submit it in our [issues repository](https://mosip.atlassian.net). Please see the [issue reporting guidelines](https://github.com/mosip/documentation/wiki/Issue-Reporting-Guideline).
 
 ### Can you fix an issue?
-Very good!  Submit a pull request.
-See the [code submission guidelines](#Link)
+Very good!  Submit a pull request.  See the [code submission guidelines](https://github.com/mosip/documentation/wiki/mosip-github-workflow.md)
+It may be worthwhile peeking into the [MOSIP Developers Guide](https://github.com/mosip/documentation/wiki/Developer-Documentation).  Helps you with some guidelines and some nice inner details that may be useful while you fix the issues.
 
 ### Don't know which bug to fix?
 Don't worry!  Here are some [GOOD FIRST BUGS](#link) that you can try to work on. These are simple ones and wouldn't take long time to fix.  But they are great to start with.
