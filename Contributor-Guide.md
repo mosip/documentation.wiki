@@ -11,7 +11,7 @@
 That's it!  You have bootsrapped yourself into the world of MOSIP.  Welcome!
 
 ***
-### What else could be done ?
+### Areas of contribution ?
 Well, there are many things that you could get involved with, like 
 
 * Requirements and design
