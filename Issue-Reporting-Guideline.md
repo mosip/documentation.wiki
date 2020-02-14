@@ -33,6 +33,7 @@
 >**Additional context**
 >Add any other context about the problem here.
 
+Note:  Refer to the [Issues Workflow](https://github.com/mosip/documentation/wiki/Issues-Workflow) to understand the status flow from the time an issue is reported till it is resolved and closed
 
 ***
 
