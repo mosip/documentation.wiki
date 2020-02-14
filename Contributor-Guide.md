@@ -6,6 +6,8 @@
 * If you do not have a github account, get one.
 * Deploy and try MOSIP using the [MOSIP deployer for developers](https://github.com/mosip/mosip-infra/tree/master/deployment/sandbox).  You need a laptop/desktop running a Linux OS (preferably Ubuntu) with about 8 GB RAM.
 
+* The [code of conduct](https://github.com/mosip/documentation/wiki/code-of-conduct) some basic ethics that must while operating within the MOSIP community.  Make sure you read it completely.  If you have any queries/suggestions, direct them to info@mosip.io.
+
 That's it!  You have bootsrapped yourself into the world of MOSIP.  Welcome!
 
 ***
@@ -31,6 +33,7 @@ Well, there are many things that you could get involved with, like
 	* Fix doc issues
 	* Localize documents (French, Arabic, Spanish are most needed now!) 
 
+
 ### Did you find an issue?
 Great!  We would love to hear from you.  Submit it in our [issues repository](https://mosip.atlassian.net). Please see the [issue reporting guidelines](https://github.com/mosip/documentation/wiki/Issue-Reporting-Guideline).
 
@@ -47,8 +50,11 @@ Hurray!  We love you.  You certainly want to make MOSIP better.  You can open an
 ### Running and enhancing tests 
 For the quality gurus and the testing geeks!  Join the MOSIP testers group where you get to contribute towards  improving the quality of MOSIP releases making it stable and better adoptable.  Lots of material about [MOSIP functional test rig](https://github.com/mosip/mosip-functional-tests) such as building and running the test rig, documentation to modify code, test scripts, test data generation have been made available.
 
+***
+
 ### Getting in touch!
 We are here to help you!
+
 
 Join the [developer mailing list](https://groups.io/g/mosip-dev)
 
