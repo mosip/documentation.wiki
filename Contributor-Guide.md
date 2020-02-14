@@ -21,12 +21,12 @@ Well, there are many things that you could get involved with, like
 	* Fix issues
 	* Review code
 	* Triage bugs
-        * Report bugs
+   * Report bugs
 * Testing 
 	* Run tests on unstable builds
 	* Add tests
 	* Fix test scripts 
-        * Generate test data
+   * Generate test data
 * Documentation
 	* Correct documentation
 	* Test documentation and report doc issues
