@@ -321,7 +321,6 @@ mosip.batch.token.authmanager.password=<pre-registration-client-secret>
 token.request.clientId=<registration-processor-client-id>
 token.request.secretKey=<registration-processor-client-secret>
 token.request.appid=<registration-processor-appid>
-PASSWORDBASEDTOKENAPI=${mosip.base.url}/v1/authmanager/authenticate/useridPwd
 KEYBASEDTOKENAPI=${mosip.base.url}/v1/authmanager/authenticate/clientidsecretkey
 TOKENVALIDATE=${mosip.base.url}/v1/authmanager/authorize/admin/validateToken
 ```
@@ -340,3 +339,12 @@ auth-token-generator.rest.appId=ida
 AUTH_CLIENT_ID=<registration-client-id>
 AUTH_SECRET_KEY=<registration-client-secret>
 ```
+
+***Resident***
+```
+#Token generation app id
+resident.clientId=<resident-client-id>
+resident.secretKey=<resident-client-secret>
+KERNELAUTHMANAGER=${mosip.base.url}/v1/authmanager/authenticate/clientidsecretkey
+```
+
