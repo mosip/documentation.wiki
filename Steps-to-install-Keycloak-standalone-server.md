@@ -246,7 +246,7 @@ email : user-attribute-ldap-mapper
 Auth => AUTH
  ```
  **Updation of Configuration for Keycloak**
-
+ ****Kernel****
 ```
 mosip.keycloak.base-url=https://mosipkeycloak.southindia.cloudapp.azure.com
 mosip.kernel.realm-id=<Mosip realm id> (EX mosip)
@@ -289,5 +289,16 @@ mosip.keycloak.admin.user.id=<admin user name>
 
 #first user we create when we started keycloak
 mosip.keycloak.admin.secret.key=<admin user password>
+
+mosip.kernel.auth.app.id=<Auth App id>(same as client id)
+mosip.kernel.auth.client.id=<Auth Client id>
+mosip.kernel.auth.secret.key=<Auth Secret id>
+
+mosip.kernel.ida.app.id=<Ida App id>(same as client id)
+mosip.kernel.ida.client.id=<Ida Client id>
+mosip.kernel.ida.secret.key=<Ida Secret id>
 ```
+ ****Pre-Registration****
+ 
+ 
  
