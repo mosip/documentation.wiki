@@ -322,8 +322,11 @@ token.request.secretKey=<registration-processor-client-secret>
 
 ***IDA***
 ```
-mosip.ida.auth.clientId=<ida-registration-processor-client-id>
-mosip.ida.auth.secretKey=<ida-registration-processor-client-id>
+auth-token-generator.rest.uri=${mosip.base.url}/v1/authmanager/authenticate/clientidsecretkey
+auth-token-validator.rest.uri=${mosip.base.url}/v1/authmanager/authorize/validateToken
+auth-token-generator.rest.clientId=<ida-client-id>
+auth-token-generator.rest.secretKey=<ida-secret-key>
+auth-token-generator.rest.appId=ida
 ```
 
 ***Registration-client***
