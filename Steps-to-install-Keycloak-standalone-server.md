@@ -248,7 +248,7 @@ Auth => AUTH
  **Updation of Configuration for Keycloak**
  ****Kernel****
 ```
-mosip.keycloak.base-url=https://mosipkeycloak.southindia.cloudapp.azure.com
+mosip.keycloak.base-url=https://<keycloak.domain>
 mosip.kernel.realm-id=<Mosip realm id> (EX mosip)
 mosip.kernel.open-id-url=${mosip.keycloak.base-url}/auth/realms/{realmId}/protocol/openid-connect/
 mosip.kernel.base-url=${mosip.keycloak.base-url}/auth/realms/{realmId}
