@@ -248,6 +248,12 @@ Auth => AUTH
  **Updation of Configuration for Keycloak**
 
  **Note : <> is for variable properties with this sign need to be updated**
+
+****Global Config****
+```
+auth.server.validate.url=${mosip.base.url}/v1/authmanager/authorize/admin/validateToken
+auth.server.admin.validate.url=${mosip.base.url}/v1/authmanager/authorize/admin/validateToken
+```
  
  ****Kernel****
 ```
@@ -308,12 +314,6 @@ clientId=<pre-registration client id>
 secretKey=<pre-registration-secret>
 mosip.batch.token.authmanager.userName=<pre-registration client id>
 mosip.batch.token.authmanager.password=<pre-registration-client-secret>
-```
-
- ****Registration-processor****
-```
-token.request.clientId=registration-processor-client-id
-token.request.secretKey=<registration-processor-client-secret>
 ```
 
  ****Registration-processor****
