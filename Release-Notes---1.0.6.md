@@ -13,6 +13,7 @@
 - [Known Issues](#known-issues-)
 - [Support Process (To Be Determined)](#support-process-to-be-determined-)
 - [List Of Acronyms](#list-of-acronyms-)
+- [Highlights](#highlights)
 ## Scope [**[↑]**](#table-of-contents)
 
 Version **1.0.6** of MOSIP Platform is a feature and stability release.
@@ -125,6 +126,7 @@ Process to be followed for support required, escalation matrix, etc.
 ## List Of Acronyms [**[↑]**](#table-of-contents)
 [**Refer to List Of Acronyms**](Platform-Documentation#12-list-of-acronyms)
 
+## Highlights
 
 
 
