@@ -246,6 +246,7 @@ email : user-attribute-ldap-mapper
 Auth => AUTH
  ```
  **Updation of Configuration for Keycloak**
+ 
  ****Kernel****
 ```
 mosip.keycloak.base-url=https://<keycloak.domain>
@@ -298,7 +299,35 @@ mosip.kernel.ida.app.id=<Ida App id>(same as client id)
 mosip.kernel.ida.client.id=<Ida Client id>
 mosip.kernel.ida.secret.key=<Ida Secret id>
 ```
+
  ****Pre-Registration****
- 
- 
- 
+```
+clientId=<pre-registration client id>
+secretKey=<pre-registration-secret>
+mosip.batch.token.authmanager.userName=<pre-registration client id>
+mosip.batch.token.authmanager.password=<pre-registration-client-secret>
+```
+
+ ****Registration-processor****
+```
+token.request.clientId=registration-processor-client-id
+token.request.secretKey=<registration-processor-client-secret>
+```
+
+ ****Registration-processor****
+```
+token.request.clientId=<registration-processor-client-id>
+token.request.secretKey=<registration-processor-client-secret>
+```
+
+***IDA***
+```
+mosip.ida.auth.clientId=<ida-registration-processor-client-id>
+mosip.ida.auth.secretKey=<ida-registration-processor-client-id>
+```
+
+***Registration-client***
+```
+AUTH_CLIENT_ID=<registration-client-id>
+AUTH_SECRET_KEY=<registration-client-secret>
+```
