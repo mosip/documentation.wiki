@@ -246,6 +246,8 @@ email : user-attribute-ldap-mapper
 Auth => AUTH
  ```
  **Updation of Configuration for Keycloak**
+
+ **Note : <> is for variable properties with this sign need to be updated**
  
  ****Kernel****
 ```
@@ -318,12 +320,18 @@ token.request.secretKey=<registration-processor-client-secret>
 ```
 token.request.clientId=<registration-processor-client-id>
 token.request.secretKey=<registration-processor-client-secret>
+token.request.appid=<registration-processor-appid>
+token.request.username=<registration-processor-appid>
+token.request.password=<registration-processor-password>
+PASSWORDBASEDTOKENAPI=${mosip.base.url}/v1/authmanager/authenticate/useridPwd
+KEYBASEDTOKENAPI=${mosip.base.url}/v1/authmanager/authenticate/clientidsecretkey
+TOKENVALIDATE=${mosip.base.url}/v1/authmanager/authorize/admin/validateToken
 ```
 
 ***IDA***
 ```
 auth-token-generator.rest.uri=${mosip.base.url}/v1/authmanager/authenticate/clientidsecretkey
-auth-token-validator.rest.uri=${mosip.base.url}/v1/authmanager/authorize/validateToken
+auth-token-validator.rest.uri=${mosip.base.url}/v1/authmanager/authorize/admin/validateToken
 auth-token-generator.rest.clientId=<ida-client-id>
 auth-token-generator.rest.secretKey=<ida-secret-key>
 auth-token-generator.rest.appId=ida
