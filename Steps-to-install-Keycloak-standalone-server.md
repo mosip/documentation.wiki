@@ -245,9 +245,9 @@ email : user-attribute-ldap-mapper
                      INDIVIDUAL
 Auth => AUTH
  ```
- 
+ **Updation of Configuration for Keycloak**
 
-
+```
 mosip.keycloak.base-url=https://mosipkeycloak.southindia.cloudapp.azure.com
 mosip.kernel.realm-id=<Mosip realm id> (EX mosip)
 mosip.kernel.open-id-url=${mosip.keycloak.base-url}/auth/realms/{realmId}/protocol/openid-connect/
@@ -271,10 +271,11 @@ mosip.admin.redirecturi=${mosip.authmanager.base-url}/login-redirect/
 mosip.admin_realm_id=<Mosip realm id> (EX mosip)
 
 mosip.master.realm-id=master
-Go to Mosip realm -> Go to Roles -> select INDIVIDUAL ROLE you will find hyperlink  in tab will have a id after roles-> /realms/mosip/roles/[e3bb3344-6445-4f6f-9e33-d5ec0d231327]
-mosip.admin.individual_role_id=<role if of individual>
-mosip.admin.pre-reg_user_password=mosip
 
+#Go to Mosip realm -> Go to Roles -> select INDIVIDUAL ROLE you will find hyperlink  in tab will have a id after roles-> /realms/mosip/roles/[e3bb3344-6445-4f6f-9e33-d5ec0d231327]
+mosip.admin.individual_role_id=<role if of individual>
+
+mosip.admin.pre-reg_user_password=mosip
 db_3_DS.keycloak.ipaddress=<keycloak db url>
 db_3_DS.keycloak.port=<keycloak db port>
 db_3_DS.keycloak.username=<keycloak db username>
@@ -282,9 +283,11 @@ db_3_DS.keycloak.password=<keycloak db password>
 db_3_DS.keycloak.driverClassName=<keycloak db driver class name>
 
 mosip.keycloak.admin.client.id=admin-cli
+
 #first user we create when we started keycloak
 mosip.keycloak.admin.user.id=<admin user name>
+
 #first user we create when we started keycloak
 mosip.keycloak.admin.secret.key=<admin user password>
-
+```
  
