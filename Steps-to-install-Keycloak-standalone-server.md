@@ -299,11 +299,10 @@ mosip.keycloak.admin.user.id=<admin user name>
 #first user we create when we started keycloak
 mosip.keycloak.admin.secret.key=<admin user password>
 
-mosip.kernel.auth.app.id=<Auth App id>(same as client id)
+
 mosip.kernel.auth.client.id=<Auth Client id>
 mosip.kernel.auth.secret.key=<Auth Secret id>
 
-mosip.kernel.ida.app.id=<Ida App id>(same as client id)
 mosip.kernel.ida.client.id=<Ida Client id>
 mosip.kernel.ida.secret.key=<Ida Secret id>
 ```
@@ -320,7 +319,6 @@ mosip.batch.token.authmanager.password=<pre-registration-client-secret>
 ```
 token.request.clientId=<registration-processor-client-id>
 token.request.secretKey=<registration-processor-client-secret>
-token.request.appid=<registration-processor-appid>
 KEYBASEDTOKENAPI=${mosip.base.url}/v1/authmanager/authenticate/clientidsecretkey
 TOKENVALIDATE=${mosip.base.url}/v1/authmanager/authorize/admin/validateToken
 ```
