@@ -271,7 +271,7 @@ mosip.admin.redirecturi=${mosip.authmanager.base-url}/login-redirect/
 mosip.admin_realm_id=<Mosip realm id> (EX mosip)
 
 mosip.master.realm-id=master
-# Go to Mosip realm -> Go to Roles -> select INDIVIDUAL ROLE you will find hyperlink  in tab will have a id after roles-> /realms/mosip/roles/[**e3bb3344-6445-4f6f-9e33-d5ec0d231327**]
+# Go to Mosip realm -> Go to Roles -> select INDIVIDUAL ROLE you will find hyperlink  in tab will have a id after roles-> /realms/mosip/roles/[e3bb3344-6445-4f6f-9e33-d5ec0d231327]
 mosip.admin.individual_role_id=<role if of individual>
 mosip.admin.pre-reg_user_password=mosip
 
