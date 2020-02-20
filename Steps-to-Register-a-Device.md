@@ -18,4 +18,5 @@ https://github.com/mosip/documentation/wiki/Device-APIs#post-devicespecification
 3. Create Device - if data of these devices are not available in device_master, use this api and add the device specification to device_master table.
 https://github.com/mosip/documentation/wiki/Device-APIs#post-devices
 
-4. 
+4. Map Center to Device - Once data of these devices are available in device_master, use this api to map center to device
+https://github.com/mosip/documentation/wiki/Registration-Center-APIs#registration-center-device-api
