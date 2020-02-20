@@ -15,6 +15,7 @@ This service creates a service provider. The history is persisted
 
 ### Resource URL
 ### `POST /deviceprovider`
+`https://mosip.io/v1/masterdata/deviceprovider`
 
 ### Resource details
 
@@ -977,6 +978,8 @@ This service will create the MDS which are used in the MOSIP platform.
 
 ### Resource URL
 ### `POST /mosipdeviceservice`
+
+`https://qa.mosip.io/v1/masterdata/mosipdeviceservice`
 
 ### Resource details
 
