@@ -19,4 +19,5 @@ https://github.com/mosip/documentation/wiki/Device-APIs#post-devicespecification
 https://github.com/mosip/documentation/wiki/Device-APIs#post-devices
 
 4. Map Center to Device - Once data of these devices are available in device_master, use this api to map center to device
+
 https://github.com/mosip/documentation/wiki/Registration-Center-APIs#registration-center-device-api
