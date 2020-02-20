@@ -36,7 +36,7 @@ Please find the steps to create primary/secondary languages
 https://github.com/mosip/mosip-docs/wiki/Registration-Center-APIs#createupdate-api
 
 ### Resource URL
-### `POST /devices`
+### `https://mosip.io/v1/masterdata/devices`
 
 ### Resource details
 
