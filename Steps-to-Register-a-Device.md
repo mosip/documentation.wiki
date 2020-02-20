@@ -4,9 +4,10 @@ Register device steps for the devices :
 3. Camera
 
 Pre-Requisite :
-Connect the devices to the computer and register them using the otp.
+Devices need to be registered in the computer using client application and otp for registering the devices.
 
-Using the MosipClient.exe application get the Device Specification info. without this info it is not possible to register the devices using the following steps:
+Using the MosipClient.exe application get the Device Specification info. without this specification info it is not possible to register the devices, once the Device Specification info is there use the following steps to register the devices into MOSIP system :
+
 1) Open MosipClient.exe and click on the device info -> you would get all the required info of the devices: Fingerprint Slap scanner, IRIS, Camera for registration : 
 
 ![device-register1](_images/register_devices/devicedetails.jpg)
