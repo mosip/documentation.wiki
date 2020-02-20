@@ -15,9 +15,11 @@ Using the MosipClient.exe application get the Device Specification info. without
 2. Create Device Specification - if data of these devices are not available in device_spec table, use this api and add the device specification to device_spec table.
 https://github.com/mosip/documentation/wiki/Device-APIs#post-devicespecifications
 
-3. Create Device - if data of these devices are not available in device_master, use this api and add the device specification to device_master table.
+3. Create Device - if data of these devices are not available in device_master table, use this api and add the device specification to device_master table.
 https://github.com/mosip/documentation/wiki/Device-APIs#post-devices
 
 4. Map Center to Device - Once data of these devices are available in device_master, use this api to map center to device
-
 https://github.com/mosip/documentation/wiki/Registration-Center-APIs#registration-center-device-api
+
+5. Create Device Provider - if data of the device provider is not available in device_provider table, use this api and add the device provider details to device_provider table.
+https://github.com/mosip/documentation/wiki/Device-Management#post-deviceprovider
