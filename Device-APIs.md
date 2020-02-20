@@ -49,6 +49,7 @@ Requires Authentication | Yes
 Name | Required | Description | Default Value | Example
 -----|----------|-------------|---------------|--------
 id|Yes|Id of the device| | 
+macAddress|Yes|Mac Address of the device| | 
 name|Yes|Name of the device| | 
 deviceSpecId|Yes|Device specification Id of the device| | 
 serialNum|Yes|Serial number of the device| | 
