@@ -198,6 +198,7 @@ From keycloak bin directory run
  2.  Create clients for every module.(ida,pre-registration,registration-processor,registration-client,auth,resident,mosip-client)
  3. Enable Authorization and Service Account for every Client and provide valid redirect uri. These clients will be used by all modules to get client tokens.
 
+  
  ![client service account](_images/kernel/keyclock/clients.jpg)
  
 **Configure User Federation**
