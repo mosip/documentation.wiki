@@ -209,11 +209,12 @@ For this Example we will be configuring LDAP as user federation
  3. Make Edit Mode Writable.
  4. Configure field based on your LDAP(There are many vendors for ldap you can connect to any ldap vendor based on configurations)
  5. Go to Mappers and Create mappers for each field you want keycloak to take from LDAP
- ```
+
 ![User Federation A](_images/kernel/keyclock/userfed.png)
 
 ![User Federation B](_images/kernel/keyclock/userfed1.png)
-
+ 
+```
  isActive : user-attribute-ldap-mapper
 
 username : user-attribute-ldap-mapper
