@@ -199,7 +199,7 @@ From keycloak bin directory run
  3. Enable Authorization and Service Account for every Client and provide valid redirect uri. These clients will be used by all modules to get client tokens.
 
   
- ![client service account](_images/kernel/keyclock/clients.jpg)
+ ![Client_Service_Account](_images/kernel/keycloak/clients.jpg)
  
 **Configure User Federation**
 For this Example we will be configuring LDAP as user federation
@@ -210,9 +210,9 @@ For this Example we will be configuring LDAP as user federation
  4. Configure field based on your LDAP(There are many vendors for ldap you can connect to any ldap vendor based on configurations)
  5. Go to Mappers and Create mappers for each field you want keycloak to take from LDAP
 
-![User Federation A](_images/kernel/keyclock/userfed.png)
+![User_Federation_A](_images/kernel/keyclock/userfed.png)
 
-![User Federation B](_images/kernel/keyclock/userfed1.png)
+![User_Federation_B](_images/kernel/keyclock/userfed1.png)
  
 ```
  isActive : user-attribute-ldap-mapper
@@ -237,7 +237,7 @@ first name : user-attribute-ldap-mapper
 
 email : user-attribute-ldap-mapper
  ```
-![role mapper](_images/kernel/keyclock/rolemapper.png)
+![Role_Mapper](_images/kernel/keyclock/rolemapper.png)
 
  6. Sync Users and Roles from LDAP .
  7. Create INDIVIDUAL, RESIDENT Role from Keycloak in Realm Roles
