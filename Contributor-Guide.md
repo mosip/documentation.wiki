@@ -4,8 +4,7 @@
 * Get to know the [Technology Stack](https://github.com/mosip/documentation/wiki/Technology-Stack)
 * Get to know the [MOSIP github repo structure](https://github.com/mosip)
 * If you do not have a github account, get one.
-* Deploy and try MOSIP using the [MOSIP deployer for developers](https://github.com/mosip/mosip-infra/tree/master/deployment/sandbox).  You need a laptop/desktop running a Linux OS (preferably Ubuntu) with about 8 GB RAM.
-
+* Deploy and try MOSIP using the [MOSIP deployer for developers](https://github.com/mosip/mosip-infra/tree/master/deployment/sandbox).
 * The [code of conduct](https://github.com/mosip/documentation/wiki/code-of-conduct) some basic ethics that must while operating within the MOSIP community.  Make sure you read it completely.  If you have any queries/suggestions, direct them to info@mosip.io.
 
 That's it!  You have bootsrapped yourself into the world of MOSIP.  Welcome!
