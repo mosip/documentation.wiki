@@ -489,16 +489,19 @@ deviceId|yes|This is the id of the device|-NA|-NA-
 foundationalTrustProviderId|no|This is the id of the foundational trust provider|-NA|-NA-
 purpose|yes|This is the purpose of the device|-NA|-AUTH or REGISTRATION
 
+If purpose is AUTH , we are generation the autogenerating the code.
+If purpose is REGISTRATION, device id will be populated as device code.
+
 Device Info : 
 
 ### Parameters
 Name | Required | Description | Default Value | Example
 -----|----------|-------------|---------------|--------
 certificationLevel|yes|This is the certification level of the device|-NA|-NA-
-deviceSubId|yes|This is the sub type id of the device|-NA|-NA-
+deviceSubId|yes|This is the sub type id of the device|-NA|1,2,3
 firmware|yes|This is the firmware of the device|-NA|-NA-
 timestamp|yes|This is the timestamp of the record|-NA|-NA-
-expiryDate|no|This is the expiry date of the device|-NA|-NA-
+expiryDate|no|This is the expiry date of the device|current timestamp|-NA-
 
 
 Digital Id will be encoded , Please find the decoded json : 
