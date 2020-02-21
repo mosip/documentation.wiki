@@ -1,133 +1,72 @@
-### 1. Fork the MOSIP repository
+### Setup
+1. Fork MOSIP repository of interenst from 
+    https://github.com/mosip/
 
- a. Choose any of the following respositories for which you wish to contribute, 
+1. Clone the fork to your local machine. Example: 
+    ```
+    $ git clone https://github.com/<your_github_id>/commons.git
+    $ cd commons
 
-	https://github.com/mosip/commons
+1. Set upstream project as the original from where you forked: 
+    ```
+    $ cd commons
+    $ git remote add upstream https://github.com/mosip/commons.git
+    ```
 
-	https://github.com/mosip/pre-registration
+1. Make sure you never directly push to upstream:
+    ```
+    $ git remote set-url --push upstream no_push
+    ```
+1. Make sure you don't pull from the origin (don't use `git pull`):
+    ```
+    $ git config branch.autoSetupRebase always
+    ```
+1. Confirm the origin and upstream with: 
+    ```
+    git remote -v
+    ```
+### Code changes
 
-	https://github.com/mosip/id-authentication
+1. First, update your master with the latest changes from the community.
+    ```
+    git fetch upstream
+    git checkout master
+    git rebase upstream/master
+    ```
 
-	https://github.com/mosip/admin-services
+1. Create a new issue in [MOSIP Jira](https://mosip.atlassian.net/)
 
-	https://github.com/mosip/mosip-functional-tests
+1. Create a branch to work on your changes. Example: 
 
-	https://github.com/mosip/documentation
+    ```
+    git checkout -b <issue-id> 
+    ```
 
- b. From the github website in the browser, click the Fork button on the right top of the page, to fork MOSIP repository
+1. Keeping your branch synced with upstream:
 
-### 2. Clone the fork to local machine
- - Go to github website in browser and switch to forked repository. Click the button "Clone or download" from the top right area. Copy the clone URL. 
- - Create your directory and clone the repository for which you wish to contribute. For example, if you wish to contribute to "https://github.com/mosip/commons" repository, execute the following command. 
+    ```
+    git fetch upstream
+    git rebase upstream/master
+    ```
 
-```sh
-git clone https://github.com/mosip/commons.git
-cd commons
-git remote add upstream https://github.com/mosip/commons.git
-```
-NOTE: 
- - You are cloning the forked repository in the above step. 
- - You are adding the upstream of the main git repository. 
+1. Once you are done with the work, commit your changes:
+    ```
+    git commit -m "[issue-id] <meaningful commit message>.." 
+    ```
+    Note that specifying issue-id above tags the commit with Jira.
 
-Go inside the newly created cloned folder and execute the following, 
+    Example:
+    ```
+    git commit -m "[MOS-2346] Adding new upload feature in Pre registration module for POA documents"
+    ```
 
-#### Never push to upstream master
- - IMPORTANT: Make sure that you never push to upstream master
- 
-```sh
-git remote set-url --push upstream no_push
-```
+1. Push to origin your branch
+    ```
+    git push -u origin <issue-id>
+    ```
 
-#### Confirm that your remotes make sense:
-```sh
-git remote -v
-```
-
-### 3. Creating your feature branch to work on
-
- - Naming conventions for the branch is a must. 
-
-a. First, update your master with the latest changes from the community.
-
-```sh
-git fetch upstream
-git checkout master
-git rebase upstream/master
-```
-
-b. Create your own feature branch, in case, if you want to add a feature. 
-
-```sh
-git checkout -b feature/${JIRA_ID}
-```
-
-c. Create your own issue branch, in case, if you want are working in a bug fix. 
-
-```sh
-git checkout -b bug/${JIRA_ID}
-```
-
-### 4. Keeping your branch synced
-
-```sh
-# While on your feature branch
-git fetch upstream
-git rebase upstream/master
-```
-
-DON'Ts: 
- - Don't use `git pull` command. 
- - Execute the following command to ensure that you don't use the pull command. 
- - `git config branch.autoSetupRebase always`
-
- 
-### 5. Commit
- - Once you are done with the work, commit your changes using the following command, 
-
-```sh
-git commit -m "${JIRA_ID}_${your_meaningful_commit_message}
-```
-
-For example, 
-
-```sh
-git commit -m "MOS-2346_Adding new upload feature in Pre registration module for POA documents"
-```
-
-DOs:
- - Start your comment with JIRA id, followed by an underscore '_' and then your comments. If the JIRA ID and the underscore is not there, your pull request will be rejected. 
- - Give meaningful comments.
-
-### 6. Push
- - you can push your branch to remote, in case of, 
-	 - Whenever you are done with the work or issue, 
-	 - Or in case, if you want to back up your on the remote repository
- - Use the following command to push the feature branch, 
-
-```sh
-git push -f ${your_remote_name} feature_branch
-```
-
-For example, 
-```sh
-git push -f origin feature/${JIRA_ID}
-```
-
-### 7. Pull request
-When the feature or issue is completed, the contributor have to raise a pull request for the change to be merged to the MOSIP. Following are the DOs and DONTs
-
-#### Checklist before your submit a pull request
- - In case of code contribution, ensure that your code completely builds with the necessary checklists as mentioned in the [Developer's Handbook](https://github.com/mosip/documentation/wiki/Developer-Documentation) such as Coding standards, Quality metrics, Documentation standards etc., 
- - If any of the items in the checklist is not covered, your pull request will be rejected. 
-
-#### Get your code reviewed
- - Following are the steps to raise a pull request, 
-	1. Visit your fork in the URL, `https://github.com/${user}/${repo-name}`. For example, `https://github.com/kumarps/commons`
-	2. Switch to your branch
-	2. Click the `Pull Request` button.
-
-#### Reviewer reviews the code
- - Finally the pull request is reviewed by the reviewer and the code is merged to MOSIP. Reviewers please refer, [Pull Request test](pull-request-test.md)
- 
-### 8. Squash and merge
-Once the reviewer is OK with the code, the feature is "Squash and merged" to the master branch. 
+1. Create a pull request
+    1. Before creating a pull request ensure that your code builds and follows coding guidelines.
+    1. On Github page of your forked repo (example: `https://github.com/<your_github_id>/common`) select your branch (example: issue-id) and create a new pull request.
+	
+1. The pull request shall be reviewed by reviewers.
