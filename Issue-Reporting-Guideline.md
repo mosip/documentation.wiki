@@ -33,7 +33,7 @@
 >**Additional context**
 >Add any other context about the problem here.
 
-####Issues Workflow
+#### Issues Workflow
 Status flow from the time an issue is reported till it is resolved and closed.
 
 ![https://github.com/mosip/documentation/blob/master/site/_images/issueworflow.png](https://github.com/mosip/documentation/blob/master/site/_images/issueworflow.png)
