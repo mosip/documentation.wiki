@@ -10,3 +10,11 @@ MOSIP provides the following basic functions:
 * generate a Unique Identity Number (UIN)
 * authenticate an individual's identity where required to provide access to services such as healthcare, education, social security etc. 
 
+The key objectives of the MOSIP Platform are to
+
+* provide the basic framework to create a fully functional identity system
+* provide the flexibility for a country to choose the features from the basic framework according to their requirements
+* maintain the privacy, security and confidentiality of an individual's data
+* provide a scalable and accessible solution to cater to a wide range of population (a few thousands to tens of millions)
+
+
