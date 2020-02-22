@@ -36,7 +36,7 @@ Please find the steps to create primary/secondary languages
 https://github.com/mosip/mosip-docs/wiki/Registration-Center-APIs#createupdate-api
 
 ### Resource URL
-### `POST /devices`
+### `https://mosip.io/v1/masterdata/devices`
 
 ### Resource details
 
@@ -49,6 +49,7 @@ Requires Authentication | Yes
 Name | Required | Description | Default Value | Example
 -----|----------|-------------|---------------|--------
 id|Yes|Id of the device| | 
+macAddress|Yes|Mac Address of the device| | 
 name|Yes|Name of the device| | 
 deviceSpecId|Yes|Device specification Id of the device| | 
 serialNum|Yes|Serial number of the device| | 
@@ -518,7 +519,7 @@ KER-MSD-054 |  Error occurred while fetching Device Type details | Fetch Issue
 This service will create a Device Specification which are used in the MOSIP platform. 
 
 ### Resource URL
-### `POST /devicespecifications`
+### `https://mosip.io/v1/masterdata/devicespecifications`
 
 ### Resource details
 
@@ -534,30 +535,30 @@ id|Yes|ID of the Device Specification| |
 name|Yes|Name of the Device Specification| | 
 brand|Yes|Brand of the Device specification| | 
 model|Yes|Model of the Device specification| | 
-dtyp_code|Yes|device type code of the Device specification| | 
-min_driver_ver|Yes|Minimum driver version required for the Device specification| | 
-descr|Yes|Description of the Device specification| | 
-lang_code|Yes|Language of the Device specification| | 
-is_active|Yes|Is the Device Specification active| | 
+deviceTypeCode|Yes|device type code of the Device specification| | 
+minDriverversion|Yes|Minimum driver version required for the Device specification| | 
+description|Yes|Description of the Device specification| | 
+langCode|Yes|Language of the Device specification| | 
+isActive|Yes|Is the Device Specification active| | 
 
 ### Example Request
 ```JSON
 {
   "id": "string",
-  "version": "string",
   "metadata": {},
-  "requesttime": "yyyy-MM-dd'T'HH:mm:ss.SSS'Z'",
   "request": {
     "brand": "string",
     "description": "string",
-    "id": "string",
+    "deviceTypeCode": "string",
+    "id": "added",
     "isActive": true,
     "langCode": "string",
-    "DeviceTypeCode": "string",
     "minDriverversion": "string",
     "model": "string",
     "name": "string"
-  }
+  },
+  "requesttime": "2018-12-10T06:12:52.994Z",
+  "version": "string"
 }
 ```
 ### Example Response

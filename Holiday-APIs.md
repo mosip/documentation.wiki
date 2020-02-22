@@ -1,11 +1,6 @@
 This section details about the service APIs for the Holidays 
 
-
-* [Holidays Master API](#Holidays-master-api)
-
-
 # Holidays Master API
-
 * [GET /holidays](#get-holidays)
 * [POST /holidays](#post-holidays)
 * [PUT /holidays](#put-holidays)

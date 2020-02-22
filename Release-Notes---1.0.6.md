@@ -13,6 +13,7 @@
 - [Known Issues](#known-issues-)
 - [Support Process (To Be Determined)](#support-process-to-be-determined-)
 - [List Of Acronyms](#list-of-acronyms-)
+- [Highlights](#highlights)
 ## Scope [**[↑]**](#table-of-contents)
 
 Version **1.0.6** of MOSIP Platform is a feature and stability release.
@@ -49,7 +50,7 @@ MOSIP Platform can be configured to be used for Real Biometrics.  [Guide to conf
 |Camera|	Logitech / Default windows camera|
 |Scanner|	Canon lide 120|
 |GPS|	GlobalSat BU-353-S4|
-|Biometrics standard|	CBEFF format (Version - 0.9.0)|
+|Biometrics standard|	CBEFF format (Version - 2.0)|
 |MOSIP Device Service (MDS)|	Version - 0.9.1|
 |SMS gateway|	MSG91, Infobip|
 |Registration Client – face capture |	OpenImaj - This is licensed for demo purpose only|
@@ -125,6 +126,7 @@ Process to be followed for support required, escalation matrix, etc.
 ## List Of Acronyms [**[↑]**](#table-of-contents)
 [**Refer to List Of Acronyms**](Platform-Documentation#12-list-of-acronyms)
 
+## Highlights
 
 
 

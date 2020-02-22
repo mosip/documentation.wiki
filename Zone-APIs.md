@@ -1,9 +1,5 @@
 This section details about the service APIs for the Zones
 
-
-* [Zone Master API](#Zone-master-api)
-
-
 # Zone Master API
 
 * [GET /zones/hierarchy/{langCode}](#get-zoneshierarchylangcode)
