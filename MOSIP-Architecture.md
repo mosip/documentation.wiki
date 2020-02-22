@@ -1,13 +1,14 @@
-* [Architecture Principles](Architecture-Principles)
+## Architecture Principles
+[Architecture Principles](Architecture-Principles)
 
-* Modules
+## Modules
 ![](_images/arch_diagrams/MOSIP_modules.png)
 
-* Functional Architecture
+## Functional Architecture
 ![](_images/arch_diagrams/MOSIP_functional_architecture.png)
 
-* Logical Architecture
+## Logical Architecture
 
-* Data Architecture
+## Data Architecture
 
 * Design choices
