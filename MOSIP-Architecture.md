@@ -8,6 +8,7 @@
 ![](_images/arch_diagrams/MOSIP_functional_architecture.png)
 
 ## Logical Architecture
+![](_images/arch_diagrams/MOSIP_logical_architecture_v0.1.png)
 
 ## Data Architecture
 
