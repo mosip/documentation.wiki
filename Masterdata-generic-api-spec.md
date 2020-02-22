@@ -1,5 +1,3 @@
-* [Search](#search)
-
 
 # Search
 
@@ -34,30 +32,29 @@ type|Yes|This is the data type of the filter.| -NA- | string
 #### Example Request
 ```JSON
 {
-	"id": "mosip.admin.masterdata.fetch",
-	"version":"1.0",	
-	"requesttime":"2007-12-03T10:15:30Z",
-	"request": {
-		"entity": "machines",
-		"conditionandoperators":[
-			{
-				"order":1,
-				"column_name":"machinename",
-				"operator":"EQUALS",
-				"column_value":"DYJD7252",
-				"type":"string"
-			},
-			{
-				"order":2,
-				"column_name":"is_active",
-				"operator":"EQUALS",
-				"column_value":"false"
-				"type":"boolean"
-			}
-		],
-		"operator" : "AND"
-		
-	}
+    "id": "mosip.admin.masterdata.fetch",
+    "version":"1.0",
+    "requesttime":"2007-12-03T10:15:30Z",
+    "request": {
+        "entity": "machines",
+        "conditionandoperators":[
+            {   
+                "order":1,
+                "column_name":"machinename",
+                "operator":"EQUALS",
+                "column_value":"DYJD7252",
+                "type":"string"
+            },
+            {   
+                "order":2,
+                "column_name":"is_active",
+                "operator":"EQUALS",
+                "column_value":"false"
+                "type":"boolean"
+            }
+        ],
+        "operator" : "AND"
+    }
 }
 ```
 #### Example Response
@@ -67,57 +64,54 @@ Success Response
 ```
 JSON:
 {
-	"id": "mosip.admin.masterdata.fetch",
-	"ver": "1.0",
-	"responsetime": "2007-12-03T10:15:30Z",
-	"response": {
-		"machines": [
-			{
-				"machineid":"string",
-				"machinename":"string",
-				"macid":"string",
-				"serialnumber":"string",
-				"isactive":"string"
-			}
-		]
-	}
+    "id": "mosip.admin.masterdata.fetch",
+    "ver": "1.0",
+    "responsetime": "2007-12-03T10:15:30Z",
+    "response": {
+        "machines": [
+            {
+                "machineid":"string",
+                "machinename":"string",
+                "macid":"string",
+                "serialnumber":"string",
+                "isactive":"string"
+            }
+        ]
+    }
 }
 
 ```
-
 
 Error Responses
 
 1. Invalid credentials: If the passed credentials is not correct. 
 ```JSON
-
 {
-	"id": "mosip.admin.masterdata.fetch",
-	"ver": "1.0",
-	"responsetime": "2007-12-03T10:15:30Z",
-	"errors":[
-			{
-				"errorCode": "ADMN_MST_FTCH_AUTH_ERR_INVALIDCREDENTIALS",
-				"message": "The passed in credentials is not correct"
-		  }	
-		]
+    "id": "mosip.admin.masterdata.fetch",
+    "ver": "1.0",
+    "responsetime": "2007-12-03T10:15:30Z",
+    "errors":[
+        {
+            "errorCode": "ADMN_MST_FTCH_AUTH_ERR_INVALIDCREDENTIALS",
+            "message": "The passed in credentials is not correct"
+        }    
+    ]
 }
-
 ```
 
 2. Invalid entity: If the passed in entity is not correct. 
 ```JSON
 
 {
-	"id": "mosip.admin.masterdata.fetch",
-	"ver": "1.0",
-	"responsetime": "2007-12-03T10:15:30Z",
-	"errors":[
-			{
-				"errorCode": "ADMN_MST_FTCH_AUTH_ENTITY_INVALID",
-				"message": "The passed in entity is not correct"
-		  }	
-		]
+    "id": "mosip.admin.masterdata.fetch",
+    "ver": "1.0",
+    "responsetime": "2007-12-03T10:15:30Z",
+    "errors":[
+        {
+            "errorCode": "ADMN_MST_FTCH_AUTH_ENTITY_INVALID",
+            "message": "The passed in entity is not correct"
+        }    
+    ]
 }
 
 ```
@@ -126,15 +120,15 @@ Error Responses
 ```JSON
 
 {
-	"id": "mosip.admin.masterdata.fetch",
-	"ver": "1.0",
-	"responsetime": "2007-12-03T10:15:30Z",
-	"errors":[
-			{
-				"errorCode": "ADMN_MST_FTCH_AUTH_FLDS_INVALID",
-				"message": "The passed in fields are not correct"
-		  }	
-		]
+    "id": "mosip.admin.masterdata.fetch",
+    "ver": "1.0",
+    "responsetime": "2007-12-03T10:15:30Z",
+    "errors":[
+        {
+            "errorCode": "ADMN_MST_FTCH_AUTH_FLDS_INVALID",
+            "message": "The passed in fields are not correct"
+        }    
+    ]
 }
 
 ```
