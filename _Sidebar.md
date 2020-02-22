@@ -12,7 +12,6 @@
   * [MOSIP Device Specification](MOSIP-Device-Service-Specification)
 * [Contributors Guide](https://github.com/mosip/documentation/wiki/Contributor-Guide)
 * [APIs](Platform-Documentation#6-mosip-apis)
-* [Hardware/Software Requirements](https://github.com/mosip/mosip-docs/wiki/Hardware-Software-requirements)
 * [Building and Deploying](Platform-Documentation#10-building-and-deploying-mosip)
 * [Releases](MOSIP-Releases)
 * [Roadmap](Roadmap)
