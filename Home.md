@@ -12,9 +12,9 @@ MOSIP provides the following basic functions:
 
 The key objectives of the MOSIP Platform are to
 
-* provide the basic framework to create a fully functional identity system
-* provide the flexibility for a country to choose the features from the basic framework according to their requirements
-* maintain the privacy, security and confidentiality of an individual's data
+* provide basic framework to create a fully functional identity system
+* provide flexibility for a country to choose the features from the basic framework according to their requirements
+* maintain privacy, security and confidentiality of an individual's data
 * provide a scalable and accessible solution to cater to a wide range of population (a few thousands to tens of millions)
 
 
