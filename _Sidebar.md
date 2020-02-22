@@ -1,5 +1,6 @@
 ### Frequently accessed links
 * [MOSIP Architecture](Architecture)
+* [Functional Requirement Specs](Functional-Requirement-Specification-(FRS))
 * [High Level Design](https://github.com/mosip/documentation/wiki/Platform-Documentation#35-high-level-design)
 * [MDS](MOSIP-Device-Service-Specification)
 * [ABIS](Automated-Biometric-Identification-System-(ABIS))
