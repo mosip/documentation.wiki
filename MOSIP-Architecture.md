@@ -1,5 +1,5 @@
 ## Architecture Principles
-[Architecture Principles](Architecture-Principles)
+[Architecture Principles](MOSIP-Architecture-Principles)
 
 ## Modules
 ![](_images/arch_diagrams/MOSIP_modules.png)
