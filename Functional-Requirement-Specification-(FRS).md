@@ -1,4 +1,4 @@
-[Pre-Registration](FRS-Pre-Registration)
+[Pre-Registration](Pre-Registration-Functionality)
 
 [Registration Processor](FRS-Registration-Processor)
 
