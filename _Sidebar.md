@@ -1,6 +1,6 @@
 ### Frequently accessed links
 * [MOSIP Architecture](MOSIP-Architecture)
-* [Functional Requirement Specs](Functional-Requirement-Specification-(FRS))
+* [MOSIP Modules](MOSIP-Architecture#Modules)
 * [MDS](MOSIP-Device-Service-Specification)
 * [ABIS](Automated-Biometric-Identification-System-(ABIS))
 * [Registration Packet Structure](Registration-Packet) 
