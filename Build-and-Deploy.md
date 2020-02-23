@@ -1,5 +1,5 @@
 # Build
-Instructions to compile and build docker images is given in individual repositories.
+Instructions to compile code and build docker images are given in respective repositories.
 
 # Deploy
 ## Sandbox deployment
