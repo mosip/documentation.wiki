@@ -8,7 +8,7 @@
 
 [Common Services](FRS-Common-Services)
 
-[Admin Services](FRS-Admin-Services)
+[Master Data Services](FRS-Master-Data-Services)
 
 [Administrator Services](FRS-Administrator-Services)
 
