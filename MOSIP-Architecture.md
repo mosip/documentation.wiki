@@ -2,7 +2,12 @@
 [Architecture Principles](MOSIP-Architecture-Principles)
 
 ## Modules
-![](_images/arch_diagrams/MOSIP_modules.png)
+* Pre-Registration
+* Registration
+* ID Authentication
+* Resident Services
+* Partner Management
+* Admin
 
 ## Functional Architecture
 ![](_images/arch_diagrams/MOSIP_functional_architecture.png)
