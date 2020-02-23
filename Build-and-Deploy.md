@@ -8,4 +8,4 @@ Instructions to compile code and build docker images are given in respective rep
 ## Production deployment - Cell based approach
 * [Architecture diagram](https://github.com/mosip/mosip-infra/blob/master/deployment/production/images/mosip-cell-deployment.jpg)
 * For hardware required in production setups refer to [[Bill of Material|Bill of Material]].
-* For adapting MOSIP for a country refer to [[here|Customisations for a Country]] for details.
+* For adapting MOSIP for a country refer to [[Customisations for a Country]|Customisations for a Country]] for details.
