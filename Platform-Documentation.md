@@ -236,7 +236,7 @@ This module exposes few REST APIs which can be used to create/update/retrieve id
 ## 6. MOSIP APIs[**[↑]**](#table-of-contents)
 ### 6.1	External APIs
 
-* [Pre-Registration APIs](Pre-Registration-Services)
+* [Pre-Registration APIs](Pre-Registration-APIs)
 * [Registration Processor APIs](Registration-Processor-APIs)
 * [ID Authentication APIs](ID-Authentication-APIs).
 * [ABIS APIs](ABIS-APIs).

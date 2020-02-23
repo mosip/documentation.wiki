@@ -18,7 +18,7 @@ This section details about the service API in the Pre-Registration modules.
 
 * [Transliteration Service](#transliteration-service-public)
 
-**Note**: id, version and requesttime in request and responsetime in response bodies are optional fields and not consumed by pre registration application unless defined. Though we need to pass these as part of the request, it should not be tested.
+**Note**: id, version and requesttime in request and responsetime in response bodies are optional fields and not consumed by pre-registration application unless defined. Though we need to pass these as part of the request, it should not be tested.
 Few of the error messages are intended for API consumer, who are mostly SI and developers. User friendly messages need to be mapped in the UI reference implementation. 
 
 API testing Prerequisites
@@ -1915,7 +1915,7 @@ documentId |Yes|document id of the application|0748c439-4f83-11e9-ae3b-7b0aa1318
 #### Request Query Parameters
 Name | Required | Description | Comment
 -----|----------|-------------|--------
-preRegistrationId |Yes|pre registration id of the application|74843948119371
+preRegistrationId |Yes|pre-registration id of the application|74843948119371
 
 #### Responses:
 ##### Success Response:
@@ -2038,7 +2038,7 @@ documentId |Yes|document id of the application|0748c439-4f83-11e9-ae3b-7b0aa1318
 #### Request Query Parameters
 Name | Required | Description | Comment
 -----|----------|-------------|--------
-preRegistrationId |Yes|pre registration id of the application|74843948119371
+preRegistrationId |Yes|pre-registration id of the application|74843948119371
 
 #### Responses:
 ##### Success Response:
@@ -2483,7 +2483,7 @@ PRG_BOOK_RCI_015|No available slots found for specified registration center| If 
 PRG_BOOK_RCI_016|Availablity table not accessible|access to availability table fails
 PRG_BOOK_RCI_024|Availablity update failed|when appointment availability is failed to update
 PRG_BOOK_RCI_026|Booking status cannot be altered|when we tend to modify the appointment details after the configured time span for rebook
-PRG_BOOK_RCI_028|Failed to delete the pre registration record|while rebooking, failed to delete old appointment details
+PRG_BOOK_RCI_028|Failed to delete the pre-registration record|while rebooking, failed to delete old appointment details
 PRG_BOOK_RCI_031| Invalid Booking Date Time found for preregistration id - 37513708391357| If appointment date is past date and also when appointment date is present date but the appointment time is past. If the date format is other than YYYY-MM-DD.
 PRG_PAM_APP_017|Requested preregistration id does not belong to the user|when the user tries to access another user's demographic data
 
@@ -2612,7 +2612,7 @@ PRG_BOOK_RCI_005|Booking table not found|access to appointment table fails
 PRG_BOOK_RCI_024|Availability update failed|when appointment availability is failed to update
 PRG_BOOK_RCI_013|Booking data not found|while rebooking, when the preregistration status is booked but appointment data not found in the database
 PRG_BOOK_RCI_026|Booking status cannot be altered|when we tend to modify the appointment details after the configured time span for rebook
-PRG_BOOK_RCI_028|Failed to delete the pre registration record|while rebooking, failed to delete old appointment details
+PRG_BOOK_RCI_028|Failed to delete the pre-registration record|while rebooking, failed to delete old appointment details
 PRG_BOOK_RCI_031| Invalid Booking Date Time found for preregistration id - 37513708391357| If appointment date is past date and also when appointment date is present date but the appointment time is past.If the date format is other than YYYY-MM-DD.
 PRG_PAM_APP_017|Requested preregistration id does not belong to the user|when the user tries to access another user's demographic data
 
@@ -2889,7 +2889,7 @@ PRG_CORE_REQ_020|From date is greater than To date|If from date is greater than 
 
 
 # BatchJob Service (Private)
-This service is used by Pre-Registration portal to update an expired pre registration id  and consumed pre registration id.
+This service is used by Pre-Registration portal to update an expired pre-registration id  and consumed pre-registration id.
 
 NOTE :- Below are privileged APIs cannot be operate with individuals credentials.
 
@@ -2923,7 +2923,7 @@ Requires Authentication | Yes
 ```
 ##### Failure Response:
 ###### Status code: '200'
-###### Description: No pre registration record found to update expired status
+###### Description: No pre-registration record found to update expired status
 ```JSON
 {
    "id": "mosip.pre-registration.batchjob.service.expired",
@@ -2933,7 +2933,7 @@ Requires Authentication | Yes
    "errors":[ 
          {
             "errorCode": "PRG_PAM_BAT_001",
-            "message": "No pre registration id found to update status"
+            "message": "No pre-registration id found to update status"
          } 
     ]
 }
@@ -2971,7 +2971,7 @@ Requires Authentication | Yes
 ```
 ##### Failure Response:
 ###### Status code: '200'
-###### Description: No pre registration record found to update consumed status
+###### Description: No pre-registration record found to update consumed status
 ```JSON
 {
   "id": "mosip.pre-registration.batchjob.service.consumed",
@@ -2981,7 +2981,7 @@ Requires Authentication | Yes
   "errors": [
     {
       "errorCode": "PRG_PAM_BAT_001",
-      "message": "No pre registration id found to update status"
+      "message": "No pre-registration id found to update status"
     }
   ]
 }
