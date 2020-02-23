@@ -1,5 +1,5 @@
-# Pre Registration UI (Developer Enviornment Setup)
-Pre Registration UI (Developer Enviornment Setup)
+# Pre-Registration UI (Developer Enviornment Setup)
+Pre-Registration UI (Developer Enviornment Setup)
 This document will help you in setting up the development environment for Pre-registration UI.
 ## Problem: 
 The problem that we face through the usual local Angular development is that our backend services are deployed for a developer environment on a domain such as https://mosip.io/... So the authentication services generate cookies for the mosip.io domain. So when we connect our localhost code to mosip.io it fails on the authentication stage as cookies generated for some domain can not be used in other domain.
