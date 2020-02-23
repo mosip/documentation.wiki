@@ -1,5 +1,5 @@
 # Overview
-Pre-registration is the web channel of the MOSIP. This module enables a user to
+Pre-registration is the web channel of MOSIP. This module enables a user to
 
 * Book an appointment for one or many users for registration by choosing a suitable registration center and time slot
 * Enter demographic data & upload supporting documents
