@@ -4,6 +4,7 @@
 ## Modules
 * Pre-Registration
 * Registration
+* Registration Processor
 * ID Authentication
 * Resident Services
 * Partner Management
