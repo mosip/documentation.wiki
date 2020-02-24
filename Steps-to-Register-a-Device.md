@@ -31,7 +31,7 @@ https://github.com/mosip/documentation/wiki/Device-Management#post-mosipdevicese
 
 7. Register Device - if data of the Device is not available in registered_device_master table then, use this api and steps to add the Device to registered_device_master table
 
-7A) Take the below device details "as is" from reg device info from mosipclient.exe and do base64encode on it
+7A) Take the below device details "as is" from Device Specification info from mosipclient.exe and do base64encode on it
 ```JSON
 {
               "serialNo": "987452348",
@@ -51,7 +51,7 @@ https://github.com/mosip/documentation/wiki/Device-Management#post-mosipdevicese
  eyJzZXJpYWxObyI6IjE4MDExNjA5OTIiLkejsdofjwkhjhiojlmklmlkCJkZXZpY2VQcm92aWRlciI6IlNZTkNCWVRFIiwiZGV2aWNlUHJvdmlkZXJJZCI6IlNZTkNCWVRFLk1DMDFBIiwibWFrZSI6Ik1DMDFBIiwibW9kZWwiOiJTTUlEQ0wiLCJkYXRlVGltZSI6IjIwMjAtMDEtMTNUMDc6MjA6NDIuMTk1WiIsInR5cGUiOiJGaW5nZXJwcmludCIsInN1YlR5cGUiOiJTaW5nbGUifQ==
  ```
 
-7C) Go to the request below and put the above in the digital id section below
+7C) Go to the request below and put the above "Encoded Json" in the digital id section below
 ```JSON
 {
               "deviceId": "lkjsd2343dkfa-d96e-46c8-b147-7Jg5f5d6k99ee",
