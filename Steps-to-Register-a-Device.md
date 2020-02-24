@@ -106,7 +106,7 @@ E. Use the encoded device data to register the devices in MOSIP using the [Devic
 }
 ```
 
-## Verifying if Device is Registered
+# Steps to Verify if Device is Registered Successfully
 
 We can Verify if the device is registered using the registered_device_master table or by viewing the below response:
 
