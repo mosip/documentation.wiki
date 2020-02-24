@@ -2107,8 +2107,8 @@ version |Yes|version of the application|1.0
 requesttime |Yes|Request time of the application|2019-01-16T05:23:08.019Z
 request |Yes|Request for the application|
 request.registrationCenterId|Yes|Registration Center Id for which the data is required|10001
-request.fromDate |Yes|From date of the application|2019-02-09
-request.toDate |Yes|To date of the application|2019-02-12
+request.fromDate |Yes|From date of the appointment|2019-02-09
+request.toDate |Yes|To date of the appointment|2019-02-12
 
 #### Request:
 ```JSON
