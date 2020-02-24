@@ -25,7 +25,7 @@ This document provides estimates for server machines and other hardware needed f
 # Bill of Material
 The section below lists all the hardware that is needed for deploying MOSIP.  Only hardware components are listed.  Quantity will depend on specific deployments (based on above estimates).
 
-Item|Spec|Quantity
+Hardware item|Spec|Quantity
 ---|---|---
 Compute machines (VM/Bare Metal)|4 Core, 16GB RAM
 DB machines| 4 Core, 32 GB 
