@@ -75,5 +75,7 @@ To support high performance, following database design features are to be consid
 [Naming Standards](Data-Model-Naming-Standards)
 
 # Data Model
-
 [Data Model](MOSIP-Data-Model)
+
+# Data encryption
+[Encryption in DTO Layer](Encryption-in-DTO-Layer)

@@ -2107,8 +2107,8 @@ version |Yes|version of the application|1.0
 requesttime |Yes|Request time of the application|2019-01-16T05:23:08.019Z
 request |Yes|Request for the application|
 request.registrationCenterId|Yes|Registration Center Id for which the data is required|10001
-request.fromDate |Yes|From date of the application|2019-02-09
-request.toDate |Yes|To date of the application|2019-02-12
+request.fromDate |Yes|From date of the appointment|2019-02-09
+request.toDate |Yes|To date of the appointment|2019-02-12
 
 #### Request:
 ```JSON
@@ -2177,7 +2177,7 @@ PRG_CORE_REQ_019|Invalid date time format|If from date or to date is invalid
 PRG_CORE_REQ_020|From date is greater than To date|If from date is greater than to date
 
 ### POST /sync/consumedPreRegIds
-This request is used by registration processor, to retrieve all processed pre-registration ids and store in pre-registration database and delete records from main table and move to history table.
+This request is used by registration processor, to retrieve all processed pre-registration ids and store in pre-registration database so that after batch jon run , job will delete records from main table and move to history table(consumed).
 
 #### Resource URL
 <div>https://mosip.io/preregistration/v1/sync/consumedPreRegIds</div>

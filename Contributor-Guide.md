@@ -32,19 +32,14 @@ Well, there are many things that you could get involved with, like
 	* Fix doc issues
 	* Localize documents (French, Arabic, Spanish are most needed now!) 
 
-
-### Did you find an issue?
-Great!  We would love to hear from you.  Submit it in our [issues repository](https://mosip.atlassian.net). Please see the [issue reporting guidelines](https://github.com/mosip/documentation/wiki/Issue-Reporting-Guideline).
-
 ### Can you fix an issue?
-Very good!  Submit a pull request.  See the [code submission guidelines](https://github.com/mosip/documentation/wiki/Github-Workflow)
-It may be worthwhile peeking into the [MOSIP Developers Guide](https://github.com/mosip/documentation/wiki/Developer-Documentation).  Helps you with some guidelines and some nice inner details that may be useful while you fix the issues.
+Very good!  Submit a pull request.  See the [code submission guidelines](https://github.com/mosip/documentation/wiki/Github-Workflow).
 
 ### Don't know which bug to fix?
 Don't worry!  Here are some [GOOD FIRST BUGS](https://mosip.atlassian.net/issues/?jql=issuetype%20%3D%20Bug%20AND%20project%20%3D%20MOSIP%20AND%20resolution%20%3D%20Unresolved%20AND%20labels%20%3D%20GOOD-FIRST-BUG%20ORDER%20BY%20priority%20DESC#) that you can try to work on. These are simple ones and wouldn't take long time to fix.  But they are great to start with.
 
-### Did you find a missing feature or an enhancement?
-Hurray!  We love you.  You certainly want to make MOSIP better.  You can open an issue in our [Issues repository](https://mosip.atlassian.net) outlining the problem or improvement you have.  Refer to [Feature reporting guidelines](https://github.com/mosip/documentation/wiki/Issue-Reporting-Guideline).
+### Did you find an issue OR do you have an enhancement request?
+Great!  We would love to hear from you.  Submit it in our [issues repository](https://mosip.atlassian.net). Please see the [issue reporting guidelines](https://github.com/mosip/documentation/wiki/Issue-Reporting-Guideline).
 
 ### Running and enhancing tests 
 For the quality gurus and the testing geeks!  Join the MOSIP testers group where you get to contribute towards  improving the quality of MOSIP releases making it stable and better adoptable.  Lots of material about [MOSIP functional test rig](https://github.com/mosip/mosip-functional-tests) such as building and running the test rig, documentation to modify code, test scripts, test data generation have been made available.
