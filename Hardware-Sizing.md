@@ -10,7 +10,7 @@ This document provides estimates for servers and other hardware needed for a giv
 * Number of servers needed:  80 (4 core, 16 GB RAM)
 
 **Important notes**:
-1.  As these are rough estimates e must add a margin of 30% for the unknowns.
+1.  As these are rough estimates we must add a margin of 30% for the unknowns.
 1.  High availability is taken into consideration.
 1.  The above estimates do not include hardware/servers needed for
     1. Data storage 
