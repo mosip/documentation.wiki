@@ -1162,5 +1162,6 @@ L0 Certified Device / L0 Device - A device certified as one where the encryption
 <tr><td>106</td> <td> Device not found </td> </tr>
 <tr><td>107</td> <td> Device public key expired </td> </tr>
 <tr><td>108</td> <td> Domain public key missing </td> </tr>
+<tr><td>109</td> <td> Invalid biometrics - [<Comma Separated Missing Biometrics>] Missing </td> </tr>
 <tr> <td>5xx</td> <td> Custom errors. The device provider is free to choose his error code and error messages. </td> </tr>
 </table>
