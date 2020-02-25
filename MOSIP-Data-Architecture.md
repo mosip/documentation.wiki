@@ -9,19 +9,18 @@
 * Database is setup in UTF-8*** file format to support multiple languages
 * Following datatypes are used
 
--Character Varying
+      -Character Varying
 
--Timestamp
+      -Timestamp
 
--Date
+      -Date
 
--Integer
+      -Integer
 
--Number
+      -Number
 
--Bytea/blob
-
--Boolean
+      -Bytea/blob
+      -Boolean
 
 # Logical view of MOSIP data system
 
