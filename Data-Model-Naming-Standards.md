@@ -7,7 +7,7 @@
 A simple and consistent naming convention for database objects, when followed rigorously, can help database application developers greatly.
 The purpose of this document is to propose a simple and consistent naming mechanism for all the objects in a database schema. The conventions offered in this document are merely one way of naming things that are followed in MOSIP project.
 
-# Common Naming Standards
+## Common Naming Standards
 
 Following common standards are followed
 
@@ -19,28 +19,28 @@ Following common standards are followed
 * **Each table is defined an alias, this alias is used in constraints and index names**
 
 
-# Database Naming Standards
+## Database Naming Standards
 
 The database names will follow the below naming convention
 **mosip_(abbreviated value of the module name)**
 
 **Ex: mosip_prereg**
 
-# Schema Naming Standards
+## Schema Naming Standards
 Schema name is named after the DB name, by default, without mosip_. If there are more than one schemas in a DB, then a proper single word name is assigned, either full word or an abbreviated word.
 **Ex: prereg**
 
-# Table Naming Standards
+## Table Naming Standards
 
 Table name can have one or two words that describe the contents of the table separated by underscore (_). If there are more words, then those can be abbreviated based on the standards. Making sure the table name length is less than 30.
 Table name should always be in singular. 
 An alias for each table is defined, this alias can be used in various other places like reference keys, indexes, constraints, etc.
 
-# Index Naming Standards
+## Index Naming Standards
 
 Indexes are named as idx_(table-alias)_(col-abbreviation)
 
-# Key Naming Standards (Primary, Unique, Foreign Keys)
+## Key Naming Standards (Primary, Unique, Foreign Keys)
 
 **Primary Key:** Each table should have a primary key, the key should be named as “pk_(table-alias)_(column-name)”. If it is a composite key, then in place of column name any meaning full name can be provided. 
 
@@ -48,7 +48,7 @@ Indexes are named as idx_(table-alias)_(col-abbreviation)
 
 **Foreign Key:** Any references from a table with the other tables, the creating a foreign key is mandatory. This helps maintain referential integrity. Foreign key can be named as fk__(table-alias1)_(table-alias2)
 
-# Attribute Standards
+## Attribute Standards
 
 Standardize the attribute implementation defined the following common datatypes used across mosip system. The datatype sizes are defined to consider multi language storage support, which may vary based on the implementation.
 
@@ -79,7 +79,7 @@ Standardize the attribute implementation defined the following common datatypes 
 |is_deleted | |boolean| |
 |del_dtimes | |timestamp||
 
-# Acronyms 
+## Acronyms 
 
 The following acronyms are used in the data model
 
