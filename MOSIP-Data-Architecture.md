@@ -44,14 +44,6 @@ MOSIP platform is being built for multiple countries, there is a need to support
 From database side, the data will support **UTF-8 Unicode character set** to store data entered in multiple languages. 
 There will not be any in-built support to translate data at database level. Any translation or transliteration will be handled at API or UI layer.
 
-## High Availability
-
-TBD
-
-## Auditability
-
-TBD
-
 
 ## High Performance
 
