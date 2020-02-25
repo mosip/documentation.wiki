@@ -5,7 +5,6 @@
 * Application Developers
 
 A simple and consistent naming convention for database objects, when followed rigorously, can help database application developers greatly.
-The purpose of this document is to propose a simple and consistent naming mechanism for all the objects in a database schema. The conventions offered in this document are merely one way of naming things that are followed in MOSIP project.
 
 ## Common Naming Standards
 
@@ -32,9 +31,9 @@ Schema name is named after the DB name, by default, without mosip_. If there are
 
 ## Table Naming Standards
 
-Table name can have one or two words that describe the contents of the table separated by underscore (_). If there are more words, then those can be abbreviated based on the standards. Making sure the table name length is less than 30.
-Table name should always be in singular. 
-An alias for each table is defined, this alias can be used in various other places like reference keys, indexes, constraints, etc.
+* Table name can have one or two words that describe the contents of the table separated by underscore (_).
+* Table name should always be in singular. 
+* An alias for each table is defined, this alias can be used in various other places like reference keys, indexes, constraints, etc.
 
 ## Index Naming Standards
 
