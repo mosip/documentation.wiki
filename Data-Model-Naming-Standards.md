@@ -22,7 +22,7 @@ Following common standards are followed
 # Database Naming Standards
 
 The database names will follow the below naming convention
-**mosip_**<<abbreviated value of the module name>>
+**mosip_**<abbreviated value of the module name>
 **Ex: mosip_prereg**
 
 # Schema Naming Standards
@@ -37,7 +37,7 @@ An alias for each table is defined, this alias can be used in various other plac
 
 # Index Naming Standards
 
-Indexes are named as idx_<<table-alias>>_<<col-abbreviation>>
+Indexes are named as idx_<table-alias>_<<col-abbreviation>>
 
 # Key Naming Standards (Primary, Unique, Foreign Keys)
 
