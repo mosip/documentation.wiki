@@ -45,15 +45,15 @@ From database side, the data will support **UTF-8 Unicode character set** to sto
 There will not be any in-built support to translate data at database level. Any translation or transliteration will be handled at API or UI layer.
 
 
-## High Performance
+## Performance
 
-To support high performance, following database design features are to be considered
+To support performance, following database design features are to be considered
 
-* Database sharding is applied on uin dataset. By default, base sharding algorithm will be applied in MOSIP system. SI can define the sharding algorithm based on the deployment setup
+* Database sharding: By default, sharding algorithm is not applied in MOSIP system. SI can define the sharding algorithm based on the deployment setup
 * All tables will have a primary key index on the primary key field. This will help in faster retrievals and joins
 * All foreign keys will have indexes defined so that it will help in faster joins
 * No referential integrity is applied on tables across databases
-* Partitioning: Partitioning design to be discussed as PostgreSQL has certain limitation / different way of implementation that requires specific database features to be applied. To be discussed further to finalize the implementation of this feature.
+* Partitioning: Partitioning design to be discussed as PostgreSQL has certain limitation / different way of implementation that requires specific database features to be applied. 
 
 # Data Model Naming Standards
 
