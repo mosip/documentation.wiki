@@ -10,9 +10,7 @@
 * Following datatypes are used
 
 	-Character Varying
-
 	-Timestamp
-
 	-Date
 	-Integer
 	-Number
