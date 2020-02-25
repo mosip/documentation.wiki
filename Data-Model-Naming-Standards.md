@@ -22,38 +22,30 @@ Following common standards are followed
 # Database Naming Standards
 
 The database names will follow the below naming convention
-**mosip_**<abbreviated value of the application/module name>
-
+**mosip_**<abbreviated value of the module name>
+**Ex: mosip_prereg**
 
 # Schema Naming Standards
 Schema name is named after the DB name, by default, without mosip_. If there are more than one schemas in a DB, then a proper single word name is assigned, either full word or an abbreviated word.
+**Ex: prereg**
 
 # Table Naming Standards
 
-The table name can have one or two words that describe the contents of the table separated by underscore (_). If there are more words then those can be abbreviated based on the standards. Making sure the table name length is less than 30.
- 
-The description should always be in singular (for example, REGISTRATION, REG_TRANSACTION) since they are easier to use and are shorter.  Storing the name in plural could be cumbersome, especially in the case of tables used to resolve many-to-many relationships as these could have two plurals in the name.
-
-Table names should NOT denote whether the underlying object is a table or a view because this could change during the application cycle (for example, a join view may be converted to a pre-populated table for performance reasons or a table may be converted to a view to show some extra computed columns).  
-
+Table name can have one or two words that describe the contents of the table separated by underscore (_). If there are more words, then those can be abbreviated based on the standards. Making sure the table name length is less than 30.
+Table name should always be in singular. 
 An alias for each table is defined, this alias can be used in various other places like reference keys, indexes, constraints, etc.
 
 # Index Naming Standards
 
-Indexes are named as <table_name alias>_< col abbreviation > _idx_ < n >
-Here n is a number of 2 digits like 01, 02,... and column abbreviation is optional
+Indexes are named as idx_<table-alias>_<col-abbreviation>
 
 # Key Naming Standards (Primary, Unique, Foreign Keys)
 
-**Primary Key:**
-Each table should have a primary key, the key should be named as “pk_<table_alias>_<column_name>”. If it is a composite key, then in place of column name any meaning full name can be provided. PK should be defined on business key, in case for some reason a business key fields cannot be used to define a PK then add a surrogate key to the table.
+**Primary Key:** Each table should have a primary key, the key should be named as “pk_<table-alias>_<column-name>”. If it is a composite key, then in place of column name any meaning full name can be provided. 
 
-**Unique Key:**
-If a surrogate is used as PK then create a unique key, on fields that uniquely defines a business key. The naming of the unique key should be “uk_<table_alias>_<column_names>”.
+**Unique Key:** If a surrogate is used as PK then create a unique key, on fields that uniquely defines a business key. The naming of the unique key should be “uk_<table-alias>_<column-names>”.
 
-
-**Foreign Key:**
-Any references from a table with the master / other tables, the creating a foreign key is mandatory. This helps maintain referential integrity. Foreign key can be named as FK_<referring table alias>_<referred table alias>
+**Foreign Key:** Any references from a table with the other tables, the creating a foreign key is mandatory. This helps maintain referential integrity. Foreign key can be named as fk__<table-alias1>_<table-alias2>
 
 # Datatype Domains
 
