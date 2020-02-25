@@ -37,7 +37,7 @@ Schema name is named after the DB name, by default, without mosip_. If there are
 
 ## Index Naming Standards
 
-Indexes are named as idx_(table-alias)_(col-abbreviation)
+Indexes are named as idx_(table-alias)_(column-abbreviation)
 
 ## Key Naming Standards (Primary, Unique, Foreign Keys)
 
