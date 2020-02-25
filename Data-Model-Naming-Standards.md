@@ -47,15 +47,15 @@ Indexes are named as idx_(table-alias)_(col-abbreviation)
 
 **Foreign Key:** Any references from a table with the other tables, the creating a foreign key is mandatory. This helps maintain referential integrity. Foreign key can be named as fk__(table-alias1)_(table-alias2)
 
-# Datatype Domains
+# Attribute Standards
 
-PostgreSQL has an inbuilt support to domains (standard datatypes) which other commercial / open source databases doesn’t support. So, in MOSIP we are not defining any domains. But to standardize the datatypes implementation we have defined the following common datatypes used across mosip system. The datatype sizes are defined to consider multi language storage support, which may vary based on the implementation
+Standardize the attribute implementation defined the following common datatypes used across mosip system. The datatype sizes are defined to consider multi language storage support, which may vary based on the implementation.
 
 |Attribute |Attribute Description|Type|Size|
 |-------------------- |-------------------------------------------|--------------------------------|----------------|
-|vid|Virtual ID|character varying|28|
-|uin|Unique Identification Number|character varying|28|
-|enrl_id|Enrolment ID|character varying|28|
+|vid|Virtual ID|character varying|36|
+|uin|Unique Identification Number-Encrypted|character varying|500|
+|reg_id|Registration ID|character varying|39|
 |_code|Code|character varying|64|
 |_descr|Description|character varying|256|
 |_type|Type|character varying|128|
@@ -67,13 +67,13 @@ PostgreSQL has an inbuilt support to domains (standard datatypes) which other co
 |pin|pin|character varying|16|
 |_comment / _remarks| Comments / remarks captured as part of a transaction|character varying|1024|
 |count | |smallint| |
-|_by| |character varying|32|
+|_by| |character varying|256|
 |ref_id|Reference id |character varying|64|
 |ref_id_type|Reference ID Type|character varying|64|
 |is_active | |boolean| |
-|cr_by | |character varying|32|
+|cr_by | |character varying|256|
 |cr_dtimes | |timestamp| |
-|upd_by  | |character varying|32|
+|upd_by  | |character varying|256|
 |upd_dtimes | |timestamp| |
 |is_deleted | |boolean| |
 |del_dtimes | |timestamp||
