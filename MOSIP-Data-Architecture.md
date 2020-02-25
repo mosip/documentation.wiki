@@ -28,6 +28,7 @@ In MOSIP, the following roles are defined to perform various activities and have
 * **dbadmin:** dbadmin user is created to handle all the database administration activities like monitoring, performance tuning, backups, restore, replication setup, etc.
 * **appadmin:** appadmin user is used to perform all the DDL (Data Definition Language) tasks. All the db objects that are created in these databases will be owned by appadmin user.
 * **Application User:** Each module will have a user created to perform DML (Data Manipulation Language) tasks like CRUD operations (select, insert, update, delete). The user prereguser, is created to connect from the application to perform all the DML activities. Similarly, we will have masteruser, prereguser, idauser, idrepouser, idmapuser, kerneluser, audituser, regprcuser to perform tasks in respective modules.
+
 **Note:** From the above set of roles only application user is specific to a module. The other users are common which needs to be created per PostgreSQL db instance.
 
 ## Multi-Language
