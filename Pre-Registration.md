@@ -20,10 +20,8 @@ For detailed description of Services refer to [pre-registration repo](https://gi
 For high level and low level design refer to [pre-registration repo/design](https://github.com/mosip/pre-registration/design)
 
 # Build 
-Refer to build instructions in [pre-registration repo](https://github.com/mosip/pre-registration).
+Refer to build and instructions in [pre-registration repo](https://github.com/mosip/pre-registration).
 
-For deploying, refer [here](Build-and-Deploy#Deploy).
-  
 # Pre-Registration APIs
 [Pre-Registration APIs](Pre-Registration-APIs)
 
