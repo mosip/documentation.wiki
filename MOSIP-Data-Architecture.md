@@ -8,12 +8,19 @@
 * Direct queries on the database by a human must not be made. Database administrators must ensure this control during database configuration setup
 * Database is setup in UTF-8*** file format to support multiple languages
 * Following datatypes are used
+
        -Character Varying
+
 	-Timestamp
+
 	-Date
+
 	-Integer
+
 	-Number
+
 	-Bytea/blob
+
 	-Boolean
 
 # Logical view of MOSIP data system
