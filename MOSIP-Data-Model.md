@@ -1,6 +1,6 @@
 This section contains details related to MOSIP data model design.The section also provides the data dictionary of the tables and columns defined by MOSIP databases.
 
-# Data Model Considerations
+## Data Model Considerations
 
 * **Meaningful Naming:** DB objects that are being created will have a meaningful naming.
 * **Constraints:** Only Primary Key (PK), Unique Key (UK), Foreign Key (FK) and Not Null constraints are set at database level.
@@ -10,7 +10,7 @@ This section contains details related to MOSIP data model design.The section als
 * SQL used in application should be ANSI Compliant
 * The data is stored in multiple languages as configured by administrator of the system
 * **Data Security:** Only individual and security related information is encrypted
-# Data Model
+## Data Model
 
 Databases inventory in MOSIP
 
