@@ -17,7 +17,7 @@ Resident data is sent to registration center before appointment, which can be us
 # Pre-Registration Services
 For detailed description of Services refer to [pre-registration repo](https://github.com/mosip/pre-registration).
 
-For **high level and low level design** refer to [pre-registration repo/design](https://github.com/mosip/pre-registration/design)
+For high level and low level design refer to [pre-registration repo/design](https://github.com/mosip/pre-registration/design)
 
 # Build 
 Refer to build instructions in [pre-registration repo](https://github.com/mosip/pre-registration).
