@@ -33,8 +33,7 @@ In MOSIP, the following roles are defined to perform various activities and have
 
 ## Multi-Language
 
-MOSIP platform is being built for multiple countries, there is a need to support multiple languages. So as per the requirements, MOSIP will support 3 languages as configured by the country level administrator.
-Multi language support is needed for the following datasets. 
+MOSIP platform is being built for multiple countries, there is a need to support multiple languages. So as per the requirements, MOSIP will support multiple languages as configured by the country level administrator. Multi language support is needed for the following datasets. 
 
 * Master Data
 * ID data of an individual
