@@ -11,7 +11,7 @@ Resident data is sent to registration center before appointment, which can be us
 # Detailed functionality
 [Pre-Registration Functionality](Pre-Registration-Functionality)
 
-# Process Flow
+# Process flow
 ![](_images/pre_registration/pre-registration_process_flow.jpg)
 
 # Pre-Registration Services
@@ -19,8 +19,8 @@ For detailed description of Services refer to [pre-registration repo](https://gi
 
 For high level and low level design refer to [pre-registration repo/design](https://github.com/mosip/pre-registration/design)
 
-# Build 
-Refer to build and instructions in [pre-registration repo](https://github.com/mosip/pre-registration).
+# Build and deploy
+Refer to build and deploy instructions in [pre-registration repo](https://github.com/mosip/pre-registration).
 
 # Pre-Registration APIs
 [Pre-Registration APIs](Pre-Registration-APIs)
