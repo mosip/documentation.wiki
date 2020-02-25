@@ -1,4 +1,4 @@
-# Data Architecture Principles
+## Data Architecture Principles
 
 * PII of an individual information like name, age, gender, address etc... and other sensitive information must be signed and stored in an encrypted form
 * Documents and images must not be stored in a database table. They must be stored in a file system and referenced in DB.
@@ -17,7 +17,7 @@
       -Bytea/blob
       -Boolean
 
-# Logical view of MOSIP data system
+## Logical view of MOSIP data system
 
 ![MOSIP Data Architecture](_images/arch_diagrams/MOSIP_DataArchitecture.jpg)
 
@@ -55,12 +55,12 @@ To support performance, following database design features are to be considered
 * No referential integrity is applied on tables across databases
 * Partitioning: Partitioning design to be discussed as PostgreSQL has certain limitation / different way of implementation that requires specific database features to be applied. 
 
-# Data Model Naming Standards
+## Data Model Naming Standards
 
 [Naming Standards](Data-Model-Naming-Standards)
 
-# Data Model
+## Data Model
 [Data Model](MOSIP-Data-Model)
 
-# Data encryption
+## Data encryption
 [Encryption in DTO Layer](Encryption-in-DTO-Layer)
