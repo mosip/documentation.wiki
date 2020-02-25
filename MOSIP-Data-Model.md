@@ -2,17 +2,14 @@ This section contains details related to MOSIP data model design.The section als
 
 # Data Model Considerations
 
-* Meaningful Naming: DB objects that are being created will have a meaningful naming. There will not be any prefix or suffix to the table names
-* Constraints: Only Primary Key (PK), Unique Key (UK), Foreign Key (FK) and Not Null constraints are set at database level. The data model will not have check constraints, etc.
-* Flexible model: Flexibility is one of the feature considered while designing the data model in most of the cases. For example, there are no referential integrity constraints applied across databases. No business rules are set at database level other than few mapping data. Most of the business logic is applied at application layer.  
-* Database specific features: Use of DB specific features like defaults, DB sequences, identify fields are not used
-* No business logic is implemented at database level other than PK, UK, FKs. No programming at DB level and usage of features like DB triggers, DB functions, procedures. If needed, It should be ANSI compliant and proper explanation needs to be provided
-* SQL used in application should be ANSI Compliant 
+* **Meaningful Naming:** DB objects that are being created will have a meaningful naming.
+* **Constraints:** Only Primary Key (PK), Unique Key (UK), Foreign Key (FK) and Not Null constraints are set at database level.
+* **Flexible model:** No business rules are set at database level other than few mapping data. Most of the business logic is applied at application layer.
+* **Database specific features:** Use of DB specific features like defaults, DB sequences, identify fields are not used
+* **No business logic at DB:** No business logic implemented at database level other than PK, UK, FKs. 
+* SQL used in application should be ANSI Compliant
 * The data is stored in multiple languages as configured by administrator of the system
-* Referential integrity is applied on the tables belonging to same database. If the objects are referred across DB then this will be handled at the application layer.
-* Only individual and security related information is encrypted
-* System related data will be stored in system default language (mostly English or primary language set by a contry).
-
+* **Data Security:** Only individual and security related information is encrypted
 # Data Model
 
 Below is the list of databases in MOSIP
