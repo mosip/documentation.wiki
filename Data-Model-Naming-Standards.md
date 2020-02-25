@@ -9,7 +9,7 @@ The purpose of this document is to propose a simple and consistent naming mechan
 
 # Common Naming Standards
 
-To name an object within the DB, the following common standards are followed
+Following common standards are followed
 
 * **Singular names to the entities**
 * **Object name length to be less than 30 chars**
