@@ -23,6 +23,7 @@ Following common standards are followed
 
 The database names will follow the below naming convention
 **mosip_(abbreviated value of the module name)**
+
 **Ex: mosip_prereg**
 
 # Schema Naming Standards
