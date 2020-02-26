@@ -4,12 +4,16 @@ Registration Processor processes the data (demographic and biometric) of an Indi
 - Existing ID system(s) of a country
 
 ## Registration Processor process flow
-
 ![](_images/reg_processor/reg_processor_new_packet_flow.jpg)
+
 ![](_images/reg_processor/reg_processor_packet_pre_processing_flow.jpg)
+
 ![](_images/reg_processor/reg_processor_lost_uin_flow.jpg)
+
 ![](_images/reg_processor/reg_processor_activate_deactivate_flow.jpg)
+
 ![](_images/reg_processor/reg_processor_update_packet_flow.jpg)
+
 
 ## Architecturally significant use cases
 ### Registration processor must provide guaranteed packet processing
