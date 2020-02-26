@@ -61,9 +61,9 @@ A. Extract the Digital ID details using Device Specification Info from MosipClie
 
 B. Encode the above JSON using Base64Encoding ([Vist this Website to Encode the JSON](https://www.base64encode.org/))
 
-Encoded Digital ID:
-
-```eyJzZXJpYWxObyI6IjE4MDExNjA5OTIiLkejsdofjwkhjhiojlmklmlkCJkZXZpY2VQcm92aWRlciI6IlNZTkNCWVRFIiwiZGV2aWNlUHJvdmlkZXJJZCI6IlNZTkNCWVRFLk1DMDFBIiwibWFrZSI6Ik1DMDFBIiwibW9kZWwiOiJTTUlEQ0wiLCJkYXRlVGltZSI6IjIwMjAtMDEtMTNUMDc6MjA6NDIuMTk1WiIsInR5cGUiOiJGaW5nZXJwcmludCIsInN1YlR5cGUiOiJTaW5nbGUifQ==
+Encoded Digital ID
+```
+eyJzZXJpYWxObyI6IjE4MDExNjA5OTIiLCJkZXZpY2VQcm92aWRlciI6IlNZTkNCWVRFIiwiZGV2aWNlUHJvdmlkZXJJZCI6IlNZTkNCWVRFLk1DMDFBIiwibWFrZSI6Ik1DMDFBIiwibW9kZWwiOiJTTUlEQ0wiLCJkYXRlVGltZSI6IjIwMjAtMDEtMTNUMDc6MjA6NDIuMTk1WiIsInR5cGUiOiJGaW5nZXJwcmludCIsInN1YlR5cGUiOiJTaW5nbGUifQ==
 ```
 
 C. Place the Encoded Digital ID in the Device Registration JSON. Below is an example for the JSON structure of Device Device Data used for Device Registration.
