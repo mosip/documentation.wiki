@@ -4,7 +4,7 @@
 # Modules
 * [Pre-Registration](Pre-Registration)
 * Registration
-* [Registration Processor](Registration-Processor.md)
+* [Registration Processor](Registration-Processor)
 * ID Authentication
 * Resident Services
 * Partner Management
