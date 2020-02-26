@@ -1,9 +1,19 @@
-Registration Processor processes the data (demographic and biometric) of an Individual for quality and uniqueness and then issues a Unique Identification Number (UIN). The source of data are primarily from
+# Overview
+Registration Processor processes the data (demographic and biometric) of an Individual for quality and uniqueness and then issues a Unique Identification Number (UIN). It also provides functionality to update demographic and biometric data and issue a new UIN if lost.  The source of data are primarily from
 - MOSIP Registration Client
 - Existing ID system(s) of a country
 
 ## Registration Processor process flow
-Please refer to the [**link**](Process-view#registration-processor) for the detailed process flow
+![Flow](_images/reg_processor/reg_processor_new_packet_flow.jpg)
+
+![](_images/reg_processor/reg_processor_packet_pre_processing_flow.jpg)
+
+![](_images/reg_processor/reg_processor_lost_uin_flow.jpg)
+
+![](_images/reg_processor/reg_processor_activate_deactivate_flow.jpg)
+
+![](_images/reg_processor/reg_processor_update_packet_flow.jpg)
+
 
 ## Architecturally significant use cases
 ### Registration processor must provide guaranteed packet processing
