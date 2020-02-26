@@ -5,8 +5,8 @@ Registration Processor processes the data (demographic and biometric) of an Indi
 
 ## Registration Processor process flow
 ![](_images/reg_processor/reg_processor_new_packet_flow.jpg)
-  
-  
+&nbsp;  
+&nbsp; 
 ![](_images/reg_processor/reg_processor_packet_pre_processing_flow.jpg)
 
 
