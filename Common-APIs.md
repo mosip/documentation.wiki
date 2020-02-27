@@ -62,18 +62,31 @@ These include APIs to create, update and fetch MOSIP supported languages.
 
 * [Individual Types API](#individual-types-api)
 
+These includes the APIs to fetch list of Individual Types. This API is used by Pre-Registration to display the list of Individual type for an applicant to select on the Demographic page.
 
 * [Application Types API](#application-types-master-api)
 
+These include APIs to create, update and fetch name of MOSIP Applications.
+
 * [Blacklisted Words API](#blacklisted-words-master-api)
+
+These APIs includes create, update and fetch APIs. Create and Update API is used by the Administrator Portal for the Create and Update Blacklisted Word functionality. Fetch API is used by Pre-Registration to verify if a Blacklisted word in entered by the Applicant in the Demographic form.
 
 * [BlackListed Words - Search API](#post-blacklistedwordssearch)
 
+This API is used by the Administrator Portal to fetch list of Locations based on a given filter criteria to display the list of Blacklisted Words on the Portal UI.
+
 * [BlackListed Words - Filter values](#post-blacklistedwordsfiltervalues)
+
+This API is used by the Administrator Portal UI to populate filter dropdowns on the Blacklisted Word List View UI Screen.
 
 * [Working days](#working-days)
 
+This API is fetches the defined working days of a week for a Registration Center. It is used by Pre-Registration to consider working days while generating booking appointments for a Registration Center.
+
 * [Exceptional holidays](#exceptional-holidays)
+
+This API is fetches the list of exceptional holidays if any defined for a Registration Center. It is used by Pre-Registration to consider exceptional holidays while generating booking appointments for a Registration Center.
 
 # Titles Master API
 
