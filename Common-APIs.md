@@ -6,34 +6,62 @@ These APIs includes create, update and fetch APIs. Create and Update API is used
 
 * [Titles- Search API](#post-titlessearch)
 
+This API is used by the Administrator Portal to fetch list of Titles based on a given filter criteria to display the list of Titles on the Portal UI.
 
 * [Titles- Filter values](#post-titlesfiltervalues)
 
+This API is used by the Administrator Portal UI to populate filter dropdowns on the Title List View UI Screen.
+
 * [Gender API](#gender-master-api)
+
+These APIs includes create, update and fetch APIs. Create and Update API is used by the Administrator Portal for the Create and Update Gender functionality. Fetch API is used by Pre-Registration to display the Genders on the demographic form page for the applicant to select one gender while filling out the form.
 
 * [Genders- Search API](#post-genderssearch)
 
+This API is used by the Administrator Portal to fetch list of Genders based on a given filter criteria to display the list of Genders on the Portal UI.
+
 * [Genders- Filter values](#post-gendersfiltervalues)
+
+This API is used by the Administrator Portal UI to populate filter dropdowns on the Gender List View UI Screen.
 
 * [Age Groups API](#age-group-types-api)
 
+This service will provide the age group based on the passed age.
+
 * [ID Types API](#id-types-master-api)
+
+These API contains the Create and Fetch ID types API.
 
 * [Holidays API](#holiday-master-api) 
 
+These APIs includes create, update and fetch APIs. Create and Update API is used by the Administrator Portal for the Create and Update Holiday functionality. Fetch API is used by Pre-Registration to refer the list of Holiday for a Registration Center while generating booking appointments.
+
 * [Holiday filtervalues APIs](#post-holidaysfiltervalues)
+
+This API is used by the Administrator Portal UI to populate filter dropdowns on the Holiday List View UI Screen.
 
 * [Holiday Search API](#post-holidayssearch)
 
+This API is used by the Administrator Portal to fetch list of Holidays based on a given filter criteria to display the list of Holidays on the Portal UI.
+
 * [Locations API](#locations-master-api)
+
+These APIs includes create, update and fetch APIs. Create and Update API is used by the Administrator Portal for the Create and Update Location functionality. Fetch API is used by Pre-Registration and ID objected validator. Pre-Registration uses this API to display locations in the demographic form page for applicant to select locations from the dropdown while filling in the address. ID object validator uses the fetch API to validate the value of location received in the packet against the Masterdata.
 
 * [Locations - Search API](#post-locationssearch)
 
+This API is used by the Administrator Portal to fetch list of Locations based on a given filter criteria to display the list of Locations on the Portal UI.
+
 * [Locations - Filter values](#post-locationsfiltervalues)
+
+This API is used by the Administrator Portal UI to populate filter dropdowns on the Location List View UI Screen.
 
 * [Languages API](#languages-master-api)
 
+These include APIs to create, update and fetch MOSIP supported languages.
+
 * [Individual Types API](#individual-types-api)
+
 
 * [Application Types API](#application-types-master-api)
 
