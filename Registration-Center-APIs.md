@@ -133,7 +133,7 @@ lang_code |Yes | language code  | |
 }
 ```
 ##### Error Response:
-```
+``` JSON
 {
   "id": "string",
   "version": "string",

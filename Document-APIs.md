@@ -1161,6 +1161,8 @@ KER-MSD-092 | Error occurred while deleting Document Type details
 * [GET /validdocuments/{languagecode}](#get-validdocumentslanguagecode)
 * [POST /validdocuments/search](#post-validdocumentssearch)
 * [POST /validdocuments/filtervalues](#post-validdocumentsfiltervalues)
+* [POST /validdocuments/map/{doccategorycode}/{doctypecode}](#post-validdocumentsmapdoccategorycodedoctypecode)
+* [PUT /validdocuments/unmap/{doccategorycode}/{doctypecode}](#put-validdocumentsunmapdoccategorycodedoctypecode)
 
 ### Resource URL
 ### `GET /validdocuments/{languagecode}`
@@ -1412,3 +1414,139 @@ KER-MSD-071 | Exception during inserting data into db | Insertion Issue
 KER-MSD-016 | Valid document not found | Data Not Found
 KER-MSD-113 | Error occurred while deleting a mapping of Document Category and Document Type details | Deletion Issue
 KER-MSD-XXX | Error occurred while fetching Document Categories and Document Types | Fetching Issue
+
+### POST /validdocuments/map/{doccategorycode}/{doctypecode}
+
+This service is for the valid document mapping category with document category with document type code.
+
+### Resource URL
+### `POST /validdocuments/map/{doccategorycode}/{doctypecode}`
+
+### Resource details
+
+Resource Details | Description
+------------ | -------------
+Response format | JSON
+Requires Authentication | Yes
+
+### Parameters
+Name | Required | Description | Default Value | Example
+-----|----------|-------------|---------------|--------
+doccategorycode|Yes|document category code| |-NA-|
+doctypecode|Yes|document type code| |-NA-|
+
+### Example Request
+```
+https://mosip.io/v1/masterdata/validdocuments/map/POE/POC
+```
+
+### Response 
+```JSON
+{
+  "id": null,
+  "version": null,
+  "responsetime": "2020-02-27T10:20:25.968Z",
+  "metadata": null,
+  "response": {
+    "status": "mapped",
+    "message": "Document Category POB - Document Type Mapping CIN is added successfully"
+  },
+  "errors": null
+}
+```
+
+#### Error Response:
+``` JSON
+{
+  "id": "string",
+  "version": "string",
+  "metadata": {},
+  "responsetime": "yyyy-MM-dd'T'HH:mm:ss.SSS'Z'",
+  "errors": [
+    {
+      "errorCode": "string",
+      "message": "string"
+    }
+  ],
+ "response": null
+}
+
+```
+
+#### Failure details
+Error Code  | Error Message | Error Description
+-----|----------|-------------
+KER-MSD-500 |Internal Server Error|If system error occurs
+KER-ATH-403 |Forbidden|If unauthorized role detected
+KER-ATH-401 |Authentication Failed|If no role/invalid token is detected
+KER-MSD-071 |Exception during inserting data into DB|If any error occur from database
+KER-MSD-360 |Document Type is already mapped to the received Document Category|If document type is already mapped to document category
+KER-MSD-361 |Document Category Code %s - Document Type %s Mapping does not exist|If the mapping document doesn't exist
+
+### PUT /validdocuments/unmap/{doccategorycode}/{doctypecode}
+
+This service is used for the un-mapping document category with document type code.
+
+### Resource URL
+### `PUT /validdocuments/unmap/{doccategorycode}/{doctypecode}`
+
+### Resource details
+
+Resource Details | Description
+------------ | -------------
+Response format | JSON
+Requires Authentication | Yes
+
+### Parameters
+Name | Required | Description | Default Value | Example
+-----|----------|-------------|---------------|--------
+doccategorycode|Yes|document category code| |-NA-|
+doctypecode|Yes|document type code| |-NA-|
+
+### Example Request
+```
+https://mosip.io/v1/masterdata/validdocuments/unmap/CIN/POB
+```
+
+### Response 
+```JSON
+{
+  "id": null,
+  "version": null,
+  "responsetime": "2020-02-27T10:20:25.968Z",
+  "metadata": null,
+  "response": {
+    "status": "mapped",
+    "message": "Document Category POB - Document Type Mapping CIN is un-mapped successfully"
+  },
+  "errors": null
+}
+```
+
+#### Error Response:
+``` JSON
+{
+  "id": "string",
+  "version": "string",
+  "metadata": {},
+  "responsetime": "yyyy-MM-dd'T'HH:mm:ss.SSS'Z'",
+  "errors": [
+    {
+      "errorCode": "string",
+      "message": "string"
+    }
+  ],
+ "response": null
+}
+
+```
+
+#### Failure details
+Error Code  | Error Message | Error Description
+-----|----------|-------------
+KER-MSD-500 |Internal Server Error|If system error occurs
+KER-ATH-403 |Forbidden|If unauthorized role detected
+KER-ATH-401 |Authentication Failed|If no role/invalid token is detected
+KER-MSD-071 |Exception during inserting data into DB|If any error occur from database
+KER-MSD-363 |Document Type is already unmapped from the received Document Category|If document type is already un-mapped to document category
+KER-MSD-361 |Document Category Code %s - Document Type %s Mapping does not exist|If the mapping document doesn't exist
