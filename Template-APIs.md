@@ -1,12 +1,20 @@
-This section details about the service APIs in the template modules
+This section contains detail about the service APIs in the Template Masterdata module
 
 * [Templates API](#template-api)
 
+These APIs includes create, update and fetch APIs. Create and Update API is used by the Administrator Portal for the Create and Update Template functionality. Fetch API is used by all the modules across MOSIP (Pre-Registration, Registration Processor, IDA, Resident Services) to fetch a Template based on a given Language Code and a Template type. This template is then used by the different modules to either generate an Acknowledgement page or send a notification.
+
 * [Template Types API](#template-types-api)
+
+This API is used to create a Template Type.
 
 * [Template- Search API](#post-templatesearch)
 
+This API is used by the Administrator Portal to fetch the list of Templates based on a given filter criteria to display the list of Templates on the Portal UI.
+
 * [Template- Filter values](#post-templatefiltervalues)
+
+This API is used by the Administrator Portal UI to populate filter dropdowns on the Template List View UI Screen.
 
 # Template API
 
