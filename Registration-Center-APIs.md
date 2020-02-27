@@ -34,10 +34,15 @@ This API is used by the Administrator Portal to fetch the list of Registration C
 
 * [Registration Center Type - Filter values](#post-regcentertypesfiltervalues)
 
+This API is used by the Administrator Portal UI to populate filter dropdowns on the Registration Center Type List View UI Screen.
 
 * [Create API - Primary/Secondary](#createupdate-api)
 
+This API is a utility used by all the Create and Update APIs to perform multi-language data validation on the input received from Administrator Portal UI.
+
 * [Search API](#search-api)
+
+This API is a utility used by all the Masterdata Search APIs to accept the filter criteria and form a query to fetch data from the Database.
 
 # Registration Centers API
 
