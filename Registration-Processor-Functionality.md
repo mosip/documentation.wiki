@@ -30,7 +30,7 @@ A country decides the channel and data attributes that can be updated for the in
 1. An individual can update his/her demographic and biometric information when he/she visits the registration center.
 1. An individual can update his/her demographic information when he/she uses the resident portal.
 
-## e-activate individual’s ID 
+## De-activate individual’s ID 
 This feature is used to de-activate an individual’s ID. When an individual’s ID is deactivated, then he/she will not be able to authenticate himself/herself by using UIN or VID.
 
 If a country wants to deactivate an individual’s ID due to any specific reason, the system deactivates the individual’s ID after certain validations are performed in Registration Processor.
@@ -166,7 +166,7 @@ Deduplication is the process to find a duplicate by comparing the individual’s
     1. If a potential match is not found in [**Automated Biometric Identification System**](Automated-Biometric-Identification-System-(ABIS)-Interface) or Demographic deduplication, then system sends the packet to perform biometric deduplication.
 
 * Biometric deduplication 
-1. The system performs Biometric deduplication (1:N, where N indicates the whole set of biometric available in the system) by sending the data to [**Automated Biometric Identification System (ABIS) **](Automated-Biometric-Identification-System-(ABIS).md)
+1. The system performs Biometric deduplication (1:N, where N indicates the whole set of biometric available in the system) by sending the data to [**Automated Biometric Identification System (ABIS)**](Automated-Biometric-Identification-System-(ABIS).md)
 1.  ABIScompares the biometric data received with the whole set of the data to find a potential match based on a configured threshold.
 1. If a potential match is found in the ABIS, then the system sends the packet for manual verification.
 1. If a manual verifier (experts who know more about biometrics) finds a duplicate, then the system rejects the packet.
