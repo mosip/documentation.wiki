@@ -40,4 +40,14 @@ Packet processing will have multiple stages and each stage will vary in its comp
 
 ### Upgradeability : Each step in the processor must be independent of other steps such that logic of a step can be changed to improve efficiency without affecting the overall flow
 
-## Logical view
+# Services
+For detailed description of Registration Processor Services refer to [registration processor repo](https://github.com/mosip/registration/registration-processor).
+
+For high level and low level design refer to [registration processor repo](https://github.com/mosip/registration/registration-processor)
+
+# Build and deploy
+Refer to build and deploy instructions in [registration processor repo](https://github.com/mosip/registration/registration-processor).
+
+# APIs
+[Registration Processor APIs](Registration-Processor-APIs)
+
