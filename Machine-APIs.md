@@ -1,4 +1,4 @@
-This section details about the service APIs in the Machine module
+This section contains detail about the service APIs in the Machine Masterdata module
 
 
 * [Machines API](#machines-master-api)
