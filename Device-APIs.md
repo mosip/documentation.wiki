@@ -1,23 +1,41 @@
-This section details about the service APIs in the Document modules
+This section contains detail about the service APIs in the Device Masterdata module
 
 
 * [Devices API](#devices-master-api)
 
+These APIs includes create and update APIs. These are used by the Administrator Portal for the Create and Update Device functionality.
+
 * [Device Types API](#device-types-master-api)
+
+These APIs includes create and update APIs. These are used by the Administrator Portal for the Create and Update Device Type functionality.
 
 * [Device Specifications API](#device-specifications)
 
+These APIs includes create and update APIs. These are used by the Administrator Portal for the Create and Update Device Specification functionality.
+
 * [Device Search API](#post-devicessearch)
+
+This API is used by the Administrator Portal to fetch list of Devices based on a given filter criteria to display the list of Devices on the Portal UI.
 
 * [Device Types Search API](#post-devicetypessearch)
 
+This API is used by the Administrator Portal to fetch list of Device Types based on a given filter criteria to display the list of Device Types on the Portal UI.
+
 * [Device Spec Search API](#post-devicespecificationssearch)
+
+This API is used by the Administrator Portal to fetch list of Device Specifications based on a given filter criteria to display the list of Device Specifications on the Portal UI.
 
 * [Device - Filter values API](#post-devicesfiltervalues)
 
+This API is used by the Administrator Portal UI to populate filter dropdowns on the Device List View UI Screen.
+
 * [Device Types - Filter values API](#post-devicetypesfiltervalues)
 
+This API is used by the Administrator Portal UI to populate filter dropdowns on the Device Types List View UI Screen.
+
 * [Device Spec - Filter values API](#post-devicespecificationsfiltervalues)
+
+This API is used by the Administrator Portal UI to populate filter dropdowns on the Device Specifications List View UI Screen.
 
 # Devices Master API
 
