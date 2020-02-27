@@ -1,8 +1,11 @@
-This section details about the service APIs in the common modules
+This section contains detail about the service APIs in the Common Masterdata module
 
 * [Titles API](#titles-master-api)
 
+These APIs includes create, update and fetch APIs. Create and Update API is used by the Administrator Portal for the Create and Update Title functionality. Fetch APIs are used by IDA to separate out Name from the title.
+
 * [Titles- Search API](#post-titlessearch)
+
 
 * [Titles- Filter values](#post-titlesfiltervalues)
 
