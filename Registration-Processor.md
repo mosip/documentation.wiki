@@ -4,7 +4,7 @@ Registration Processor processes the data (demographic and biometric) of an Indi
 - Existing ID system(s) of a country
 
 # Detailed functionality
-[Registration Processor Functionality](Registration-Processor-Functionality.md)
+[Registration Processor Functionality](Registration-Processor-Functionality)
 
 # Process flow
 ![](_images/reg_processor/reg_processor_new_packet_flow.jpg)
