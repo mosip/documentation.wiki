@@ -1,4 +1,4 @@
-This section details about the service APIs in the Document modules
+This section details about the service APIs in the Machine module
 
 
 * [Machines API](#machines-master-api)
@@ -7,11 +7,19 @@ These APIs includes create, update and fetch APIs. Create and Update API is used
 
 * [Machine Types Master API](#machine-types-master-api)
 
+These APIs includes Create, Update, Search and Filter API which are used by the Administrator Portal. Create and Update API is used for the Create and Update Machine Type functionality. Search API is used by the portal to fetch the list of Machine Types based on a filter criterion to display the list of Machine Types on the UI and Filter API is used by the portal to populate Machine Type Filter Dropdowns on the Portal UI.
+
 * [Machine Specifications API](#machine-specifications)
+
+These APIs include Create, Update, Search and Filter API which are used by the Administrator Portal. Create and Update API is used for the Create and Update Machine Specification functionality. Search API is used by the portal to fetch the list of Machine Specification based on a filter criterion to display the list of Machine Specification on the UI and Filter API is used to populate Machine Specification Filter Dropdowns on the Portal UI.
 
 * [Machine - Search API](#post-machinessearch)
 
+This API is used by the Administrator Portal to fetch list of Machines based on a given filter criteria to display the list of Machines on the Portal UI.
+
 * [Machine - Filter values](#post-machinesfiltervalues)
+
+This API is used by the Administrator Portal UI to populate filter dropdowns on the Machine List View UI Screen.
 
 
 # Machines Master API
