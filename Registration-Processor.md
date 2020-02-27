@@ -3,7 +3,10 @@ Registration Processor processes the data (demographic and biometric) of an Indi
 - MOSIP Registration Client
 - Existing ID system(s) of a country
 
-## Registration Processor process flow
+# Detailed functionality
+[Registration Processor Functionality](Registration-Processor-Functionality.md)
+
+# Process flow
 ![](_images/reg_processor/reg_processor_new_packet_flow.jpg)
 &nbsp;  
 &nbsp; 
