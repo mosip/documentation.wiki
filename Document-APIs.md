@@ -1,12 +1,17 @@
-This section details about the service APIs in the Document modules
+This section contains detail about the service APIs in the Document Masterdata module
 
 
 * [Documents Categories API](#documents-category-master-api)
 
+These APIs include Create, Update, Fetch, Search and Filter API which are used by the Administrator Portal. Create and Update API is used for the Create and Update Document Category functionality. Search API is used by the portal to fetch the list of Document Categories based on a filter criterion to display the list of Document Categories on the UI and Filter API is used to populate Document Category Filter Dropdowns on the Portal UI. Fetch APIs of Document Category are used by Pre-Registration UI to display the list of Document Categories for the Applicant to view and by the ID Object Validator to validate the Document Category received in the packet in Registration processor.
+
 * [Documents Types API](#documents-types-api)
+
+These APIs include Create, Update, Fetch, Search and Filter API which are used by the Administrator Portal. Create and Update API is used for the Create and Update Document Type functionality. Search API is used by the portal to fetch the list of Document Types based on a filter criterion to display the list of Document Types on the UI and Filter API is used to populate Document Types Filter Dropdowns on the Portal UI. Fetch APIs of Document Type are used by Pre-Registration UI to display the list of Document Types for the Applicant to view and select and by the ID Object Validator to validate the Document Type received in the packet in Registration processor.
 
 * [Valid Documents API](#valid-documents-api)
 
+These APIs includes the Map, Unmap, Search and Filter API which are used by the Administrator Portal. Map and Unmap API is used by the portal to create and remove mapping of Document Category and Document Type. Search API is used by the portal to fetch the mappings of Document Categories and Document Types based on a filter criterion to display the list of mappings on the UI. Filter API is used to populate Document Mappings Filter Dropdowns on the Portal UI.
 
 # Documents Category Master API
 
