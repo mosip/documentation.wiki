@@ -1858,15 +1858,15 @@ All the Create API's use the common class to create masterdata, Please find the 
 
 Create : 
 
-*) Primary language must be created first and then id must be passed in the secondary language request.
+* Primary language must be created first and then id must be passed in the secondary language request.
 
-*) Primary id must be passed blank for primary language request.
+* Primary id must be passed blank for primary language request.
 
-*) Primary language will not be activated unless Secondary language is created.
+* Primary language will not be activated unless Secondary language is created.
 
-*) Primary Id for Center/Machine will be sequential Id's and other masterdata's will be auto generated values.
+* Primary Id for Center/Machine will be sequential Id's and other masterdata's will be auto generated values.
 
 Update :
 
-*) Activation and deactivation will be done , If we only pass the primary language with active/deactivate in the request.
+* Activation and deactivation will be done , If we only pass the primary language with active/deactivate in the request.
 
