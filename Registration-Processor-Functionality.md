@@ -8,7 +8,7 @@ The packet received from the Registration Client goes through various sanity che
 1. Re-activate individual’s ID
 1. Find an individual’s ID
 
-## New ID Issuance 
+## New ID issuance 
 
 A new ID issuance requires an individual to visit a registration center and provide the required information to register himself/herself in MOSIP for the first time.
 
@@ -20,7 +20,7 @@ MOSIP generates two types of VID such as Perpetual VID and Temporary VID.
 1. Perpetual VID: Registration Processor will create a new perpetual VID once UIN is generated successfully.
 1. Temporary VID: individual can use Resident portal to generate or re-generate a new temporary VID.
 
-## Update individual’s Information 
+## Update individual’s information 
 After an ID is created for an individual, then he/she can choose to update his/her demographic or biometric information. The system provides two different channels by which an individual can update his/her information - by visiting a registration center and by using the resident portal.
 
 In both the cases, the individual’s information is securely packaged and sent to Registration Processor. After all successful validations, the system updates the individual’s information and sends his/her updated ID credential through the country’s configured printing and postal service.
@@ -44,7 +44,7 @@ If a country wants to reactivate an individual’s deactivated ID due to any spe
 When an individual forgets their ID information he/she can find it by providing their biometric information in the Registration Center. Registration processor then uses the captured biometrics to find the individual’s ID and sends his/her ID credential to their registered address through the country's configured printing and postal service.
 
 
-# Configurable Workflow 
+# Configurable workflow 
 ## Orchestration 
 
 Orchestration is the process of configuring various independent services, which will coordinate and manage to achieve a business goal.
@@ -53,13 +53,13 @@ In Registration Processor, there are various independent stages (such as Packet 
 
 These all stages are connected to each other using a workflow manager to perform various ID lifecycles events for an individual. 
 
-## Retry Processing (In case of exceptions/failures) 
+## Retry processing (in case of exceptions/failures) 
 When multiple systems interact with each other, there might be a communication issues due to a network lag. Registration Processor interacts with multiple external systems (Printing and Postal Service Provider, ABIS system, country’s external ID systems). Hence, there is high probability of having network failures between the two systems. 
 
 Instead of failing to process the packets because of such network issues, Registration Processor provides a feature to retry connecting with the external system after a second or two for a certain number of times (which is configurable).
 
 
-## Resume Workflow 
+## Resume workflow 
 MOSIP system has the capability to recover and continue packet processing if any incident happens which stops processing of some of the packets. These incidents can be: an external/internal stage is not responding, database connection is lost, dependent packets have not been processed, etc.
 
 In case of such incidents, the system have a mechanism in place which identifies any packets that are stuck at a particular stage for a long period of time and resume processing at a configured time.
@@ -71,19 +71,19 @@ If a country wants to integrate MOSIP with their system to share information to/
 
 Registration processor architecture gives flexibility to customize the workflow to plug-in additional stages and exclude existing stages as per the business need.
 
-## Multiple Workflows 
+## Multiple workflows 
 An ID goes through various lifecycles (ID issuance, update of ID information, activating or deactivating an ID) and each lifecycle has its own set of stages to achieve the end goal. 
 
 These stages are glued together to form a workflow. Hence, based on the ID lifecycle, Registration Processor has multiple workflows.
 
 Having multiple workflow increase reusability of stages, readability of workflow configured for each event and maintainability of each workflow which also involve customizing workflow based on the country’s need.
 
-## Scalability and Throughput 
+## Scalability and throughput 
 MOSIP is scalable so that it can handle any kind of processing load or request in the future without disturbing the base architecture. MOSIP infrastructure can handle additional processing request based on the requirement of a country. The architecture is designed in such a way that it is flexible to support scalability and holds the request until the end goal is achieved.
 
-#  Types of Stages 
-## Pre-processing Validations 
-###  Sanity Check 
+#  Processing of packet
+## Pre-processing validations 
+###  Sanity check 
 When Registration Processor receives a packet, the system performs various sanity checks on the packet, such as:
 
 1. Authentication of the request: If the request is coming from a verified source.
@@ -93,7 +93,7 @@ When Registration Processor receives a packet, the system performs various sanit
 1. Packet format check: If the packet format is per the configured format.
 1. Duplicate check: If the request received is not a duplicate request.
 
-### Virus Scan 
+### Virus scan 
 Virus Scanning is an important process, which helps to detect and move the virus infected packets to the quarantine zone. With a good virus scanner integrated in MOSIP will prevent virus interference.
 
 Whenever virus scanning is performed in Registration Processor, the encrypted packets are first scanned and then the packets are decrypted in-memory and scanned.
@@ -102,7 +102,7 @@ Virus scanning is performed twice in Registration Processor:
 1. When a packet is received by Registration Processor.
 1. When Registration Processor stores the packet in its internal secure file system.
 
-### Machine-Center Mapping 
+### Machine-Center mapping 
 When a packet is created in Registration Client, the packet will be created using a registered machine, devices, registration officer, registration supervisor, and registration center.
 
 To make sure that the packets are created as per the defined rules, the system performs the following validations:
@@ -113,13 +113,13 @@ To make sure that the packets are created as per the defined rules, the system p
 1. Packet must be created in working days and not in holidays.
 1. The GPS must be captured when a packet is created.
 
-### Officer & Supervisor Validation 
+### Officer & supervisor validation 
 When a packet is created in Registration Client, the officer or supervisor will authenticate himself/herself and the same is captured in the packet. There are three modes by which an officer or supervisor can authenticate himself/herself, which are listed below:
 1. Biometric authentication
 1. Password based authentication
 1. OTP based authentication
 
-In case of Biometric authentication, Registration Processor authenticates the officer/supervisor again after receiving the packet from the Registration Client.
+In case of biometric authentication, Registration Processor authenticates the officer/supervisor again after receiving the packet from the Registration Client.
 
 ## Processing 
 ###  Individual's data validations* 
@@ -140,8 +140,8 @@ When an individual visits the Registration Center to get an ID or update his/her
 
 _*This is factored for future releases and is not part of current implementation._
 
-###  Functional Validations 
-####  File & Document Validation 
+###  Functional validations 
+####  File & document validation 
 
 When the Registration Packets are received from Registration Client, the system checks if all the files listed in the packet are available. If available, the system verifies if the documents required for an individual are present in the packet as per the data captured. In order to perform this validation, the mapping of the data captured and mandatory document required can be configured by the country.
  
@@ -149,7 +149,7 @@ For Example:
 1. If name is captured, the country can add a validation for Proof of Identity.
 1. If address is captured, the country can add a validation for Proof of Address.
 
-#### Introducer Validation 
+#### Introducer validation 
 An Introducer in MOSIP is one who introduces someone attempting to register without any valid document or proof of identity. In the current implementation, in the context of Minor's registration Introducer is the parent or guardian of the minor (child) who approaches the center for registration. 
 
 A minor is not mature enough to provide biometrics (like fingerprints or iris) as they are under developed during the time of registration, hence, the parent or guardian acts as the Introducer to register the minor in MOSIP.
@@ -158,16 +158,16 @@ When a minor is registered, the Registration Client mandates the capture of the 
 
 To support the Principle of Inclusion, an Introducer can be any individual whose biometrics are registered in MOSIP.
 
-#### Deduplication – Demographic, Biometrics 
+#### Deduplication – demographic, biometrics 
 Deduplication is the process to find a duplicate by comparing the individual’s details (biometric and demographic data) with the data stored in the system.
 * Demographic deduplication 
     1. The system compares the demographic details (name, gender, and date of birth) of the individual with the data available in the system to find a potential match.
-    1. If a potential match is found, then the system sends the packet to [**Automated Biometric Identification System**](Automated-Biometric-Identification-System-(ABIS)-Interface) to perform 1:1 biometric match (it is an additional check to confirm that it is a duplicate).
-    1. If a potential match is not found in [**Automated Biometric Identification System**](Automated-Biometric-Identification-System-(ABIS)-Interface) or Demographic deduplication, then system sends the packet to perform biometric deduplication.
+    1. If a potential match is found, then the system sends the packet to [ABIS](Automated-Biometric-Identification-System-(ABIS)) to perform 1:1 biometric match (it is an additional check to confirm that it is a duplicate).
+    1. If a potential match is not found in ABIS or demographic deduplication, then system sends the packet to perform biometric deduplication.
 
 * Biometric deduplication 
-1. The system performs Biometric deduplication (1:N, where N indicates the whole set of biometric available in the system) by sending the data to [**Automated Biometric Identification System (ABIS)**](Automated-Biometric-Identification-System-(ABIS).md)
-1.  ABIScompares the biometric data received with the whole set of the data to find a potential match based on a configured threshold.
+1. The system performs biometric deduplication (1:N, where N indicates the whole set of biometric available in the system) by sending the data to ABIS 
+1.  ABIS compares the biometric data received with the whole set of the data to find a potential match based on a configured threshold.
 1. If a potential match is found in the ABIS, then the system sends the packet for manual verification.
 1. If a manual verifier (experts who know more about biometrics) finds a duplicate, then the system rejects the packet.
 1. If the manual verifier or ABIS does not find a duplicate, then the system sends the packet for UIN generation.
@@ -188,16 +188,16 @@ Data enrichment is a value adding process, where external data from multiple sou
 #### Manual verification for external system data update 
 When there are any discrepancies between the data received from external system vs. the data captured during registration, a country may opt to manually verify the data.  The System Integrator in such case may build a Manual Verification Module for external system data mismatch. 
 
-#### Manual Adjudication 
-When Biometric Deduplicates are found in ABIS, the System Integrator can plug-in the Manual Adjudication Stage, which would send the biometric and demographic data of the duplicates to a Manual Adjudicator. The Manual Adjudicator now can perform various validations on the duplicate data and inform the MOSIP system if the two records are duplicates or not.
+#### Manual adjudication 
+When biometric deduplicates are found in ABIS, the System Integrator can plug-in the Manual Adjudication Stage, which would send the biometric and demographic data of the duplicates to a Manual Adjudicator. The Manual Adjudicator now can perform various validations on the duplicate data and inform the MOSIP system if the two records are duplicates or not.
 
-#### ABIS Integration 
-The MOSIP System, in-order to perform Biometric Deduplication (validate if there are no biometric duplicates in system), integrates with an ABIS.
+#### ABIS integration 
+The MOSIP System, in-order to perform biometric deduplication (validate if there are no biometric duplicates in system), integrates with an ABIS.
 
 ABIS Middleware which is designed by MOSIP and MOSIP Middleware designed by ABIS is used to communicate between MOSIP system and ABIS.
 
-###  ID Issuance 
-####  Identity Generation - UIN Generation and association
+###  ID issuance 
+####  Identity generation - UIN generation and association
 
 After all the business validations are completed, the system gets a Unique Identification Number (UIN) from the UIN generation API and allocates the UIN by sending the new UIN number and the individual's information to ID Repository. 
 
@@ -205,24 +205,24 @@ After all the business validations are completed, the system gets a Unique Ident
 
 After all the business validations are performed for a new ID issuance or updating an individual’s information, this information is sent to ID Repository for storing or updating the information respectively. 
 
-####  Data Extractor for ID Authentication 
+####  Data extractor for ID authentication 
 The system that extracts the latest copy of an individual’s data after the individual has registered in MOSIP or has updated their data in MOSIP and sends it to ID Authentication. Now, ID Authentication can use the latest copy of the individual’s data for authentication.         
 
-### Capture Audit Trails/Analytics Data
+### Capture audit trails/analytics data
 When any transaction is performed in MOSIP system or the packet fails any validations or any system level exception happens, then the same is captured as part of MOSIP audit trails, which can be further used for reporting/analytics as required.
 
-##  Post-Processing 
+##  Post-processing 
 ###  Notification 
 
 Notification (SMS/Email as configured), which is received by an individual is the final step of all the life cycle processes. System sends a notification to the individual for various life cycle scenarios such as, successful or un-successful issuance of UIN, update of UIN data, activate or deactivate UIN, finding a lost UIN, etc. using templates defined in the system.
  
-### Print & Post 
+### Print & post 
 When an individual’s ID is created or an individual’s data is updated, the system sends the individual’s physical ID credential to the individual’s registered address. 
 
 This feature is the post processing integration point for Registration Processor, where a country can generate the PDF of the individual’s ID and sends it to the country’s configured printing and postal service provider. The printing and postal service provider in turn would print the physical ID credential and deliver it to the individual’s registered address.
 
 
-###  Packet Processing Status 
+###  Packet processing status 
 After the Registration Client sends the packet to Registration Processor, it starts processing the packet. Registration Processor enables the Registration Client to know the processing status of such packets. The probable packet statuses are as follows:
 1. PROCESSING: The packet is under processing.
 1. PROCESSED: The packet has been processed and Registration Client deletes the packet from its storage location.
