@@ -25,5 +25,5 @@ Refer to build and deploy instructions in [pre-registration repo](https://github
 # APIs
 [Pre-Registration APIs](Pre-Registration-APIs)
 
-# Pre-Registration UI Reference Implementation
-MOSIP provides a reference implementation of pre-registration UI that may be customised as per country needs. The implementation is available in [ref impl repo](https://github.com/mosip/mosip-ref-impl).
+# UI Reference Implementation
+MOSIP provides a reference implementation of Pre-Registration UI that may be customised as per country needs. The implementation is available in [ref impl repo](https://github.com/mosip/mosip-ref-impl).
