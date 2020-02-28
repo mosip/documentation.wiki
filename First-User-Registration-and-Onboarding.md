@@ -1,7 +1,7 @@
 Steps to generate the first User in MOSIP eco-system, refer below for the process:
 
 ### 1. Creating the First User in LDAP
-* First the role "Default" need to be created in LDAP with all other roles ([**Refer to the link for more details**](Getting-Started#65-steps-to-install-and-configuration-ldap)).
+* First the role "Default" need to be created in LDAP with all other roles ([**Refer to the link for more details**](https://github.com/mosip/documentation/wiki/Steps-to-Install-and-config-LDAP)).
 * A User say 'X' has to be created in LDAP and the role “Default” needs to be mapped
 * Preferred login for users with role "Default" should be set as User ID and Password as part of Master Data as mentioned below.
 
