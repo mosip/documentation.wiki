@@ -8,12 +8,12 @@ MOSIP and Partners communicate with each other when indviduals avail services of
 # Security at various levels
 ##  Network Layer
 * All communication from Partners to MOSIP is routed via the MISP.
-*  The communication is protected via the secured network protocol suite of IPSec. 
+* The communication is protected via the secured network protocol suite of IPSec. 
 	
 ![Network communications](_images/security/partner-mosip-communication_NW.jpg)
 	
 ## Presentation Layer
-Process flow for communincation at Presentation Layer:
+Process flow for communication at Presentation Layer:
 1. Partner pings MOSIP. 
 1. Partner gets the MOSIP certificate which is signed by the Root CA.
 1. Partner then verifies the MOSIP certificate with the Root CA.
@@ -23,14 +23,14 @@ Process flow for communincation at Presentation Layer:
 	
 ![Communication diagram](_images/security/partner-mosip-communication_PresentationLayer.jpg)
 	
-## Application Layer - Encryption of the content
+## Application Layer - Encryption 
 
 1. The data is encrypted in the Application Layer itself before it gets into the Presentation Layer. 
 1. The Encryption certificate is shared across by both the parties (MOSIP & Partners) to decrypt the content. 
 	
 ![Communication diagram](_images/security/partner-mosip-communication_AppLyr_encryption.jpg)
 	
-## Application Layer - Digitial signature
+## Application Layer - Digital signature
 
 1. Both the parties (MOSIP and Partner) have to sign the request and response in the communication. 
 2. Partner signs request and response using Partner's signature certificate.  MOSIP can verify the signature using Partner's public key. 
@@ -38,7 +38,7 @@ Process flow for communincation at Presentation Layer:
 	
 ![Communication diagram](_images/security/partner-mosip-communication_AppLyr_signatures.jpg)
 
-## Certficates used
+## Certificates used
 Altogether, 3 certificates are used in the communication: 
 1. SSL certificate: Used in the Presentation Layer
 1. Encryption certificate: Used in the Application Layer
