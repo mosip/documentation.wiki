@@ -1,4 +1,5 @@
 #  Login/create a user account
+
 ##  Login using email
 User can login to the pre-registration portal by providing their email id. The system validates the email id, once validated sends an OTP to the email id as provided. The user enters the OTP as received. The system validates the OTP entered and redirects the user to fill demographic form (if first-time) or Dashboard (if existing user).
 
@@ -13,13 +14,14 @@ If the user wishes to logout of the pre-registration system, he/she can opt to s
 If the user is inactive for X minutes (X is configurable), the system notifies the user one minute before the configured timeout limit. In such case, the system will not save any user data.
 
 #  Creating an application
+
 ##  Provide demographic data 
 
 The user is provided with demographic form based on the [ID Object Definition](MOSIP-ID-Object-definition) for new pre-registration application, user fills demographic details (e.g., Full Name, Age/DOB, Gender, Residential status, Address, mobile number, email id, etc.). The system validates the fields entered, the system also checks for the mandatory fields. Additionally, the system validates for any blacklisted words entered (as configured by the country). Once validated a pre-registration request id (PRID) is generated and the demographic details provided gets mapped to that PRID.
 
 Note: Consent is sought from the user for every new application created in the system.
 
-# Provide consent 
+## Provide consent 
 
 An user Logs in to the pre-registration system with mobile number or email id and then opts to create a new application form. Before filling the form, the user is advised to provide their consent for storage and utilization of their personal information. The consent is sought from the user for every new application created in the system. On providing their consent, the system redirects the user to start the pre-registration application (demographic details). The data as part of the consent form is rendered as setup by the admin.
 
@@ -78,13 +80,13 @@ The user can discard the pre-registration by clicking on the Delete icon for the
 
 
 #  Attaching documents to the application
+
 ## Document Categories and Applicable Document Types 
 1. When user provides their demographic data, the pre-registration system captures the data. 
 1. Based on the parameters (from Config file) for example - gender, age and residential status (Foreigner, National) from the demographic data, applicant types are determined. The pre-registration system then sends the id to the mapping.
 1. Based on the Applicant type, the Applicable Document categories are received from the mapping. The pre-registration system then displays only applicable categories.
 1. The Document Category and type of documents in each category to be uploaded varies based on the applicant type. pre-registration system displays only those types to the applicant.
 1. Once the documents are uploaded by applicant the system performs virus scan to check the integrity of the document. Once the virus scan is done the document is encrypted and stored in the database
-
 
 ## Referring to already uploaded documents
 * The POA (Proof of Address) document could be uploaded or can be referred to an already uploaded POA of an existing applicant
@@ -93,7 +95,9 @@ The user can discard the pre-registration by clicking on the Delete icon for the
 
 
 #  Booking an appointment
+
 ##  Choosing a registration center for appointment
+
 ###  Recommended centers based on postal code 
 1. The system recommends registration centers based on the postal code(s) of all the applicants for whom the appointment is to be booked
 1. The search results have the following information about the registration center: name, address, working hours, contact person, center type, and contact number
@@ -147,8 +151,8 @@ Additionally, in case of any change made by the administrator in terms of updati
 1. An user at this stage may opt to search registration center. In this case the appointment-booking (Time Slot selected) done is removed
 1. An user cannot  Re-book the appointment if the appointment booking is less than 48 hours (configurable) from time of booking
 
-
 # Appointment acknowledgement 
+
 1. An Acknowledgement is triggered after cuccessful completion of pre-registration (booking an appointment)
 1. The acknowledgement contains the following information: name, pre-registration id, age/DoB, mobile number, email id and registration center details, appointment date, appointment time)
 1. A QR code is generated based on the demographic details and the pre-registration ID. This QR code can be scanned at the registration center to fetch the details of the user provided during pre-registration process
@@ -168,7 +172,9 @@ Additionally, user can opt to manually trigger notification(s) to the contact de
 The confirmation acknowledgement is also rendered on screen with a confirmation message of the notification being triggered. (Subject to the notification parameter configuration and if any mobile/email id was provided)
 
 # Registration Client Services
+
 ##  Retrieve application data by PRID
+
 Upon receiving the registration center id, date range (start date, end date) for the List of pre-registrations, user id (Registration Officer/Supervisor) from Registration client, the pre-registration system processes the information.
 1. The system generates a Transaction id
 1. The system then Fetches all the pre-registrations within the Date Range (Start Range, End Date) and for the registration center id received and calculates the count of the pre-registration ids being sent.
@@ -177,4 +183,5 @@ Upon receiving the registration center id, date range (start date, end date) for
 1. The system sends the zip file per pre-registration id consisting of Demo Data, Files, and appointment Time.
 
 #  Audit 
+
 When any transaction is performed, then the same is captured as part of MOSIP Audit Trails, which can be further used for Reporting/Analytics as required.
