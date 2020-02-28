@@ -49,30 +49,30 @@ Following roles have to be created using the process as mentioned above.([Refer 
 
    b. The sequence should start from 10000. Keeping the length other than 5 digits will fail validations as the same Center ID is used to generate the Request ID (Registration ID). 
 
-   c. For each Center created, Center ID should be incremented sequentially to avoid inconsistency in data. 
-1. **Center Name**: Country defined name for the Center
-1. **Center Type Code**: (Should be kept as “REG”). Center Type Code will come from a Center Type Masterdata which currently have one center Type defined as “Regular” and Code as “REG”. More Center Types can be defined by the country in the Center Type Masterdata.
+   c. For each Center created, Center ID should be incremented sequentially to avoid inconsistency in data.
+1. **Center Name**: Name of the Center as required by the Country
+1. **Center Type Code**: Center Type Code will come from a Center Type Masterdata which currently have one center Type defined as “Regular” and Code as “REG”. More Center Types can be defined by the country in the Center Type Masterdata.
 1. **Address Line 1**: It is an Optional Field but should be defined to be visible to the resident on the Pre-Registration UI
 1. **Address Line 2**: It is an Optional Field
 1. **Address Line 3**: It is an Optional Field
 1. **Latitude**: Should be defined in format **XX.XXXX**. minimum 4 digits are need after the decimal for the accuracy to be atleast 11 meters on the GPS map on Pre-Registration Portal
 1. **Longitude**: Should be defined in format **XX.XXXX**. minimum 4 digits are need after the decimal for the accuracy to be atleast 11 meters on the GPS map on Pre-Registration Portal
-1. **Location Code**: Maps the Registration Center to a Location. Should be a location code referring to a location defined in the location Masterdata table. Should always be the code of the location which is at the lowest hierarchy level
+1. **Location Code**: This field maps the Registration Center to a Location. This should be a location code referring to a Location defined in the location Masterdata table. It should always be the code of the location which is at the lowest hierarchy level
 1. **Contact Phone**: An optional field. Usually a point of contact for a Registration Center
-1. **Contact Person**: Name of the person who is a point of contact for a Registration Center
-1. **Number of Kiosk**: Number of Registration Kiosk a Registration Center will have to register residents. This number is used by the pre-registration to calculate appointment slots for Registration. This should always be equal to the number of machines assigned to the Center or will be assigned to the Center. Refer [**point 2.5**](#25-map-the-machine-to-a-center) in steps below
+1. **Contact Person**: An optional field. Should be the name of the person who is a point of contact for a Registration Center
+1. **Number of Kiosk**: Number of Registration Kiosk a Registration Center will have to register residents. This number is used by the pre-registration to calculate appointment slots for Registration. This should always be equal to the number of machines assigned to the Center or which will be assigned to the Center. Refer [**point 2.5**](#25-map-the-machine-to-a-center) in steps below
 1. **Working Hours**: Should be the difference of “**Center Start Time**” and “**Center End Time**”. Should be in format **hh:mm:ss**
 1. **Per Kiosk Processing time**: Duration of Registration Appointment defined as per the country requirement. This attribute is used by pre-Registration to calculate appointment slots. Should be in format **hh:mm:ss**
 1. **Center Start Time**: Time when Center would start taking registration of Residents. This time is used by Pre-Registration to calculate appointment slots. Should be in format **hh:mm:ss**
 1. **Center End Time**: Time when the Center closes. This time is used by Pre-Registration to calculate appointment slots. Should be in format **hh:mm:ss**
-1. **Lunch Start Time**: Starting of Lunch Time the Center would have in-between the Working hours. It is used by Pre-Registration to calculate appointment slots. Should be in format **hh:mm:ss**
-1. **Lunch End Time**: Ending of Lunch Time the Center would have in-between the Working hours. It is used by Pre-Registration to calculate appointment slots. Should be in format **hh:mm:ss**
-1. **Time Zone**: (GTM+01:00) CENTRAL EUROPEAN TIME
-1. **Holiday Location Code**: Refers to the location to which country defined holidays are mapped in holiday location table. Should come from the Holiday master table. Current values can only be “**KTA**” or “**RBT**” as holidays are only defined for these two location codes.
-1. **Zone Code**: Contains the Zone code to which the Registration Center should be tagged to. The Administrative Zones are defined by a country to better manage the resources(Centers, Machines and Devices) used in Registration Process. These are defined in Masterdata table 'zone' in hierarchical fashion similar to Location masterdata
+1. **Lunch Start Time**: Starting of Lunch Time the Center would have in-between the Working hours. It is used by Pre-Registration to calculate appointment slots. Should be in format **hh:mm:ss**. This is an optional field.
+1. **Lunch End Time**: Ending of Lunch Time the Center would have in-between the Working hours. It is used by Pre-Registration to calculate appointment slots. Should be in format **hh:mm:ss**. This is an optional field.
+1. **Time Zone**: Time zone of a country. Should be in this format - (GTM+01:00) CENTRAL EUROPEAN TIME
+1. **Holiday Location Code**: It refers to a code of a location which belongs to the holiday locatiom hierarchy level defined by the country in the configuration. This hierarchy level defines a level to which a country decides to map holidays to.
+1. **Zone Code**: Contains the Administrative Zone code to which the Registration Center should be tagged to. The Administrative Zones are defined by a country to better manage the resources(Centers, Machines and Devices) used in Registration Process. These are defined in Masterdata table 'zone' in hierarchical fashion similar to Location masterdata. For Centers, this should always be the lowest level Administrative Zone code.
 1. **Language Code**: Should be the language code for the languages supported by the Country as primary/secondary Language. (E.g English - eng, French - fra, Arabic - ara)
-1. **Is_Active**: TRUE. If set as false, this Registration will not be shown up in Pre-Registration UI and no appointments will be generated for this Center
-1. **Cr_by**: `<username>` ideally name of the admin
+1. **Is_Active**: TRUE. If set as false, this will make the Center as Inactive and the Center will not show up on the Pre-Registration UI and no appointments will be generated for this Center
+1. **Cr_by**: `<username>` Ideally username of the admin creating the center
 1. **cr_dtimes**: The time at which the Center is getting created
 <br>**Note**: A Registration Center is needed to be created in all the languages supported by the country. if a country supports primary language as French and Secondary language as arabic, create the same registration center twice. One with language code as **fra** for French and one with language code as **ara** for Arabic. Center ID should be same for both the records as both the records are for one center only.<br>
 ### 2.3 Create a Machine:
