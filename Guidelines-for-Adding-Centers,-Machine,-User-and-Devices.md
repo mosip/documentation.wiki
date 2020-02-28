@@ -41,6 +41,7 @@ Following roles have to be created using the process as mentioned above.([Refer 
    8. REGISTRATION_PROCESSOR
    9. ID_AUTHENTICATION
    10. PRE_REGISTRATION_ADMIN
+   11. DEFAULT
 ### 2.2 Create a Registration Center:
 1. **Center ID**: This should be a 5-digit ID and should be in an incremental sequence for each center added. The sequence should start from 10000. Keeping the length other than 5 digits will fail validations as the same Center ID is used to generate the Request ID (Registration ID). For each Center created, Center ID should be incremented sequentially to avoid inconsistency in data. 
 1. **Center Name**: Country defined name for the Center
