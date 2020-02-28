@@ -128,7 +128,7 @@ Following roles have to be created using the process as mentioned above.([Refer 
 1. **Center ID**: from **master-registration_center**
 1. **Machine ID**: from **master-machine_master** (newly created machine)
 1. **Lang_code**: Primary language defined by the country
-1. **Is_active**: True
+1. **Is_active**: True. If kept as false, the Center and Machine will not be considered as mapped
 1. **cr_by**: `<username>` Ideally username of the admin creating the mapping
 1. **cr_dtimes**: Should be the current time at which the mapping is being created
 ### 2.8 Map the User to a Center
