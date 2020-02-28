@@ -6,6 +6,7 @@
 * If you do not have a github account, get one.
 * Deploy and try MOSIP using the [MOSIP deployer for developers](https://github.com/mosip/mosip-infra/tree/master/deployment/sandbox).
 * The [code of conduct](https://github.com/mosip/documentation/wiki/code-of-conduct) some basic ethics that must while operating within the MOSIP community.  Make sure you read it completely.  If you have any queries/suggestions, direct them to info@mosip.io.
+* If you are a developer willing to contribute to MOSIP, take a look at [MOSIP Java coding standards](https://github.com/mosip/documentation/wiki/MOSIP-Java-Coding-Standards).
 
 That's it!  You have bootsrapped yourself into the world of MOSIP.  Welcome!
 
