@@ -1,13 +1,12 @@
 # Introduction
 Registration client application captures the demographic and biometric details of an individual along with supporting information (proof documents & information about parten/guardian/introducer) and packages the information in a secure way. The information packet is sent to the server in online or offline mode for processing. 
 
-Important considerations are:
-
-* Registration client must provide a secure way of capturing an individual's demographic and biometric data. An individual's demographic and biometric data is private. So, ensuring security and privacy of the data during capture is very important. The captured data must be cryptographically secure such that the data cannot be tampered with. 
-* Registration client must provide interfaces to biometric devices that comply to industry standards. Since there are many manufacturers of biometric devices around the world, best way to ensure compatibility with a device is to comply to industry standards. This ensure that any device manufactured as per standards will work with MOSIP.
-* Registration client must work in online and offline mode. In remote areas where Internet connectivity is a challenge, Registration client must work in an offline mode to capture data. Client must provide option to transfer data to server when online. This helps in uninterrupted registrations. 
-* Registration client must have the ability to update itself remotely. Client must have the ability to update itself for patch upgrades (bug fixes/enhancements) in a remote way. There could be hundreds of client instances running on laptops/desktops. Updates on all of them must be controlled by the client and a central server.
-* Registration client must be secured such that it cannot be tampered and misused. Since Registration client must work in offline mode, there is a possibility of client software itself being tampered with. There must be enough checks and balances to detect tampering and reject such packets.
+Important considerations are as follows.  Registration client must provide the following:
+* Secure way of capturing an individual's demographic and biometric data. An individual's demographic and biometric data is private. So, ensuring security and privacy of the data during capture is very important. The captured data must be cryptographically secure such that the data cannot be tampered with. 
+* Interfaces to biometric devices that comply to industry standards. Since there are many manufacturers of biometric devices around the world, best way to ensure compatibility with a device is to comply to industry standards. This ensure that any device manufactured as per standards will work with MOSIP.
+* Work in online and offline mode. In remote areas where Internet connectivity is a challenge, Registration client must work in an offline mode to capture data. Client must provide option to transfer data to server when online. This helps in uninterrupted registrations. 
+* Ability to update itself remotely. Client must have the ability to update itself for patch upgrades (bug fixes/enhancements) in a remote way. There could be hundreds of client instances running on laptops/desktops. Updates on all of them must be controlled by the client and a central server.
+*  Tamper-proof client software. Since Registration client must work in offline mode, there is a possibility of client software itself being tampered with. There must be enough checks and balances to detect tampering and reject such packets.
 
 
 # Registration Client process flow
@@ -15,22 +14,22 @@ Important considerations are:
 ![Registration Officer Onboarding](_images/registration/reg_client_registration_officer_onboarding.jpg)
 &nbsp;
 &nbsp;
-![](_images/registration/reg_client_registration_prep.jpg)
+![Registration Preparation](_images/registration/reg_client_registration_prep.jpg)
 &nbsp;
 &nbsp;
-![](_images/registration/reg_client_registration.jpg)
+![Registration](_images/registration/reg_client_registration.jpg)
 &nbsp;
 &nbsp;
-![](_images/registration/reg_client_registration_packet_upload.jpg)
+![Packet Upload](_images/registration/reg_client_registration_packet_upload.jpg)
 &nbsp;
 &nbsp;
-![](_images/registration/reg_client_uin_update.jpg)
+![UIN Update](_images/registration/reg_client_uin_update.jpg)
 &nbsp;
 &nbsp;
-![](_images/registration/reg_client_lost_uin.jpg)
+![Lost UIN](_images/registration/reg_client_lost_uin.jpg)
 &nbsp;
 &nbsp;
-![](_images/registration/reg_client_software_update.jpg)
+![Software Update](_images/registration/reg_client_software_update.jpg)
 &nbsp;
 &nbsp;
 
@@ -40,3 +39,4 @@ Important considerations are:
 
 ## Component Architecture  
 
+![Registration client component architecture)(_images/registration/reg_client_component_architecture.png)
