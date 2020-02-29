@@ -37,5 +37,4 @@ Important considerations are as follows.  Registration client must provide the f
 ![Registration client logical view](_images/registration/reg_client_logical_architecture.png)
 
 ## Component Architecture  
-
-![Registration client component architecture)(_images/registration/reg_client_component_architecture.png)
+![Registration client component architecture](_images/registration/reg_client_component_architecture.png)
