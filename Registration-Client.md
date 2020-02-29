@@ -21,6 +21,9 @@ Important considerations are as follows.  Registration client must provide the f
 ## Packet upload
 ![Packet Upload](_images/registration/reg_client_registration_packet_upload.jpg)
 
+## End of day (EOD) process
+![EOD process](_images/registration/reg_client_eod_process.jpg)
+
 ## UIN update
 ![UIN Update](_images/registration/reg_client_uin_update.jpg)
 
