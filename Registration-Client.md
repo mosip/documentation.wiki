@@ -9,31 +9,28 @@ Important considerations are as follows.  Registration client must provide the f
 * **Tamper-proof client software**. Since Registration client must work in offline mode, there is a possibility of client software itself being tampered with. There must be enough checks and balances to detect tampering and reject such packets.
 
 # Process flow
-
+## Registration Officer Onboarding
 ![Registration Officer Onboarding](_images/registration/reg_client_registration_officer_onboarding.jpg)
-&nbsp;
-&nbsp;
+
+## Registration preparation
 ![Registration Preparation](_images/registration/reg_client_registration_prep.jpg)
-&nbsp;
-&nbsp;
+
+## Individual registration
 ![Registration](_images/registration/reg_client_registration.jpg)
-&nbsp;
-&nbsp;
+
+## Packet upload
 ![Packet Upload](_images/registration/reg_client_registration_packet_upload.jpg)
-&nbsp;
-&nbsp;
+
+## UIN update
 ![UIN Update](_images/registration/reg_client_uin_update.jpg)
-&nbsp;
-&nbsp;
+
+## Lost UIN
 ![Lost UIN](_images/registration/reg_client_lost_uin.jpg)
-&nbsp;
-&nbsp;
+
+## Software update
 ![Software Update](_images/registration/reg_client_software_update.jpg)
-&nbsp;
-&nbsp;
 
 ## Logical view
-
 ![Registration client logical view](_images/registration/reg_client_logical_architecture.png)
 
 ## Component Architecture  
