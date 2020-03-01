@@ -14,7 +14,7 @@ Partners will utilize MOSIP’s resigned digital certificate from Partner Manage
 
 # Entities and their relation 
 
-![Partner Management Entity Relations](_images/partner_management/partner_manangement_entity_relations.png)
+![Partner Management Entity Relations](_images/partner_management/partner_management_entity_relations.png)
 
 # Components
 
