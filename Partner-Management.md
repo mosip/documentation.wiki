@@ -79,7 +79,7 @@ After successful authentication, KYC response is sent back to Partner for the in
             {"attributeName": "addressLine3","required": true},
             {"attributeName": "location1","required": true},
             {"attributeName": "location2","required": true},
-            {"attributeName": "location3",required": true},
+            {"attributeName": "location3","required": true},
             {"attributeName": "postalCode","required": false},
             {"attributeName": "photo","required": true}
        ]
