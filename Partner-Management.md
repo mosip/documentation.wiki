@@ -107,3 +107,14 @@ For a partner to opt for an authentication policy, they have to generate Partner
 
 [MOSIP Partner Secure Communication](MOSIP-Partner-Secure-Communication)
 
+# Services
+
+For detailed description of Partner Management Services, high and low level design refer to [partner management repo](https://github.com/mosip/mosip-partner-portal-api).
+
+# Build and deploy
+Refer to build and deploy instructions in [partner management repo](https://github.com/mosip/mosip-partner-portal-api)
+
+# APIs
+[Partner Management](Partner-Management-Service-APIs)
+
+
