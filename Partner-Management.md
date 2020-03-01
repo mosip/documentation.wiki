@@ -102,3 +102,8 @@ For a partner to opt for an authentication policy, they have to generate Partner
 ## Logical View
 
 ![Partner Management Logical View](_images/partner_management/partner_management_logical_diagram.png)
+
+# Secure communication
+
+[MOSIP Partner Secure Communication](MOSIP-Partner-Secure-Communication)
+
