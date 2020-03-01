@@ -39,9 +39,22 @@ Important considerations are as follows.  Registration client must provide the f
 ## Component Architecture  
 ![Registration client component architecture](_images/registration/reg_client_component_architecture.png)
 
+# Registration packet structure
+
+All the registration information is zipped and encrypted in a packet and send to the server. The structure of the packet is given [here](Registration-Packet)
+
 # Registration client reference App
 
 MOSIP provides an Windows based reference implementation of the client that has UI and business logic to perform the above process flows.  The code, design, App setup, build documentation is available in [registration client repo](https://github.com/mosip/registration/registration).  The App may be modified according to a country's need.  
+
+* [App setup guide]
+* [APIs used by App]
+
+# First user on-boarding
+TBD
+
+# 
+
 
 
 
