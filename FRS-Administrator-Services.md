@@ -10,7 +10,7 @@ The Admin Portal integrates with the Key Cloak IAM to store users and provides l
 
 If an Administrator wishes to logout of the Admin Portal, he/she can opt to select the Logout option from the profile menu on the Administrator UI. The system logs out the Administrator.
 
-### 1.2.2 Auto Logout
+### Auto Logout
 
 If the user is inactive for X minutes (X is configurable), the system logs out the user automatically. In such case, the system will not save any user’s data.
 
