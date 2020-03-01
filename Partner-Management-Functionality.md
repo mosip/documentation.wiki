@@ -1,8 +1,6 @@
+#  Users and Roles 
+##  User Creation
 
-## [Introduction of Partner Management](Partner-Management)
-
-# 1. Users and Roles [**[↑]**](#table-of-contents)	 
-## 1.1 User Creation [**[↑]**](#table-of-contents)
 MOSIP allows the creation of the following roles: MISP, Partners, Partner Manager, and Policy Manager.
 
 MOSIP Admin will create and manage the roles MISP, Policy Manager and Partner Manager. Partners are created in a 
@@ -10,8 +8,8 @@ self-service mode.
 
 The system also allows Updation, Retrieval, Activation and Deactivation of the user.
  
-## 1.2 Role Mapping [**[↑]**](#table-of-contents) 
-### 1.2.1 MISP [**[↑]**](#table-of-contents)
+## Role Mapping 
+### MISP 
 #### A. MISP Creation
 Upon receiving a request to create MISP with the parameters, the system performs the following steps:
 1. Validates the credentials of the MOSIP Admin.
@@ -25,6 +23,7 @@ Upon receiving a request to create MISP with the parameters, the system performs
 1. The system then generates MISP License key and sets the default expiry of the key as  6 months. The License Key expiry is configurable.
 1. The default status of MISP and MISP License Key is active.
 1. The actor responds with the parameters: MISP ID, MISP status, MISP License Key, MISP License Key expiry, MISP License Key status, err (as applicable).
+
 #### B. Retrieve MISPs 
 
 An Admin user can retrieve a MISP ID
@@ -35,6 +34,7 @@ Upon receiving a request from the admin user to retrieve MISP ID, the system per
 1. The system fetches the data based on complete or partial match. Partial Match is defined as ‘when the input string is available in any part of a MISP Organization Name’ 
 1. The system then fetches all the MISPs available in the system if the input parameter is not provided
 1. The system responds with the following parameters: MISP ID, MISP status, MISP Organization Name,MISP Contact Number, MISP Email ID, MISP Address,MISP License Key, MISP License Key expiry, MISP License key status for all the MISPs retrieved, err (as applicable).
+
 #### C. Update MISPs 
 
 An Admin user can update MISPs
@@ -62,7 +62,7 @@ Upon receiving a request from the admin user to update an MISP License key statu
 1. The system then responds with a status, err (as applicable).
 
 
-### 1.2.2 Partner [**[↑]**](#table-of-contents)
+### Partner 
 
 #### A. Partner Creation 
 Upon receiving a request to generate partner ID, the system performs the following steps:
@@ -78,14 +78,14 @@ For creation of Auth/E-KYC Partners its necessary that Partners Role exists in t
 1. The default status of Partner is set as active.
 1. The system responds with the parameters: Partner ID, Partner status, err (as applicable). partner ID generated will be the partner User Name
 
-### 1.2.3 Policy Manager [**[↑]**](#table-of-contents)
+### Policy Manager 
 #### A. Generate Policy Manager ID
 Upon receiving a request to generate Policy Manager ID, the system performs the following steps:
 1. MOSIP Admin will create Policy Manager.
 1. The system then responds with the Policy Manager ID, err (as applicable) to the source 
 1. Raises an alert in case of exceptions 
 
-### 1.2.4 Partner Manager [**[↑]**](#table-of-contents)
+### Partner Manager 
 
 #### A. Generate Partner Manager ID
 Upon receiving a request to generate Partner Manager ID, the system performs the following steps:
@@ -93,13 +93,13 @@ Upon receiving a request to generate Partner Manager ID, the system performs the
 1. The system then responds with the Partner Manager ID to the source 
 1. Raises an alert in case of exceptions
 
-## 1.3 Policy Group Assignment (Regulator) [**[↑]**](#table-of-contents)
+## Policy Group Assignment (Regulator) 
 * A Country should define all the policy groups in the Country
 * One Partner Manager should be created in IAM for each of these policy groups
 * In general Partner Manager and Policy Manger should be mapped to any of the policy groups created above
  
-# 2. MISP Activities [**[↑]**](#table-of-contents)	 
-## 2.1 License Key Management [**[↑]**](#table-of-contents)
+# MISP Activities 
+##  License Key Management 
 #### A. Generate MISP License Key
 Upon receiving a request to generate License Key, the system performs the following steps:
 1. MISP License key will be issued during creation of MISP.
@@ -110,6 +110,7 @@ Upon receiving a request to generate License Key, the system performs the follow
    * Each generated key should be unique
 1. The system then responds with the License Key, err (as applicable) to the source 
 1. The system raises an alert in case of exceptions 
+
 #### B. Regenerate MISP License Key
 Upon receiving a request to regenerate License Key with the input parameter, such as MISP Admin Username, MISP Admin Password/Security token, and MISP License Key, the system performs the following steps:
 
@@ -118,8 +119,9 @@ Upon receiving a request to regenerate License Key with the input parameter, suc
 1. Generates a new license key and associates expiry (configurable) to the License key. The default period is 6 months
 1. Sets the default status of MISP License Key as active.
 1. Responds with the parameter, such as MISP License Key, MISP License key Status, MISP License Key expiry, err (as applicable).
-# 3. Partner Activities [**[↑]**](#table-of-contents)	
-## 3.1 Registration [**[↑]**](#table-of-contents) 
+
+# Partner Activities 
+## 3.1 Registration 
 #### A. Create Auth/E-KYC Partners
 Upon receiving a request to create Partner with the input parameters, such as Partner Organization Name, Partner Contact Number, Partner Email ID, and Partner Address Policy Group, the system performs the following steps:
 1. Validates if a partner is not registered earlier using the same Partner Organization Name in the policy group.
@@ -133,6 +135,7 @@ Upon receiving a request to retrieve Partner with the input parameters, such as 
 1. Validates the credentials of the partner, such as Partner Username and Partner Password/security token.
 1. Fetches the data based on exact match of Partner Username/Partner ID.
 1. Responds with the parameters, such as PartnerID, Partner status, Partner Organization Name, Partner Contact Number, Partner Email ID, Partner Address, and err (as applicable).
+
 #### C. Update Auth/E-KYC Partners
 Upon receiving a request to update Partner with the input parameters, such as Partner Username, Partner Password/security token, Partner Organization Name, Partner Contact Number, Partner Email ID, and Partner Address, the system performs the following steps:
 1. Validates the credentials of the partner, such as Partner Username and Partner Password/security token.
@@ -140,17 +143,19 @@ Upon receiving a request to update Partner with the input parameters, such as Pa
 1. Updates the input data provided based on the located Partner ID (Partner Username).
 1. Responds with the parameters, such as status message, and err (as applicable).
 
-## 3.2 API Key Management [**[↑]**](#table-of-contents) 
+## API Key Management 
 #### A. View policies available for policy group to place a request for a partner API key
 Upon receiving a request to fetch a Policy with input parameters, such as Partner Username, Partner Password/security token, the system performs the following steps:
 1. Validates the credentials of the partner, such as Partner Username and Partner Password/security token.
 1. Retrieves all the active policies defined for the Policy Group.
 1. Responds to the source with the attributes, such as Policy ID, Policy Name, Policy Description, and Policy file for all the policies retrieved.
+
 #### B. Submit Partner API key request
 Upon receiving a request to submit Partner API key request with input parameters, such as Partner Username, Partner Password/security token, Policy Name, and Use Case Description, the system performs the following steps:
 1. Validates the credentials of the partner, such as Partner Username and Partner Password/security token.
 1. Generates Partner API key Request Number and sets the default status to ‘In Progress’. 
 1. Responds to the source with the attributes, such as Partner API key Request Number, and err (as applicable).
+
 #### C. View Partner API key status
 Upon receiving a request to view Partner API key status with the input parameters, such as Partner Username, Partner Password/security token, Partner API key Request Number, the system performs the following steps:
 1. Validates the credentials of the partner, such as Partner Username and Partner Password/security token.
@@ -158,7 +163,7 @@ Upon receiving a request to view Partner API key status with the input parameter
 1. Validates if the status is ‘Issued’ then retrieves the Partner API key corresponding to the Partner API key Request Number.
 1. Responds to the source with the attributes, such as Partner API key Request Status, Partner API key and Partner API key Time Validity (as applicable), and err (as applicable).
 
-## 3.3 Certificate Management [**[↑]**](#table-of-contents)
+## Certificate Management 
 #### A. Upload Partner digital certificate
 Upon receiving a request to upload digital certificate with the input parameters, such as Partner Username, Partner Password/security token, and Partner Digital Certificate, the system performs the following steps:
 1. Validates the credentials of the partner, such as Partner Username and Partner Password/security token.
@@ -171,9 +176,9 @@ Upon receiving a request to download digital certificate with the input paramete
 1. Integrates with kernel component to retrieve MOSIP digital certificate.
 1. Sends the response with MOSIP Digital Certificate and err(as applicable).
 
-# 4. Policy Manager Activities [**[↑]**](#table-of-contents)
-## 4.1 Policy Management [**[↑]**](#table-of-contents)
-### 4.1.1 Creation and Publication of Authentication Policies [**[↑]**](#table-of-contents)
+# Policy Manager Activities 
+##  Policy Management 
+### Creation and Publication of Authentication Policies
 Upon receiving a request to create a Policy with input parameters (Policy Manager Username, Policy Manager Password, Policy Name, Policy Description, and Policy File), the system performs the following steps:
 1. Validates the credentials of the Policy Manager.
 1. Validates if the policy file contains only the authentication types supported in MOSIP.
@@ -182,13 +187,14 @@ Upon receiving a request to create a Policy with input parameters (Policy Manage
 1. The status of the policy will be set as ‘Active’ by default.
 1. Sends the response with ‘Policy ID’, ‘Policy Status’
  
-### 4.1.2 List, View, Add, Edit, Activate, Deactivate Policies [**[↑]**](#table-of-contents)
+### List, View, Add, Edit, Activate, Deactivate Policies 
 #### A. Retrieve Auth/E-KYC Policy
 Upon receiving a request to fetch a Policy with input parameters (Policy Manager Username, Policy Manager Password, and Policy Name), the system performs the following steps:
 1. Validates the credentials of the Policy Manager
 1. Fetches the data based on a complete/partial match of Policy Name and the Policy Group of the Policy Manager
 1. If the input parameter received is null or empty, then fetches all the data of the Policies of the Policy Group of the Policy Manager. 
 1. Responds to the source with the attributes, such as Policy ID, Policy Name, Policy Description, Policy Status, and Policy file.
+
 #### B. Update Auth/E-KYC Policy 
 
 Upon receiving a request to update a Policy with input parameters (Policy Manager Username, Policy Manager Password, Policy ID, Policy Name, Policy Description, and Policy File), the system performs the following steps:
@@ -204,9 +210,10 @@ Upon receiving a request to update a Policy with input parameters (Policy Manage
 1. Validates the credentials of the Policy Manager.
 1. Validates if the Policy ID and the Policy Manager are associated to the same Policy Group.
 1. Responds to the source with the required success message.
-### 4.1.3 Filtered by Policy Group (Regulator) [**[↑]**](#table-of-contents)
-# 5. Partner Manager Activities [**[↑]**](#table-of-contents)	 
-## 5.1 Partner Management [**[↑]**](#table-of-contents) 
+
+###  Filtered by Policy Group (Regulator)
+# Partner Manager Activities 
+##  Partner Management 
 #### A. Activate/Deactivate Auth/E-KYC Partners
 Upon receiving a request to update the partner status with the input parameters, such as Partner Manager Username, Partner Manager Password/security token, Partner ID, and Partner Status, the system performs the following steps:
 1. Validates the credentials of the partner, such as Partner Manager Username and Partner Manager Password/security token.
@@ -221,13 +228,14 @@ Upon receiving a request to retrieve the Partner with the input parameters, such
 1. Fetches all the partner details of the partners registered in the policy group.
 1. Then the system responds with the parameters, such as PartnerID, Partner status, Partner Organization Name, Partner Contact Number, Partner Email ID, Partner Address, and err (as applicable).
 
-### 5.1.1 Filtered by Policy Group (Regulator) [**[↑]**](#table-of-contents)
+### Filtered by Policy Group (Regulator) 
 #### A. View  Partner API key requests based on 'policy group'
 Upon receiving a request to retrieve the Partner API key with the input parameters, such as Partner Manager Username and Partner Manager Password/Security token, the system performs the following steps:
 1. Validates the credentials of the partner, such as Partner Manager Username and Partner Manager Password/security token.
 1. Retrieves the policy group of the Partner Manager.
 1. Fetches all the partner API key requests of the partners registered in the policy group.
 1. Then the system responds with the parameters, such as PartnerID, Partner status, Partner Organization Name, Policy Name, Use Case Description, Partner API key Request Number, err (as applicable).
+
 #### B. Approve/Reject Partner API key requests based on 'policy group'
 Upon receiving a request to retrieve the Partner API key with the input parameters, such as Partner Manager Username, Partner Manager Password/Security token, Partner API key Request Number, and Partner API key Request Status, the system performs the following steps:
 1. Validates the credentials of the partner, such as Partner Manager Username and Partner Manager Password/security token.
@@ -238,7 +246,7 @@ Upon receiving a request to retrieve the Partner API key with the input paramete
 1. Validates if the status to be updated is ‘Approved’ and generates a Partner API key.
 1. Then the system responds with the parameters, such as status, Partner API key (as applicable), Partner API key status (as applicable), and err (as applicable).
 
-## 5.2 Partner Policy Assignment [**[↑]**](#table-of-contents)
+## Partner Policy Assignment 
 #### A. Generate Partner API key 
 
 Upon receiving a request to generate Partner API key, the system performs the following steps:
@@ -269,6 +277,7 @@ Upon receiving a request to retrieve Partner API key requests with the input par
 1. Updates the status of the Partner API key request number to ‘Issued’
 1. Sets the status of the Partner API key to ‘active’. 
 1. Then the system responds with the parameters, such as status, err (as applicable).
+
 #### D. Retrieve “Partner API key to Policy” Mappings
 
 Upon receiving a request to retrieve Partner API key requests with the input parameters, such as Partner Manager Username, Partner Manager Password/Security token, and Partner API key, the system performs the following steps:
@@ -286,6 +295,7 @@ Upon receiving a request to retrieve Partner API key requests with the input par
 1. Retrieves the policy group of the partner who is issued the Partner API key.
 1. Validates if the policy group of the Partner Manager is same as that of the Partner
 1. Updates the status of the Partner API key and then responds with the parameters, such as status, err (as applicable).
+
 #### F. Update Partner API key to Policy Mappings 
 Upon receiving a request to retrieve Partner API key requests with the input parameters, such as Partner Manager Username, Partner Manager Password/Security token, Partner API key, old policy ID, and new policy ID, the system performs the following steps:
 1. Validates the credentials of the partner, such as Partner Manager Username and Partner Manager Password/security token.
@@ -302,13 +312,15 @@ Upon receiving a request to retrieve Partner API key requests with the input par
 1. Updates/retains the status of the Partner API key to ‘active’ if the policy is successfully assigned.
 1. Responds with the parameters, such as status, err (as applicable).
 
-# 6. Impact on Authentication
+# Impact on Authentication
+
 #### A. ID Authentication Validates MISP License key
 Upon receiving a request from ID Authentication to check the status of MISP License Key with input parameter (MISP License Key), the system performs the following steps:
 1. Validates if the status of the MISP License Key is active.
 1. Retrieves the MISP status corresponding to the MISP License key in the request.
 1. Validates if the status of MISP is active.
 1. Responds with the parameters, such as status, err (as applicable).
+
 #### B. ID Authentication retrieves policy of a partner with partner-ID and partner API key
 Upon receiving a request from ID Authentication to retrieve the policy with input parameters (Partner ID and Partner API key), the system performs the following steps:
 1. Validates if the status of the Partner ID is active.
@@ -317,17 +329,3 @@ Upon receiving a request from ID Authentication to retrieve the policy with inpu
 1. Validates if the Partner API key belong to the partner.
 1. Retrieves the policy ID mapped to the Partner API key.
 1. Responds with the parameters, such as policy ID, Policy Name, Policy Description, Policy Status, Policy file, and err (as applicable).
-
-### List of Configurable Parameters and Processes [**[↑]**](#table-of-contents)
-
-1. Configurable Parameters
-* (Work in Progress) 
-2. Configurable Processes 
-* (Work in Progress) 
-
-### Partner Management API [**[↑]**](#table-of-contents)
-* (Work in Progress) 
-
-
-### Process View [**[↑]**](#table-of-contents)
-* (Work in Progress)
