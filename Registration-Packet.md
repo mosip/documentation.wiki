@@ -22,7 +22,7 @@ This document describes the following aspects
     
     **Biometric Folder:**
     
-    Each folder contains the respective biometric detail in [**CBEFF XML**](MOSIP-Biometric-Data-Specifications) format.
+    Each folder contains the respective biometric detail in [**CBEFF XML**](CBEFF-XML-sample) format.
     It contains the applicant's IRIS, Finger Print and Face bio in XML format.
 
     **Demographic Folder:**
