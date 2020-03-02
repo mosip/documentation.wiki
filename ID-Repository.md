@@ -49,7 +49,7 @@ An individual's UIN/VIDS can be de-activated or re-activated.
 
 # Process flow
 
-## Identiy service
+## Identity service
 ![](_images/id_repo/id_repo_identity_service_flow.pg) 
 
 ## VID service
