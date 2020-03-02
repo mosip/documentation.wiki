@@ -1,36 +1,71 @@
-MOSIP ID Repository acts as a repository of Identity details of an Individual, and provides API based mechanism to store and retrieve Identity details by any other MOSIP modules.
+# Overview
 
-Following are the pre-requisites for storing or retrieving Identity authentication of an individual
-* ID Repository accepts ID JSON in the format as provided by the country in ID Schema
-* ID JSON present in ID Repository APIs gets validated against IdObjectValidator 
+ID Repository (ID Repo) contains the record of identity for an individual, and provides API based mechanism to store, retrieve and update identity details by other MOSIP modules. ID Repo is used by: 
+* Registration Processor
+* ID Authentication
+* Resident services
 
-## ID Repository Process flow
-Please refer to the [**process flow**](https://github.com/mosip/mosip-docs/wiki/_files/requirements/final_process_flows/MOSIP_Process%20Flow%201.19_ID%20Repo.pdf) of ID Repository
+#  Key Features 
 
-## Architecturally Significant Use Cases
-### Ensure Identity is stored and retrieved in a secured and trusted way
-ID Repository APIs must be accessed only by MOSIP modules internally, and must not be exposed outside. MOSIP should also ensure that Identity stored in ID Repository is cryptographically encrypted to ensure that data is not seen by others, including UIN.
+* Store identity information for a given UIN.
+* Update identity information partially or status of UIN.
+* Read identity Information associated with a valid UIN.
+* Read identity Information for a given RID.
+* Check status of UIN for validating a UIN.
 
+The identity data stored inside the ID Repo is encrypted. This is the most critical storage repository and is configured keeping the following non-functional aspects in mind:
 
-### Ensure captured biometrics data must be in a standard way
-Biometrics stored or updated in ID Repository must conform to standards to ensure interoperability. Please refer to the [Biometric-Data-Specifications](MOSIP-Biometric-Data-Specifications) for the standards.
+* Scalability 
+* Performance
+* High availability
 
+#  ID Repository functionality
 
-### Ensure captured Identity must be in format defined in MOSIP ID Schema
-MOSIP should ensure that Identity stored or updated in ID Repository follows format of ID Object defined for the country. Please refer [ID Object definition](MOSIP-ID-Object-definition) for details on the format.
+## Store identity data and documents 
 
+Upon receiving the request to store identity details of individual, the system validates input ID attributes in the request against MOSIP ID defined for the country
+1. Stores ID Json, biometric documents, proof documents of an individual generated during registration.
+1. On successful storage of identity for an individual, status of UIN of the individual is marked as 'ACTIVATED'.
 
-### ID Repository APIs must have High Availability (HA) to ensure smooth service
-MOSIP should ensure that ID Repository APIs are highly available so that it can serve storage and retrieval of Identity efficiently.
+##  Retrieve stored identity details by UIN or RID 
 
+Upon receiving a request to retrieve identity details of an individual based on input UIN or RID and type as an optional parameter, the system performs the following steps:
+1. Validates if input UIN is 'ACTIVATED'.
+1. Retrieves latest ID of individual.
+1. The system retrieves and sends demographic or biometric details or both. 
 
-### ID Repository APIs must be scalable to cater to the growing population of a country
-MOSIP should ensure that ID Repository APIs scales out based on the increase in the requests from internal modules due to growing population of a country.
+## Update identity data and documents 
 
+Upon receiving a request to update identity details of an individual, the system performs the following steps:
+1. Validates if input UIN is 'ACTIVATED'
+1. Updates input ID attributes of individual.
+1. Updates demographic/biometric/both 
+1. Updates status of UIN as 'DEACTIVATED' or 'BLOCKED' if requested.
+1. Sends the response with updated ID details of individual.
 
-### ID Repository APIs must be audited for reporting and fraud management checks
-All ID Repository requests should be audited to help in producing analytical reports later.
+## De-activate/re-activate UIN and its associated VIDs 
 
+An individual's UIN/VIDS can be de-activated or re-activated.  
 
-## Logical View    
-![ID Repository Logical view](_images/arch_diagrams/MOSIP_IDRepo_Logical_View_v0.1.png)
+# Process flow
+
+## Identiy service
+![](_images/id_repo/id_repo_identity_service_flow.pg) 
+
+## VID service
+![](_images/id_repo/id_repo_vid_service_flow.pg) 
+
+# Logical view
+![](_images/id_repo/id_repo_logical_view.jpg)
+
+# Services
+
+The services, code, design and documentation are available in [commons repo/id-repository](https://github.com/mosip/commons/tree/master/id-repository)
+
+# Build and Deploy
+
+Refer to build and deploy instructions in [commons repo/id-repository](https://github.com/mosip/commons/tree/master/id-repository)
+
+# APIs
+
+[ID Repository APIs](ID-Repository-APIs)
