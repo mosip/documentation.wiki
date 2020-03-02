@@ -38,7 +38,7 @@ APIs from multiple services are used for Admin as follows:
 * [Document APIs](Document-APIs)
 * [Register Center APIs](Registration-Center-APIs)
 * [Device APIs](Device-APIs)
-* [Machine APIs[(Machine-APIs)
+* [Machine APIs](Machine-APIs)
 * [Common APIs](Common-APIs)
 * [Zone APIs](Zone-APIs) 
 * [Device Management APIs)(Device-Management-APIs)
