@@ -41,4 +41,4 @@ APIs from multiple services are used for Admin as follows:
 * [Machine APIs](Machine-APIs)
 * [Common APIs](Common-APIs)
 * [Zone APIs](Zone-APIs) 
-* [Device Management APIs)(Device-Management-APIs)
+* [Device Management APIs](Device-Management-APIs)
