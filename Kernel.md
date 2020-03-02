@@ -18,18 +18,18 @@ Kernel has many services and functions.  Details of some of them are mentioned b
 * [Audit Manager Functionality](Audit-Manager-Functionality)
 * [Authentication and Authorization Functionality](Authentication-and-Authorization-Functionality)
 
-## Logical view
+# Logical view
 
 ![Logical Diagram](_images/kernel/kernel_logical_diagram.jpg)
 
-## Services and libraries
+# Services and libraries
 
 Details of all services and libraries along with code, design are availabe in [commons repo/kernel](https://github.com/mosip/commons/kernel).
 
-## Build and deploy
+# Build and deploy
 
 Refer to build and deploy instructions in [commons repo/kernel](https://github.com/mosip/commons/kernel).
 
-## APIs
+# APIs
 
 [Kernel APIs](Kernel-APIs)
