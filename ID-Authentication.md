@@ -45,6 +45,9 @@ To analyze and generate authentication patterns, all authentication requests are
 ## Partner auth
 ![](_images/auth/id_auth_partner_auth_flow.jpg)
 
+# Logical View    
+![ID Authentication Logical view](_images/auth/id_auth_logical_view.png)
+
 # Services
 
 For detailed description of ID Auth services, code and design refer to [ID auth repo](https://github.com/mosip/id-authentication)
@@ -57,5 +60,3 @@ Refer to build and deploy instructions in [ID auth repo](https://github.com/mosi
 
 [ID Authentication APIs](ID-Authentication-APIs)
 
-## Logical View    
-![ID Authentication Logical view](_images/auth/id_auth_logical_view.png)
