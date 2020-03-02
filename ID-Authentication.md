@@ -1,53 +1,65 @@
-MOSIP ID Authentication provides an API based authentication mechanism for entities to validate Individuals. ID Authentication is the primary mode for entities to validate an Individual before providing any service.
+# Overview
+
+ID Authentication (ID Auth) provides an API based authentication mechanism for entities to validate individuals. ID Authentication is the primary mode for entities to validate an individual before providing any service.
 
 Following are the pre-requisites for an entity to do authentication of an individual
-* ID Authentication requests must come to MOSIP only via trusted parties who are white listed in MOSIP. The trusted parties are referred to as partners in MOSIP
-* The biometric devices used for authentication must be registered with MOSIP
+* ID Authentication requests must come to MOSIP only via trusted parties who are white listed in MOSIP. The trusted parties are referred to as partners in MOSIP.
+* The biometric devices used for authentication must be registered with MOSIP.
 
-## ID Authentication Process flow
-Please refer to the [**process flow**](Process-view#id-authentication) of ID Authentication
+ID Auth allows only partners to make authentication requests.  The requests are cryptographically secured and verified.  A partner that captures data from a biometric device must conform to standards to ensure interoperability. 
 
-## Architecturally Significant Use Cases
-### Authenticate an Individual in a secure and trusted way
-Any entity wishing to provide service to an Individual can make an authentication request over the Internet. Since, authentication request will contain an individual's identity data, the data must be
- - Cryptographically encrypted to ensure that data is not seen by others
- - MOSIP should allow only trusted parties to make authentication request
- - MOSIP should verify the integrity of the message sent to avoid man-in-the-middle attacks
+An individual is authenticated based on the following: 
+* Demographic data
+    * name 
+    * date of birth
+    * gender 
+    * address
+* Biometrics
+    * fingerprint
+    * iris 
+    * face (_future versions_) 
 
-### Capture of biometrics data must be in a standard way
-An entity that captures data from a biometric device must conform to standards to ensure interoperability. Please refer to the [**link**](MOSIP-Biometric-Data-Specifications) for the standards
-
-
-### Authenticate an Individual based on his basic identity data captured via MOSIP
-MOSIP should be able to authenticate an individual based on the data captured during registration. MOSIP must support authentication on the following
- * Demographic data
-   - Name (exact match)
-   - Date Of Birth (exact match)
-   - Gender (exact match)
-   - Address (exact match)
- * Biometrics
-   - Finger print (minutiae only for version 1)
-   - Iris (image)
-   - Face (future version)
-
-Authentication will always be an AND condition on all the data sent by the client.
-
-### Authenticate an Individual based on a second factor in addition to basic identity data
-To enhance security and ensure that the its the same individual who intends to authenticate his/her data a second factor of authentication will be supported by MOSIP. It must support the following second factors
-* TOTP based authentication
-* Static pin based authentication
+To enhance security a second factor of authentication is supported:
+* OTP based 
+* Static pin based 
 * Challenge response
 
-### Authentication API must have High Availability (HA) to ensure smooth service
+To analyze and generate authentication patterns, all authentication requests are audited. These audit logs may be used to determine any frauds during authentication process.
 
-### Authentication API must be scalable to cater to the growing population of a country
-MOSIP should ensure that Authentication API scales out based on the increase in the requests due to growing population of a country.
+# Detailed functionality
+[ID Authentication Functionality](ID-Authentication-Functionality)
 
-### Authentication API must protect an Individual's identity from request-replay attacks
-To ensure that the request is coming from a registered TSP and has not been modified during transit, MOSIP must be validate the TSP and integrity of the message, before authenticating an Individual.  
+# Process flow
+## Demographic auth
+![](_images/auth/id_auth_demo_auth_flow.jpg)
 
-### Authentication API must be audited for reporting and fraud management checks
-To analyze and generate authentication patterns, all authentication requests should be audited. These reports can then be used to determine any frauds during authentication process.
+## Biometric auth 
+![](_images/auth/id_auth_biometric_auth_flow.jpg)
 
-## Logical View    
-![ID Authentication Logical view](_images/arch_diagrams/MOSIP_IDA_Logical_View_v0.4.png)
+## Multifactor auth 
+![](_images/auth/id_auth_multifactor_auth_flow.jpg)
+
+## OTP auth
+![](_images/auth/id_auth_otp_auth_flow.jpg)
+
+## Partner auth
+![](_images/auth/id_auth_partner_auth_flow.jpg)
+
+## eKYC service
+![](_images/auth/id_auth_ekyc_service_flow.jpg)
+
+# Logical View    
+![ID Authentication Logical view](_images/auth/id_auth_logical_view.png)
+
+# Services
+
+For detailed description of ID Auth services, code and design refer to [ID auth repo](https://github.com/mosip/id-authentication)
+
+# Build and deploy
+
+Refer to build and deploy instructions in [ID auth repo](https://github.com/mosip/id-authentication)
+
+# APIs
+
+[ID Authentication APIs](ID-Authentication-APIs)
+
