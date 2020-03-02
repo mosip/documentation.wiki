@@ -1,27 +1,39 @@
-Resident services are the self services which is used by the resident themselves for the functionalities. The resident can login to the portal and do the functionalities such as lock/unlock authentication types, reprint UIN, view his/her authentication history etc., The services uses only the OTP method of authentication. 
+# Overview
 
-## Architecturally Significant Use Cases
-Following are the architecturally significant use cases which affects the architectural principles, 
+Resident services are the self services which is used by the resident themselves via a portal.  Functionalities  such as lock/unlock authentication types, reprint UIN, view authentication history etc. are availabl. The services use OTP method of authentication. 
 
-### Ease of use
-The user have to use these services with ease of use. Only the OTP is used as the means of authentication. Security is a trade off for the usability. There is no multi factor authentication is implemented except for OTP, to make the life of the user easy. 
+The backend is a set of services with REST API interface (provided by MOSIP) and front end is a portal to be developed by an SI/country according to the requirements. 
 
-### Secured services
-The Resident services which can be invoked from the public domain should be secured enough, when the request goes to the backend modules such as Registration processor and ID Repository. The backend modules are highly protected and the permissions are added from the server side after the one-time OTP authentication is successful from the client side. 
-The resident services are classified as "Public" services and in turn will call the "Private" services of Registration Processor or IDA. 
-Except for the "/login" functionality, all the services in both the Public and Private area should be defined with authorization. 
+# Detailed functionality
 
-### Expected work around time
-The functionalities such as printing a new UIN card will be sent to a third parties for further action. During these actions no further actions of callbacks are handled by the Resident services. But, the result of the posting actions to these 3rd parties are tracked and maintained as part of the Resident services. 
+[Resident Services Functionality][Resident-Services-Functionality]
 
-### Performance
-Since the Resident Services are public facing APIs, performance plays the key part. All the services should adhere to the minimum SLA which is defined. 
+# Process flow
 
-### Auditing
-All the service calls should be audited properly for the later review purpose. Since, this is a public facing services, auditing plays an important role for various audits such as performance audit, security audit and for analysis purposes. 
+* [Lock UIN](_images/resident_services/resident_services_lock_uin_flow.jpg)
+* [Unlock UIN](_images/resident_services/resident_services_unlock_uin_flow.jpg)
+* [Update UIN](_images/resident_services/resident_services_initiate_uin_update_flow.jpg)
+* [Track UIN update](_images/resident_services/resident_services_track_uin_update_flow.jpg)
+* [Track UIN with RID](_images/resident_services/resident_services_track_uin_with_rid_flow.jpg)
+* [Retrieve lost UIN](_images/resident_services/resident_services_retrieve_lost_uin_flow.jpg)
+* [Generate VID](_images/resident_services/resident_services_generate_vid_flow.jpg)
+* [Revoke VID](_images/resident_services/resident_services_revoke_vid_flow.jpg)
+* [Downlad e-UIN](_images/resident_services/resident_services_download_euin_flow.jpg)
+* [Reprint e-UIN](_images/resident_services/resident_services_reprint_euin_flow.jpg)
+* [Retreive lost RID](_images/resident_services/resident_services_retrieve_lost_rid_flow.jpg)
 
+# Logical view
 
-## Logical view
+![Logical diagram](_images/resident_services/resident_services_logical_diagram.jpg)
 
-![Logical Diagram](_images/resident_services/ResidentServices_LogicalDiagram.jpg)
+# Services
 
+For detailed description of Resident Services, code and design refer to [resident services repo](https://github.com/mosip/resident-services) 
+
+# Build and deploy
+
+Refer to build and deploy instructions in [resident services repo](https://github.com/mosip/resident-services) 
+
+# APIs
+
+[Resident Services APIs](Resident-Services-APIs)
