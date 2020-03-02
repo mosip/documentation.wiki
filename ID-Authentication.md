@@ -45,6 +45,9 @@ To analyze and generate authentication patterns, all authentication requests are
 ## Partner auth
 ![](_images/auth/id_auth_partner_auth_flow.jpg)
 
+## eKYC service
+![](_images/auth/id_auth_ekyc_service_flow.jpg)
+
 # Logical View    
 ![ID Authentication Logical view](_images/auth/id_auth_logical_view.png)
 
