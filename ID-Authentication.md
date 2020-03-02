@@ -58,4 +58,4 @@ Refer to build and deploy instructions in [ID auth repo](https://github.com/mosi
 [ID Authentication APIs](ID-Authentication-APIs)
 
 ## Logical View    
-![ID Authentication Logical view](_images/arch_diagrams/MOSIP_IDA_Logical_View_v0.4.png)
+![ID Authentication Logical view](_images/auth/id_auth_logical_view.png)
