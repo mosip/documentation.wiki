@@ -31,10 +31,10 @@ To analyze and generate authentication patterns, all authentication requests are
 
 # Process flow
 ## Demographic auth
-![](_imagest/auth/id_auth_demo_auth_flow.jpg)
+![](_images/auth/id_auth_demo_auth_flow.jpg)
 
 ## Biometric auth 
-![](_imagest/auth/id_auth_biometric_auth_flow.jpg)
+![](_images/auth/id_auth_biometric_auth_flow.jpg)
 
 ## Multifactor auth 
 ![](_images/auth/id_auth_multifactor_auth_flow.jpg)
