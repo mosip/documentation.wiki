@@ -20,7 +20,7 @@ Admin application contains UI layer and Service layer. All the components in bot
 
 # Backend Services 
 
-Admin uses many services available as part of Kernel in [commons repo](https://github.com/mosip/commons).  There are few Admin specific services availalbe in [admin repo](https://githbu.com/mosip/mosip-admin).  The code and design documentation is available in the repos.
+Admin uses many services available as part of Kernel in [commons repo](https://github.com/mosip/commons).  There are a few Admin specific services available in [admin repo](https://githbu.com/mosip/mosip-admin).  The code and design documentation is available in the repos.
 
 
 # Frontend - Admin portal 
