@@ -8,6 +8,9 @@ Important considerations are as follows.  Registration client must provide the f
 * **Remote software update software** capability. Client must have the ability to update itself for patch upgrades (bug fixes/enhancements) in a remote way. There could be hundreds of client instances running on laptops/desktops. Updates on all of them must be controlled by the client and a central server.
 * **Tamper-proof client software**. Since registration client must work in offline mode, there is a possibility of client software itself being tampered with. There must be enough checks and balances to detect tampering and reject such packets.
 
+# Detailed functionality
+[Registration Functionality](Registration-Functionality)
+
 # Process flow
 ## Registration Officer Onboarding
 ![Registration Officer Onboarding](_images/registration/reg_client_registration_officer_onboarding.jpg)
