@@ -27,7 +27,7 @@ To enhance security a second factor of authentication is supported:
 To analyze and generate authentication patterns, all authentication requests are audited. These audit logs may be used to determine any frauds during authentication process.
 
 # Detailed functionality
-[Authentication Functionality](Authentication-Functionality)
+[ID Authentication Functionality](ID-Authentication-Functionality)
 
 # Process flow
 ## Demographic auth
