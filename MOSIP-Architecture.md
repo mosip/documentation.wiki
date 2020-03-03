@@ -4,8 +4,10 @@
 
 # Modules
 
-*  [Pre-Registration](Pre-Registration)
-*  [Registration](Registration-Client)
+[Pre-Registration](Pre-Registration)
+
+[Registration](Registration-Client)
+
 *  [Registration Processor](Registration-Processor)
 *  [ID Authentication](ID-Authentication)
 *  [Resident Services](Resident-Services)
