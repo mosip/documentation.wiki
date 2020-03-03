@@ -2,6 +2,7 @@
 [Architecture Principles](MOSIP-Architecture-Principles)
 
 # Modules
+
 * [Pre-Registration](Pre-Registration)
 * [Registration](Registration-Client)
 * [Registration Processor](Registration-Processor)
