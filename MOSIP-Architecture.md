@@ -1,14 +1,16 @@
 # Architecture Principles
+
 [Architecture Principles](MOSIP-Architecture-Principles)
 
 # Modules
-* [Pre-Registration](Pre-Registration)
-* [Registration](Registration-Client)
-* [Registration Processor](Registration-Processor)
-* [ID Authentication](ID-Authentication)
-* [Resident Services](Resident-Services)
-* [Partner Management](Partner-Management)
-* [Admin](Admin)
+
+*  [Pre-Registration](Pre-Registration)
+*  [Registration](Registration-Client)
+*  [Registration Processor](Registration-Processor)
+*  [ID Authentication](ID-Authentication)
+*  [Resident Services](Resident-Services)
+*  [Partner Management](Partner-Management)
+*  [Admin](Admin)
 
 # Functional Architecture
 ![](_images/arch_diagrams/MOSIP_functional_architecture.png)
