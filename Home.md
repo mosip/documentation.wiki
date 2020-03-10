@@ -1,3 +1,6 @@
+_WE ARE REVAMPING THE DOCUMENTATION. IF YOU DO NOT FIND ANYTHING, PLEASE SEND AN EMAIL TO info@mosip.io. WE APOLOGIZE FOR THE INCONVENIENCE_
+***
+
 Welcome to MOSIP's documentation!
 =======================================
 
