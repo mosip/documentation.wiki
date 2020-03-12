@@ -194,7 +194,7 @@ From keycloak bin directory run
 
 **Configure Keycloak**
 
- 1. Create a new Realm.(Eg Mosip)   
+ 1. Create a new Realm.(Eg mosip)   
  2.  Create clients for every module.(ida,pre-registration,registration-processor,registration-client,auth,resident,mosip-client)
  3. Enable Authorization and Service Account for every Client and provide valid redirect uri. These clients will be used by all modules to get client tokens.
 
