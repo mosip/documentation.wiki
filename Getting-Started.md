@@ -13,7 +13,7 @@ Knowledge of Linux and Azure with Kubernetes are required to follow the instruct
 MOSIP source code can be obtained via creating a fork of mosip-platform Github repository from the [URL](/mosip/mosip-platform/). To know more about how to fork code from Github follow this [guide](//help.github.com/articles/fork-a-repo/).
 Once Forked, start the process of setting up your CI/CD tools to build and run MOSIP.
 
-**NOTE** MOSIP configuration has been seperated from the source code. For running the source code, you will be needing a fork of mosip-config repository from this [URL](https://github.com/mosip/mosip-config.git). All the configuration files will be stored under config-templates folder under this repository.
+**NOTE** MOSIP configuration has been separated from the source code. For running the source code, you will be needing a fork of mosip-config repository from this [URL](https://github.com/mosip/mosip-config.git). All the configuration files will be stored under config-templates folder under this repository.
 
 ***
 ## 2. Setup and Configure Jenkins [**[↑]**](#table-of-content)
@@ -274,7 +274,7 @@ To check if the service is running, run:
 ***
 ## 5. Setup and Configure Docker Registry [**[↑]**](#table-of-content)
 In this step we will setup and configure a private docker registry, which will be basic authenticated, SSL secured. In our setup we are using azure blobs as storage for our docker images. More options for configuring registry can be found [here](//docs.docker.com/registry/configuration/)
-We are deploying Docker registry as Containerized services. For setting up the registry, [Docker](//docs.docker.com/install/) and [Docker Compose](//docs.docker.com/compose/install/) need to be installed. We have setted up the registry in a machine with Redhat 7.6 installed.<br/>
+We are deploying Docker registry as Containerized services. For setting up the registry, [Docker](//docs.docker.com/install/) and [Docker Compose](//docs.docker.com/compose/install/) need to be installed. We have set up the registry in a machine with Redhat 7.6 installed.<br/>
 Once installation is done, the yaml files which we will be using to setup the registry can be found in this [link](https://github.com/mosip/mosip-infra/tree/master/deployment/cloud/docker-registry)
 We are using Registry image : registry:2.5.1, registry with any other version can be deployed from [here](//hub.docker.com/_/registry). <br/>For routing purpose, we are using HAproxy image dockercloud/haproxy:1.6.2, other options such as ngnix etc. can also be used for the same purpose.<br/>
 We have the following docker-compose files, under this [link](https://github.com/mosip/mosip-infra/tree/master/deployment/cloud/docker-registry)
@@ -1498,14 +1498,14 @@ Knowledge of Linux and Azure with Kubernetes are required to follow the instruct
 MOSIP source code can be obtained via creating a fork of mosip-platform Github repository from the [URL](/mosip/mosip-platform/). To know more about how to fork code from Github follow this [guide](//help.github.com/articles/fork-a-repo/).
 Once Forked, start the process of setting up your CI/CD tools to build and run MOSIP.
 
-**NOTE** MOSIP configuration has been seperated from the source code. For running the source code, you will be needing a fork of mosip-config repository from this [URL](https://github.com/mosip/mosip-config.git). All the configuration files will be stored under config-templates folder under this repository.
+**NOTE** MOSIP configuration has been separated from the source code. For running the source code, you will be needing a fork of mosip-config repository from this [URL](https://github.com/mosip/mosip-config.git). All the configuration files will be stored under config-templates folder under this repository.
 
 ***
 ## 2. Setup and Configure Jenkins [**[↑]**](#table-of-content)
 In this step, we will setup jenkins and configure it. Configuration contains steps like creating credentials, creating pipelines using xml files present in MOSIP source code, connecting Jenkins to recently forked repository and creating webhooks. Lets look at these steps one by one - 
 
 ### A. Installing Jenkins version 2.150.1
-Jenkins installation is standard(see [How to install Jenkins](//jenkins.io/doc/book/installing/)), but to use MOSIP supported build pipelines you have to install Jenkins in an Redhat 7.6 environment. The prerequisite for installing Jenkins is you should have java already installed and path for JAVA_HOME is also set. Also the following plugins have to be installed
+Jenkins installation is standard(see [How to install Jenkins](//jenkins.io/doc/book/installing/)), but to use MOSIP supported build pipelines you have to install Jenkins in a Redhat 7.6 environment. The prerequisite for installing Jenkins is you should have java already installed and path for JAVA_HOME is also set. Also the following plugins have to be installed
  list of plugins - 
 * [Github Plugin](//wiki.jenkins.io/display/JENKINS/GitHub+Plugin)
 * [Artifactory Plugin](//wiki.jenkins.io/display/JENKINS/Artifactory+Plugin)
@@ -1759,7 +1759,7 @@ To check if the service is running, run:
 ***
 ## 5. Setup and Configure Docker Registry [**[↑]**](#table-of-content)
 In this step we will setup and configure a private docker registry, which will be basic authenticated, SSL secured. In our setup we are using azure blobs as storage for our docker images. More options for configuring registry can be found [here](//docs.docker.com/registry/configuration/)
-We are deploying Docker registry as Containerized services. For setting up the registry, [Docker](//docs.docker.com/install/) and [Docker Compose](//docs.docker.com/compose/install/) need to be installed. We have setted up the registry in a machine with Redhat 7.6 installed.<br/>
+We are deploying Docker registry as Containerized services. For setting up the registry, [Docker](//docs.docker.com/install/) and [Docker Compose](//docs.docker.com/compose/install/) need to be installed. We have set up the registry in a machine with Redhat 7.6 installed.<br/>
 Once installation is done, the yaml files which we will be using to setup the registry can be found in this [link](https://github.com/mosip/mosip-infra/tree/master/deployment/cloud/docker-registry)
 We are using Registry image : registry:2.5.1, registry with any other version can be deployed from [here](//hub.docker.com/_/registry). <br/>For routing purpose, we are using HAproxy image dockercloud/haproxy:1.6.2, other options such as ngnix etc. can also be used for the same purpose.<br/>
 We have the following docker-compose files, under this [link](https://github.com/mosip/mosip-infra/tree/master/deployment/cloud/docker-registry)
@@ -2698,7 +2698,7 @@ ldap_1_DS.datastore.port
 ***
 ## 8. MOSIP Deployment [**[↑]**](#table-of-content)
 
-Currently for the Development Process MOSIP Platform is deployed as/in the Kubernetes Cluster. We are using Azure Kubernetes Service for provisioning of Cluster. As of now Kubernetes Deployment is deviced in two parts - 
+Currently for the Development Process MOSIP Platform is deployed as/in the Kubernetes Cluster. We are using Azure Kubernetes Service for provisioning of Cluster. As of now Kubernetes Deployment is devised in two parts - 
 
 A. One time setup of MOSIP in Kubernetes Cluster
 
@@ -2716,7 +2716,7 @@ We will now go through each of the file and see what changes we need to perform.
 * DeployIngressController.yaml - We need not to change anything here. we can directly run this file. To run this use this command
 `kubectl apply -f DeployIngressController.yaml`
 * DeployIngress.yaml - 
-This file contains information about routing to different Kubernetes services, So whenever any traffic comes to our Load Balancer IP it will look for this file to route the request. For eg. Let's say if **some.example.com** is mapped to our kubernetes loadbalancer then if a request is for **some.example.com/pre-registration-ui** then this request will be redirect to **pre-registration-ui** on port **80** service. Routes referrring to **ping-server** and **sample-nginx** can be removed as these are for testing purpose.To run this use this command
+This file contains information about routing to different Kubernetes services, So whenever any traffic comes to our Load Balancer IP it will look for this file to route the request. For eg. Let's say if **some.example.com** is mapped to our kubernetes loadbalancer then if a request is for **some.example.com/pre-registration-ui** then this request will be redirect to **pre-registration-ui** on port **80** service. Routes referring to **ping-server** and **sample-nginx** can be removed as these are for testing purpose.To run this use this command
 `kubectl apply -f DeployIngress.yaml`
 
 * DeployServiceIngressService.yaml - We need not to change anything here. we can directly run this file. To run this use this command
