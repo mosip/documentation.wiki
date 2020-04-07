@@ -1213,7 +1213,7 @@ ldap_1_DS.datastore.port
 ***
 ## 8. MOSIP Deployment [**[↑]**](#table-of-content)
 
-Currently for the Development Process MOSIP Platform is deployed as/in the Kubernetes Cluster. We are using Azure Kubernetes Service for provisioning of Cluster. As of now Kubernetes Deployment is deviced in two parts - 
+Currently for the Development Process MOSIP Platform is deployed as/in the Kubernetes Cluster. We are using Azure Kubernetes Service for provisioning of Cluster. As of now Kubernetes Deployment is devised in two parts - 
 
 A. One time setup of MOSIP in Kubernetes Cluster
 
